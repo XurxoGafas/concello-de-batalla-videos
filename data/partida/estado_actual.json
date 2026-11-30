@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 72,
+ "batallas_jugadas": 78,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -1374,7 +1374,7 @@
      0.3636
     ]
    },
-   "dono": "34121515060",
+   "dono": "34121515078",
    "nome": "Oroso",
    "provincia": "A Coruña",
    "vacas": 1842,
@@ -1498,7 +1498,7 @@
      1.0
     ]
    },
-   "dono": "34121515060",
+   "dono": "34121515078",
    "nome": "O Pino",
    "provincia": "A Coruña",
    "vacas": 2963,
@@ -2127,7 +2127,7 @@
      1.0
     ]
    },
-   "dono": "34121515092",
+   "dono": "34121515040",
    "nome": "Vimianzo",
    "provincia": "A Coruña",
    "vacas": 4021,
@@ -2726,7 +2726,7 @@
      1.0
     ]
    },
-   "dono": "34122727021",
+   "dono": "34122727065",
    "nome": "Xermade",
    "provincia": "Lugo",
    "vacas": 4793,
@@ -2774,7 +2774,7 @@
      1.0
     ]
    },
-   "dono": "34122727040",
+   "dono": "34123636020",
    "nome": "Guntín",
    "provincia": "Lugo",
    "vacas": 8235,
@@ -3017,7 +3017,7 @@
      1.0
     ]
    },
-   "dono": "34122727021",
+   "dono": "34122727065",
    "nome": "Muras",
    "provincia": "Lugo",
    "vacas": 3233,
@@ -3153,7 +3153,7 @@
      1.0
     ]
    },
-   "dono": "34122727040",
+   "dono": "34123636020",
    "nome": "Palas de Rei",
    "provincia": "Lugo",
    "vacas": 7111,
@@ -4463,7 +4463,7 @@
      1.0
     ]
    },
-   "dono": "34123232026",
+   "dono": "34123232054",
    "nome": "Coles",
    "provincia": "Ourense",
    "vacas": 183,
@@ -5956,7 +5956,7 @@
      1.0
     ]
    },
-   "dono": "34123232026",
+   "dono": "34123232054",
    "nome": "Vilamarín",
    "provincia": "Ourense",
    "vacas": 250,
@@ -7350,7 +7350,7 @@
      0.0662
     ]
    },
-   "dono": "34123636055",
+   "dono": "34123636039",
    "nome": "Tui",
    "provincia": "Pontevedra",
    "vacas": 29,
@@ -8181,10 +8181,11 @@
    },
    "nome": "Laxe",
    "territorio": [
-    "34121515040"
+    "34121515040",
+    "34121515092"
    ],
-   "vacas": 135,
-   "victorias": 0
+   "vacas": 4156,
+   "victorias": 1
   },
   "34121515041": {
    "cor": {
@@ -8422,26 +8423,6 @@
    ],
    "vacas": 3751,
    "victorias": 0
-  },
-  "34121515060": {
-   "cor": {
-    "colores": [
-     "#00a139",
-     "#fffe03"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.6364,
-     0.3636
-    ]
-   },
-   "nome": "Oroso",
-   "territorio": [
-    "34121515060",
-    "34121515066"
-   ],
-   "vacas": 4805,
-   "victorias": 1
   },
   "34121515061": {
    "cor": {
@@ -8734,10 +8715,12 @@
    },
    "nome": "Santiago de Compostela",
    "territorio": [
+    "34121515060",
+    "34121515066",
     "34121515078"
    ],
-   "vacas": 2361,
-   "victorias": 0
+   "vacas": 7166,
+   "victorias": 1
   },
   "34121515079": {
    "cor": {
@@ -8925,24 +8908,6 @@
     "34121515091"
    ],
    "vacas": 252,
-   "victorias": 0
-  },
-  "34121515092": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/15092.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Vimianzo",
-   "territorio": [
-    "34121515092"
-   ],
-   "vacas": 4021,
    "victorias": 0
   },
   "34121515093": {
@@ -9252,25 +9217,6 @@
    "vacas": 15810,
    "victorias": 2
   },
-  "34122727021": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/27021.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Xermade",
-   "territorio": [
-    "34122727021",
-    "34122727033"
-   ],
-   "vacas": 8026,
-   "victorias": 1
-  },
   "34122727026": {
    "cor": {
     "colores": [
@@ -9476,25 +9422,6 @@
    ],
    "vacas": 2422,
    "victorias": 0
-  },
-  "34122727040": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/27040.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Palas de Rei",
-   "territorio": [
-    "34122727023",
-    "34122727040"
-   ],
-   "vacas": 15346,
-   "victorias": 1
   },
   "34122727041": {
    "cor": {
@@ -9802,10 +9729,12 @@
    },
    "nome": "Vilalba",
    "territorio": [
+    "34122727021",
+    "34122727033",
     "34122727065"
    ],
-   "vacas": 9573,
-   "victorias": 0
+   "vacas": 17599,
+   "victorias": 1
   },
   "34122727066": {
    "cor": {
@@ -10254,25 +10183,6 @@
    "vacas": 477,
    "victorias": 1
   },
-  "34123232026": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/32026.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Coles",
-   "territorio": [
-    "34123232026",
-    "34123232087"
-   ],
-   "vacas": 433,
-   "victorias": 1
-  },
   "34123232027": {
    "cor": {
     "colores": [
@@ -10663,10 +10573,12 @@
    "nome": "Ourense",
    "territorio": [
     "34123232002",
-    "34123232054"
+    "34123232026",
+    "34123232054",
+    "34123232087"
    ],
-   "vacas": 172,
-   "victorias": 1
+   "vacas": 605,
+   "victorias": 2
   },
   "34123232056": {
    "cor": {
@@ -11550,10 +11462,12 @@
    },
    "nome": "Agolada",
    "territorio": [
+    "34122727023",
+    "34122727040",
     "34123636020"
    ],
-   "vacas": 2847,
-   "victorias": 0
+   "vacas": 18193,
+   "victorias": 1
   },
   "34123636021": {
    "cor": {
@@ -11837,10 +11751,11 @@
    },
    "nome": "O Porriño",
    "territorio": [
-    "34123636039"
+    "34123636039",
+    "34123636055"
    ],
-   "vacas": 16,
-   "victorias": 0
+   "vacas": 45,
+   "victorias": 1
   },
   "34123636040": {
    "cor": {
@@ -12091,27 +12006,6 @@
    "vacas": 237,
    "victorias": 0
   },
-  "34123636055": {
-   "cor": {
-    "colores": [
-     "#138fd0",
-     "#ffffff",
-     "#275ca1"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.6571,
-     0.2767,
-     0.0662
-    ]
-   },
-   "nome": "Tui",
-   "territorio": [
-    "34123636055"
-   ],
-   "vacas": 29,
-   "victorias": 0
-  },
   "34123636057": {
    "cor": {
     "colores": [
@@ -12227,6 +12121,6 @@
    "victorias": 0
   }
  },
- "episodio": 24,
+ "episodio": 26,
  "version": 1
 }

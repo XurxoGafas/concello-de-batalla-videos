@@ -337,3 +337,31 @@ Clasificación tras el episodio:
 - Vitorias: Cospeito (2), Paradela (2), Friol (2), Negueira de Muñiz (2), O Castro de Caldelas (2)
 - Vacas: Cospeito (36844), Paradela (16022), Sarria (16022), Friol (15810), Palas de Rei (15346)
 - Dueños que quedan: 241.
+
+## Episodio 25
+
+Portada: «Vimianzo ten tanto gando que non hai quen o aguante!» (frase 40, protagonista Vimianzo).
+
+- Batalla 73: **Tui** (29 🐄) ataca a **O Porriño** (16 🐄) → gana **O Porriño**; semilla `2938060863357162929`.
+- Batalla 74: **Laxe** (135 🐄) ataca a **Vimianzo** (4021 🐄) → gana **Laxe**; semilla `3261954425975316169`.
+- Batalla 75: **Coles** (433 🐄) ataca a **Ourense** (172 🐄) → gana **Ourense**; semilla `10348682737140887148`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Cospeito (2), Paradela (2), Friol (2), Negueira de Muñiz (2), O Castro de Caldelas (2)
+- Vacas: Cospeito (36844), Paradela (16022), Sarria (16022), Friol (15810), Palas de Rei (15346)
+- Dueños que quedan: 238.
+
+## Episodio 26
+
+Portada: «Moito gando, moita guerra: Palas de Rei multiplica!» (frase 36, protagonista Palas de Rei).
+
+- Batalla 76: **Agolada** (2847 🐄) ataca a **Palas de Rei** (15346 🐄) → gana **Agolada**; semilla `11837625389795004569`.
+- Batalla 77: **Santiago de Compostela** (2361 🐄) ataca a **Oroso** (4805 🐄) → gana **Santiago de Compostela**; semilla `892028873350110950`.
+- Batalla 78: **Vilalba** (9573 🐄) ataca a **Xermade** (8026 🐄) → gana **Vilalba**; semilla `18154388411808700496`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Cospeito (2), Paradela (2), Friol (2), Negueira de Muñiz (2), O Castro de Caldelas (2)
+- Vacas: Cospeito (36844), Agolada (18193), Vilalba (17599), Paradela (16022), Sarria (16022)
+- Dueños que quedan: 235.
