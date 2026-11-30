@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 84,
+ "batallas_jugadas": 90,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -173,7 +173,7 @@
      1.0
     ]
    },
-   "dono": "34121515008",
+   "dono": "34121515001",
    "nome": "Bergondo",
    "provincia": "A Coruña",
    "vacas": 64,
@@ -1298,7 +1298,7 @@
      1.0
     ]
    },
-   "dono": "34121515071",
+   "dono": "34121515067",
    "nome": "Noia",
    "provincia": "A Coruña",
    "vacas": 22,
@@ -1594,7 +1594,7 @@
      0.0601
     ]
    },
-   "dono": "34121515070",
+   "dono": "34122727065",
    "nome": "As Pontes de García Rodríguez",
    "provincia": "A Coruña",
    "vacas": 1855,
@@ -1620,7 +1620,7 @@
      1.0
     ]
    },
-   "dono": "34121515071",
+   "dono": "34121515067",
    "nome": "O Porto do Son",
    "provincia": "A Coruña",
    "vacas": 170,
@@ -3480,7 +3480,7 @@
      1.0
     ]
    },
-   "dono": "34122727053",
+   "dono": "34122727035",
    "nome": "A Ribeira de Piquín",
    "provincia": "Lugo",
    "vacas": 372,
@@ -3792,7 +3792,7 @@
      0.5
     ]
    },
-   "dono": "34122727066",
+   "dono": "34122727013",
    "nome": "Viveiro",
    "provincia": "Lugo",
    "vacas": 899,
@@ -4285,7 +4285,7 @@
      0.1377
     ]
    },
-   "dono": "34123232019",
+   "dono": "34123232061",
    "nome": "O Carballiño",
    "provincia": "Ourense",
    "vacas": 56,
@@ -7573,10 +7573,11 @@
    },
    "nome": "Abegondo",
    "territorio": [
-    "34121515001"
+    "34121515001",
+    "34121515008"
    ],
-   "vacas": 698,
-   "victorias": 0
+   "vacas": 762,
+   "victorias": 1
   },
   "34121515002": {
    "cor": {
@@ -7650,24 +7651,6 @@
    ],
    "vacas": 5671,
    "victorias": 1
-  },
-  "34121515008": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/15008.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Bergondo",
-   "territorio": [
-    "34121515008"
-   ],
-   "vacas": 64,
-   "victorias": 0
   },
   "34121515009": {
    "cor": {
@@ -8480,10 +8463,12 @@
    },
    "nome": "A Pobra do Caramiñal",
    "territorio": [
-    "34121515067"
+    "34121515057",
+    "34121515067",
+    "34121515071"
    ],
-   "vacas": 158,
-   "victorias": 0
+   "vacas": 350,
+   "victorias": 1
   },
   "34121515068": {
    "cor": {
@@ -8524,46 +8509,6 @@
    ],
    "vacas": 37,
    "victorias": 0
-  },
-  "34121515070": {
-   "cor": {
-    "colores": [
-     "#ff0000",
-     "#00c800",
-     "#e7c72e"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.4875,
-     0.4524,
-     0.0601
-    ]
-   },
-   "nome": "As Pontes de García Rodríguez",
-   "territorio": [
-    "34121515070"
-   ],
-   "vacas": 1855,
-   "victorias": 0
-  },
-  "34121515071": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/15071.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "O Porto do Son",
-   "territorio": [
-    "34121515057",
-    "34121515071"
-   ],
-   "vacas": 192,
-   "victorias": 1
   },
   "34121515072": {
    "cor": {
@@ -9094,10 +9039,11 @@
    "nome": "Cervo",
    "territorio": [
     "34122727013",
-    "34122727025"
+    "34122727025",
+    "34122727066"
    ],
-   "vacas": 1505,
-   "victorias": 1
+   "vacas": 2404,
+   "victorias": 2
   },
   "34122727014": {
    "cor": {
@@ -9345,10 +9291,11 @@
    "territorio": [
     "34122727004",
     "34122727018",
-    "34122727035"
+    "34122727035",
+    "34122727053"
    ],
-   "vacas": 8789,
-   "victorias": 2
+   "vacas": 9161,
+   "victorias": 3
   },
   "34122727037": {
    "cor": {
@@ -9506,24 +9453,6 @@
     "34122727051"
    ],
    "vacas": 3334,
-   "victorias": 0
-  },
-  "34122727053": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/27053.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "A Ribeira de Piquín",
-   "territorio": [
-    "34122727053"
-   ],
-   "vacas": 372,
    "victorias": 0
   },
   "34122727054": {
@@ -9694,32 +9623,14 @@
    },
    "nome": "Vilalba",
    "territorio": [
+    "34121515070",
     "34122727021",
     "34122727033",
     "34122727063",
     "34122727065"
    ],
-   "vacas": 19669,
-   "victorias": 2
-  },
-  "34122727066": {
-   "cor": {
-    "colores": [
-     "#ffffff",
-     "#1e7fcb"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.5,
-     0.5
-    ]
-   },
-   "nome": "Viveiro",
-   "territorio": [
-    "34122727066"
-   ],
-   "vacas": 899,
-   "victorias": 0
+   "vacas": 21524,
+   "victorias": 3
   },
   "34122727901": {
    "cor": {
@@ -10044,29 +9955,6 @@
     "34123232018"
    ],
    "vacas": 34,
-   "victorias": 0
-  },
-  "34123232019": {
-   "cor": {
-    "colores": [
-     "#fcdd09",
-     "#0f47af",
-     "#fefcf1",
-     "#3f6744"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.3411,
-     0.3267,
-     0.1944,
-     0.1377
-    ]
-   },
-   "nome": "O Carballiño",
-   "territorio": [
-    "34123232019"
-   ],
-   "vacas": 56,
    "victorias": 0
   },
   "34123232021": {
@@ -10622,10 +10510,11 @@
    },
    "nome": "Piñor",
    "territorio": [
+    "34123232019",
     "34123232061"
    ],
-   "vacas": 449,
-   "victorias": 0
+   "vacas": 505,
+   "victorias": 1
   },
   "34123232062": {
    "cor": {
@@ -12015,6 +11904,6 @@
    "victorias": 0
   }
  },
- "episodio": 28,
+ "episodio": 30,
  "version": 1
 }

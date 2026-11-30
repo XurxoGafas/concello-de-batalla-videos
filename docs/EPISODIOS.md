@@ -393,3 +393,31 @@ Clasificación tras el episodio:
 - Vitorias: Cospeito (2), Vilalba (2), Paradela (2), Friol (2), Negueira de Muñiz (2)
 - Vacas: Cospeito (36844), Vilalba (19669), Agolada (18193), Paradela (16022), Sarria (16022)
 - Dueños que quedan: 229.
+
+## Episodio 29
+
+Portada: «Piñor ten máis vacas! Bonus!» (frase 31, protagonista Piñor).
+
+- Batalla 85: **Piñor** (449 🐄) ataca a **O Carballiño** (56 🐄) → gana **Piñor**; semilla `17552819612331628624`.
+- Batalla 86: **O Porto do Son** (192 🐄) ataca a **A Pobra do Caramiñal** (158 🐄) → gana **A Pobra do Caramiñal**; semilla `3743010321827664956`.
+- Batalla 87: **Negueira de Muñiz** (8789 🐄) ataca a **A Ribeira de Piquín** (372 🐄) → gana **Negueira de Muñiz**; semilla `14950444415335167558`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Negueira de Muñiz (3), Cospeito (2), Vilalba (2), Paradela (2), Friol (2)
+- Vacas: Cospeito (36844), Vilalba (19669), Agolada (18193), Paradela (16022), Sarria (16022)
+- Dueños que quedan: 226.
+
+## Episodio 30
+
+Portada: «Vilalba saca o músculo bovino!» (frase 33, protagonista Vilalba).
+
+- Batalla 88: **Vilalba** (19669 🐄) ataca a **As Pontes de García Rodríguez** (1855 🐄) → gana **Vilalba**; semilla `1011413169679225126`.
+- Batalla 89: **Viveiro** (899 🐄) ataca a **Cervo** (1505 🐄) → gana **Cervo**; semilla `7186639594730651712`.
+- Batalla 90: **Bergondo** (64 🐄) ataca a **Abegondo** (698 🐄) → gana **Abegondo**; semilla `12628650141908105275`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Vilalba (3), Negueira de Muñiz (3), Cospeito (2), Paradela (2), Friol (2)
+- Vacas: Cospeito (36844), Vilalba (21524), Agolada (18193), Paradela (16022), Sarria (16022)
+- Dueños que quedan: 223.

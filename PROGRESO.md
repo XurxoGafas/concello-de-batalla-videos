@@ -701,3 +701,6 @@ Las entradas no se borran. Las nuevas se añaden al final.
 
 ## 2026-11-26 · Episodios 11–20
 - Generados y guardados en sesión (`python -m src.render.serie 10`, ≈10–11 min cada uno; picos ya por debajo de 0 dBTP con el limitador). Estado tras el 20 en `data/partida/estado_actual.json`.
+
+## 2026-11-30 · Episodios 21–30
+- Generados y guardados en sesión (`python -m src.render.serie 10`). Estado tras el 30 en `data/partida/estado_actual.json`.
