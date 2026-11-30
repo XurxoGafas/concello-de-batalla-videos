@@ -281,3 +281,31 @@ Clasificación tras el episodio:
 - Vitorias: Cospeito (2), Paradela (2), Friol (2), Negueira de Muñiz (2), Fornelos de Montes (2)
 - Vacas: Cospeito (36844), Paradela (16022), Sarria (16022), Friol (15810), Palas de Rei (15346)
 - Dueños que quedan: 253.
+
+## Episodio 21
+
+Portada: «Maceda presume de ubres… e con razón!» (frase 38, protagonista Maceda).
+
+- Batalla 61: **Taboada** (5868 🐄) ataca a **Portomarín** (4722 🐄) → gana **Taboada**; semilla `9969519437627416878`.
+- Batalla 62: **Maceda** (1665 🐄) ataca a **Xunqueira de Espadanedo** (327 🐄) → gana **Maceda**; semilla `3804938905334550748`.
+- Batalla 63: **Vilariño de Conso** (303 🐄) ataca a **Castrelo do Val** (68 🐄) → gana **Castrelo do Val**; semilla `7633192411127278245`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Cospeito (2), Paradela (2), Friol (2), Negueira de Muñiz (2), Fornelos de Montes (2)
+- Vacas: Cospeito (36844), Paradela (16022), Sarria (16022), Friol (15810), Palas de Rei (15346)
+- Dueños que quedan: 250.
+
+## Episodio 22
+
+Portada: «Monfero ten moito que ofrecer: leite, forza e moita vaca!» (frase 39, protagonista Monfero).
+
+- Batalla 64: **A Pobra de Trives** (839 🐄) ataca a **Quiroga** (243 🐄) → gana **A Pobra de Trives**; semilla `12913825207326784326`.
+- Batalla 65: **Monfero** (3565 🐄) ataca a **Cabanas** (62 🐄) → gana **Cabanas**; semilla `14975983573159028826`.
+- Batalla 66: **Oza Cesuras** (2522 🐄) ataca a **Aranga** (3589 🐄) → gana **Aranga**; semilla `5541712049015907141`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Cospeito (2), Paradela (2), Friol (2), Negueira de Muñiz (2), Fornelos de Montes (2)
+- Vacas: Cospeito (36844), Paradela (16022), Sarria (16022), Friol (15810), Palas de Rei (15346)
+- Dueños que quedan: 247.

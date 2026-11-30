@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 60,
+ "batallas_jugadas": 66,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -1139,7 +1139,7 @@
      0.3444
     ]
    },
-   "dono": "34121515050",
+   "dono": "34121515015",
    "nome": "Monfero",
    "provincia": "A Coruña",
    "vacas": 3565,
@@ -2203,7 +2203,7 @@
      1.0
     ]
    },
-   "dono": "34121515902",
+   "dono": "34121515003",
    "nome": "Oza Cesuras",
    "provincia": "A Coruña",
    "vacas": 2522,
@@ -3382,7 +3382,7 @@
      0.0952
     ]
    },
-   "dono": "34122727049",
+   "dono": "34122727060",
    "nome": "Portomarín",
    "provincia": "Lugo",
    "vacas": 4722,
@@ -3408,7 +3408,7 @@
      0.0963
     ]
    },
-   "dono": "34122727050",
+   "dono": "34123232063",
    "nome": "Quiroga",
    "provincia": "Lugo",
    "vacas": 243,
@@ -4739,7 +4739,7 @@
      0.157
     ]
    },
-   "dono": "34123232037",
+   "dono": "34123232043",
    "nome": "Xunqueira de Espadanedo",
    "provincia": "Ourense",
    "vacas": 327,
@@ -6071,7 +6071,7 @@
      1.0
     ]
    },
-   "dono": "34123232092",
+   "dono": "34123232021",
    "nome": "Vilariño de Conso",
    "provincia": "Ourense",
    "vacas": 303,
@@ -7609,10 +7609,11 @@
    },
    "nome": "Aranga",
    "territorio": [
-    "34121515003"
+    "34121515003",
+    "34121515902"
    ],
-   "vacas": 3589,
-   "victorias": 0
+   "vacas": 6111,
+   "victorias": 1
   },
   "34121515005": {
    "cor": {
@@ -7791,10 +7792,11 @@
    },
    "nome": "Cabanas",
    "territorio": [
-    "34121515015"
+    "34121515015",
+    "34121515050"
    ],
-   "vacas": 62,
-   "victorias": 0
+   "vacas": 3627,
+   "victorias": 1
   },
   "34121515017": {
    "cor": {
@@ -8334,25 +8336,6 @@
     "34121515049"
    ],
    "vacas": 1030,
-   "victorias": 0
-  },
-  "34121515050": {
-   "cor": {
-    "colores": [
-     "#008000",
-     "#f2f2f2"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.6556,
-     0.3444
-    ]
-   },
-   "nome": "Monfero",
-   "territorio": [
-    "34121515050"
-   ],
-   "vacas": 3565,
    "victorias": 0
   },
   "34121515051": {
@@ -9040,24 +9023,6 @@
    "vacas": 232,
    "victorias": 0
   },
-  "34121515902": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/15902.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Oza Cesuras",
-   "territorio": [
-    "34121515902"
-   ],
-   "vacas": 2522,
-   "victorias": 0
-  },
   "34122727001": {
    "cor": {
     "colores": [
@@ -9666,48 +9631,6 @@
    "vacas": 939,
    "victorias": 0
   },
-  "34122727049": {
-   "cor": {
-    "colores": [
-     "#ce0000",
-     "#ffd800",
-     "#ffffff"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.6818,
-     0.223,
-     0.0952
-    ]
-   },
-   "nome": "Portomarín",
-   "territorio": [
-    "34122727049"
-   ],
-   "vacas": 4722,
-   "victorias": 0
-  },
-  "34122727050": {
-   "cor": {
-    "colores": [
-     "#0b8837",
-     "#ffffff",
-     "#ffcb00"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.5559,
-     0.3478,
-     0.0963
-    ]
-   },
-   "nome": "Quiroga",
-   "territorio": [
-    "34122727050"
-   ],
-   "vacas": 243,
-   "victorias": 0
-  },
   "34122727051": {
    "cor": {
     "colores": [
@@ -9834,10 +9757,11 @@
    },
    "nome": "Taboada",
    "territorio": [
+    "34122727049",
     "34122727060"
    ],
-   "vacas": 5868,
-   "victorias": 0
+   "vacas": 10590,
+   "victorias": 1
   },
   "34122727061": {
    "cor": {
@@ -10336,10 +10260,11 @@
    },
    "nome": "Castrelo do Val",
    "territorio": [
-    "34123232021"
+    "34123232021",
+    "34123232092"
    ],
-   "vacas": 68,
-   "victorias": 0
+   "vacas": 371,
+   "victorias": 1
   },
   "34123232022": {
    "cor": {
@@ -10538,27 +10463,6 @@
    "vacas": 219,
    "victorias": 0
   },
-  "34123232037": {
-   "cor": {
-    "colores": [
-     "#194486",
-     "#ce1818",
-     "#ffffff"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.6761,
-     0.1668,
-     0.157
-    ]
-   },
-   "nome": "Xunqueira de Espadanedo",
-   "territorio": [
-    "34123232037"
-   ],
-   "vacas": 327,
-   "victorias": 0
-  },
   "34123232038": {
    "cor": {
     "colores": [
@@ -10648,10 +10552,11 @@
    },
    "nome": "Maceda",
    "territorio": [
+    "34123232037",
     "34123232043"
    ],
-   "vacas": 1665,
-   "victorias": 0
+   "vacas": 1992,
+   "victorias": 1
   },
   "34123232044": {
    "cor": {
@@ -11009,10 +10914,11 @@
    },
    "nome": "A Pobra de Trives",
    "territorio": [
+    "34122727050",
     "34123232063"
    ],
-   "vacas": 839,
-   "victorias": 0
+   "vacas": 1082,
+   "victorias": 1
   },
   "34123232065": {
    "cor": {
@@ -11455,24 +11361,6 @@
     "34123232091"
    ],
    "vacas": 311,
-   "victorias": 0
-  },
-  "34123232092": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/32092.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Vilariño de Conso",
-   "territorio": [
-    "34123232092"
-   ],
-   "vacas": 303,
    "victorias": 0
   },
   "34123636002": {
@@ -12442,6 +12330,6 @@
    "victorias": 0
   }
  },
- "episodio": 20,
+ "episodio": 22,
  "version": 1
 }
