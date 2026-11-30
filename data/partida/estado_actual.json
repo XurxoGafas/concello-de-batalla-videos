@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 78,
+ "batallas_jugadas": 84,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -1274,7 +1274,7 @@
      1.0
     ]
    },
-   "dono": "34121515056",
+   "dono": "34121515020",
    "nome": "Negreira",
    "provincia": "A Coruña",
    "vacas": 3135,
@@ -1423,7 +1423,7 @@
      1.0
     ]
    },
-   "dono": "34121515056",
+   "dono": "34121515020",
    "nome": "Outes",
    "provincia": "A Coruña",
    "vacas": 774,
@@ -3720,7 +3720,7 @@
      1.0
     ]
    },
-   "dono": "34122727063",
+   "dono": "34122727065",
    "nome": "O Valadouro",
    "provincia": "Lugo",
    "vacas": 2070,
@@ -4664,7 +4664,7 @@
      1.0
     ]
    },
-   "dono": "34123232086",
+   "dono": "34123232021",
    "nome": "A Gudiña",
    "provincia": "Ourense",
    "vacas": 456,
@@ -4687,7 +4687,7 @@
      1.0
     ]
    },
-   "dono": "34123232035",
+   "dono": "34123232013",
    "nome": "O Irixo",
    "provincia": "Ourense",
    "vacas": 219,
@@ -5011,7 +5011,7 @@
      1.0
     ]
    },
-   "dono": "34123232048",
+   "dono": "34123232021",
    "nome": "A Mezquita",
    "provincia": "Ourense",
    "vacas": 795,
@@ -5447,7 +5447,7 @@
      1.0
     ]
    },
-   "dono": "34123232066",
+   "dono": "34123232084",
    "nome": "Quintela de Leirado",
    "provincia": "Ourense",
    "vacas": 155,
@@ -5578,7 +5578,7 @@
      0.1664
     ]
    },
-   "dono": "34123232086",
+   "dono": "34123232021",
    "nome": "O Riós",
    "provincia": "Ourense",
    "vacas": 562,
@@ -5932,7 +5932,7 @@
      0.0554
     ]
    },
-   "dono": "34123232086",
+   "dono": "34123232021",
    "nome": "Viana do Bolo",
    "provincia": "Ourense",
    "vacas": 1511,
@@ -7854,10 +7854,12 @@
    "nome": "Carnota",
    "territorio": [
     "34121515020",
-    "34121515053"
+    "34121515053",
+    "34121515056",
+    "34121515062"
    ],
-   "vacas": 57,
-   "victorias": 1
+   "vacas": 3966,
+   "victorias": 2
   },
   "34121515021": {
    "cor": {
@@ -8361,25 +8363,6 @@
    ],
    "vacas": 461,
    "victorias": 0
-  },
-  "34121515056": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/15056.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Negreira",
-   "territorio": [
-    "34121515056",
-    "34121515062"
-   ],
-   "vacas": 3909,
-   "victorias": 1
   },
   "34121515058": {
    "cor": {
@@ -9679,24 +9662,6 @@
    "vacas": 4137,
    "victorias": 1
   },
-  "34122727063": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/27063.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "O Valadouro",
-   "territorio": [
-    "34122727063"
-   ],
-   "vacas": 2070,
-   "victorias": 0
-  },
   "34122727064": {
    "cor": {
     "colores": [
@@ -9731,10 +9696,11 @@
    "territorio": [
     "34122727021",
     "34122727033",
+    "34122727063",
     "34122727065"
    ],
-   "vacas": 17599,
-   "victorias": 1
+   "vacas": 19669,
+   "victorias": 2
   },
   "34122727066": {
    "cor": {
@@ -10000,10 +9966,11 @@
    },
    "nome": "Boborás",
    "territorio": [
-    "34123232013"
+    "34123232013",
+    "34123232035"
    ],
-   "vacas": 13,
-   "victorias": 0
+   "vacas": 232,
+   "victorias": 1
   },
   "34123232014": {
    "cor": {
@@ -10121,10 +10088,14 @@
    "nome": "Castrelo do Val",
    "territorio": [
     "34123232021",
+    "34123232034",
+    "34123232048",
+    "34123232071",
+    "34123232086",
     "34123232092"
    ],
-   "vacas": 371,
-   "victorias": 1
+   "vacas": 3695,
+   "victorias": 2
   },
   "34123232022": {
    "cor": {
@@ -10288,24 +10259,6 @@
    "vacas": 395,
    "victorias": 0
   },
-  "34123232035": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/32035.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "O Irixo",
-   "territorio": [
-    "34123232035"
-   ],
-   "vacas": 219,
-   "victorias": 0
-  },
   "34123232038": {
    "cor": {
     "colores": [
@@ -10444,23 +10397,6 @@
     "34123232046"
    ],
    "vacas": 260,
-   "victorias": 0
-  },
-  "34123232048": {
-   "cor": {
-    "colores": [
-     "#c57e4c"
-    ],
-    "fonte": "provisional",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "A Mezquita",
-   "territorio": [
-    "34123232048"
-   ],
-   "vacas": 795,
    "victorias": 0
   },
   "34123232049": {
@@ -10752,24 +10688,6 @@
    "vacas": 16,
    "victorias": 0
   },
-  "34123232066": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/32066.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Quintela de Leirado",
-   "territorio": [
-    "34123232066"
-   ],
-   "vacas": 155,
-   "victorias": 0
-  },
   "34123232068": {
    "cor": {
     "colores": [
@@ -11049,10 +10967,11 @@
    },
    "nome": "Verea",
    "territorio": [
+    "34123232066",
     "34123232084"
    ],
-   "vacas": 636,
-   "victorias": 0
+   "vacas": 791,
+   "victorias": 1
   },
   "34123232085": {
    "cor": {
@@ -11071,31 +10990,6 @@
    ],
    "vacas": 133,
    "victorias": 0
-  },
-  "34123232086": {
-   "cor": {
-    "colores": [
-     "#da121a",
-     "#fcdd09",
-     "#078930",
-     "#74b577"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.4083,
-     0.2914,
-     0.2449,
-     0.0554
-    ]
-   },
-   "nome": "Viana do Bolo",
-   "territorio": [
-    "34123232034",
-    "34123232071",
-    "34123232086"
-   ],
-   "vacas": 2529,
-   "victorias": 1
   },
   "34123232088": {
    "cor": {
@@ -12121,6 +12015,6 @@
    "victorias": 0
   }
  },
- "episodio": 26,
+ "episodio": 28,
  "version": 1
 }

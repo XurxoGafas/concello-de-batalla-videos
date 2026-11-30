@@ -365,3 +365,31 @@ Clasificación tras el episodio:
 - Vitorias: Cospeito (2), Paradela (2), Friol (2), Negueira de Muñiz (2), O Castro de Caldelas (2)
 - Vacas: Cospeito (36844), Agolada (18193), Vilalba (17599), Paradela (16022), Sarria (16022)
 - Dueños que quedan: 235.
+
+## Episodio 27
+
+Portada: «Verea vén con reforzo de gando!» (frase 35, protagonista Verea).
+
+- Batalla 79: **Viana do Bolo** (2529 🐄) ataca a **A Mezquita** (795 🐄) → gana **Viana do Bolo**; semilla `2485069710087748047`.
+- Batalla 80: **Quintela de Leirado** (155 🐄) ataca a **Verea** (636 🐄) → gana **Verea**; semilla `4090246863705119232`.
+- Batalla 81: **O Irixo** (219 🐄) ataca a **Boborás** (13 🐄) → gana **Boborás**; semilla `5872498351928474346`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Cospeito (2), Paradela (2), Friol (2), Negueira de Muñiz (2), Viana do Bolo (2)
+- Vacas: Cospeito (36844), Agolada (18193), Vilalba (17599), Paradela (16022), Sarria (16022)
+- Dueños que quedan: 232.
+
+## Episodio 28
+
+Portada: «As vacas de Vilalba pesan moito!» (frase 32, protagonista Vilalba).
+
+- Batalla 82: **O Valadouro** (2070 🐄) ataca a **Vilalba** (17599 🐄) → gana **Vilalba**; semilla `6574651488126736747`.
+- Batalla 83: **Viana do Bolo** (3324 🐄) ataca a **Castrelo do Val** (371 🐄) → gana **Castrelo do Val**; semilla `2267105898074775219`.
+- Batalla 84: **Negreira** (3909 🐄) ataca a **Carnota** (57 🐄) → gana **Carnota**; semilla `9709296596670838494`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Cospeito (2), Vilalba (2), Paradela (2), Friol (2), Negueira de Muñiz (2)
+- Vacas: Cospeito (36844), Vilalba (19669), Agolada (18193), Paradela (16022), Sarria (16022)
+- Dueños que quedan: 229.
