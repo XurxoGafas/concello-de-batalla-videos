@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 66,
+ "batallas_jugadas": 72,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -61,7 +61,7 @@
      1.0
     ]
    },
-   "dono": "34121515003",
+   "dono": "34121515027",
    "nome": "Aranga",
    "provincia": "A Coruña",
    "vacas": 3589,
@@ -668,7 +668,7 @@
      1.0
     ]
    },
-   "dono": "34121515030",
+   "dono": "34121515058",
    "nome": "A Coruña",
    "provincia": "A Coruña",
    "vacas": 7,
@@ -2203,7 +2203,7 @@
      1.0
     ]
    },
-   "dono": "34121515003",
+   "dono": "34121515027",
    "nome": "Oza Cesuras",
    "provincia": "A Coruña",
    "vacas": 2522,
@@ -2429,7 +2429,7 @@
      1.0
     ]
    },
-   "dono": "34122727009",
+   "dono": "34123232059",
    "nome": "Carballedo",
    "provincia": "Lugo",
    "vacas": 3912,
@@ -4310,7 +4310,7 @@
      1.0
     ]
    },
-   "dono": "34123232020",
+   "dono": "34123232003",
    "nome": "Cartelle",
    "provincia": "Ourense",
    "vacas": 159,
@@ -4786,7 +4786,7 @@
      0.4708
     ]
    },
-   "dono": "34123232039",
+   "dono": "34123232023",
    "nome": "Laza",
    "provincia": "Ourense",
    "vacas": 172,
@@ -4987,7 +4987,7 @@
      1.0
     ]
    },
-   "dono": "34123232047",
+   "dono": "34123232024",
    "nome": "A Merca",
    "provincia": "Ourense",
    "vacas": 81,
@@ -7596,25 +7596,6 @@
    "vacas": 242,
    "victorias": 0
   },
-  "34121515003": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/15003.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Aranga",
-   "territorio": [
-    "34121515003",
-    "34121515902"
-   ],
-   "vacas": 6111,
-   "victorias": 1
-  },
   "34121515005": {
    "cor": {
     "colores": [
@@ -7987,10 +7968,12 @@
    },
    "nome": "Coirós",
    "territorio": [
-    "34121515027"
+    "34121515003",
+    "34121515027",
+    "34121515902"
    ],
-   "vacas": 63,
-   "victorias": 0
+   "vacas": 6174,
+   "victorias": 1
   },
   "34121515028": {
    "cor": {
@@ -8029,24 +8012,6 @@
     "34121515029"
    ],
    "vacas": 2099,
-   "victorias": 0
-  },
-  "34121515030": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/15030.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "A Coruña",
-   "territorio": [
-    "34121515030"
-   ],
-   "vacas": 7,
    "victorias": 0
   },
   "34121515031": {
@@ -8431,10 +8396,11 @@
    },
    "nome": "Oleiros",
    "territorio": [
+    "34121515030",
     "34121515058"
    ],
-   "vacas": 28,
-   "victorias": 0
+   "vacas": 35,
+   "victorias": 1
   },
   "34121515059": {
    "cor": {
@@ -9123,24 +9089,6 @@
     "34122727007"
    ],
    "vacas": 1580,
-   "victorias": 0
-  },
-  "34122727009": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/27009.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Carballedo",
-   "territorio": [
-    "34122727009"
-   ],
-   "vacas": 3912,
    "victorias": 0
   },
   "34122727010": {
@@ -9953,10 +9901,11 @@
    },
    "nome": "A Arnoia",
    "territorio": [
-    "34123232003"
+    "34123232003",
+    "34123232020"
    ],
-   "vacas": 1,
-   "victorias": 0
+   "vacas": 160,
+   "victorias": 1
   },
   "34123232005": {
    "cor": {
@@ -10224,24 +10173,6 @@
    "vacas": 56,
    "victorias": 0
   },
-  "34123232020": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/32020.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Cartelle",
-   "territorio": [
-    "34123232020"
-   ],
-   "vacas": 159,
-   "victorias": 0
-  },
   "34123232021": {
    "cor": {
     "colores": [
@@ -10298,10 +10229,11 @@
    "nome": "O Castro de Caldelas",
    "territorio": [
     "34123232023",
-    "34123232029"
+    "34123232029",
+    "34123232039"
    ],
-   "vacas": 2467,
-   "victorias": 1
+   "vacas": 2639,
+   "victorias": 2
   },
   "34123232024": {
    "cor": {
@@ -10316,10 +10248,11 @@
    },
    "nome": "Celanova",
    "territorio": [
-    "34123232024"
+    "34123232024",
+    "34123232047"
    ],
-   "vacas": 396,
-   "victorias": 0
+   "vacas": 477,
+   "victorias": 1
   },
   "34123232026": {
    "cor": {
@@ -10481,25 +10414,6 @@
    "vacas": 1,
    "victorias": 0
   },
-  "34123232039": {
-   "cor": {
-    "colores": [
-     "#da121a",
-     "#ffffff"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.5292,
-     0.4708
-    ]
-   },
-   "nome": "Laza",
-   "territorio": [
-    "34123232039"
-   ],
-   "vacas": 172,
-   "victorias": 0
-  },
   "34123232040": {
    "cor": {
     "colores": [
@@ -10620,24 +10534,6 @@
     "34123232046"
    ],
    "vacas": 260,
-   "victorias": 0
-  },
-  "34123232047": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/32047.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "A Merca",
-   "territorio": [
-    "34123232047"
-   ],
-   "vacas": 81,
    "victorias": 0
   },
   "34123232048": {
@@ -10840,10 +10736,11 @@
    },
    "nome": "A Peroxa",
    "territorio": [
+    "34122727009",
     "34123232059"
    ],
-   "vacas": 646,
-   "victorias": 0
+   "vacas": 4558,
+   "victorias": 1
   },
   "34123232060": {
    "cor": {
@@ -12330,6 +12227,6 @@
    "victorias": 0
   }
  },
- "episodio": 22,
+ "episodio": 24,
  "version": 1
 }

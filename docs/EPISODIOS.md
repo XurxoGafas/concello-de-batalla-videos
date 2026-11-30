@@ -309,3 +309,31 @@ Clasificación tras el episodio:
 - Vitorias: Cospeito (2), Paradela (2), Friol (2), Negueira de Muñiz (2), Fornelos de Montes (2)
 - Vacas: Cospeito (36844), Paradela (16022), Sarria (16022), Friol (15810), Palas de Rei (15346)
 - Dueños que quedan: 247.
+
+## Episodio 23
+
+Portada: «Morte súbita! A Peroxa xa non respira!» (frase 42, protagonista A Peroxa).
+
+- Batalla 67: **Laza** (172 🐄) ataca a **O Castro de Caldelas** (2467 🐄) → gana **O Castro de Caldelas**; semilla `17578758299300337937`.
+- Batalla 68: **A Coruña** (7 🐄) ataca a **Oleiros** (28 🐄) → gana **Oleiros**; semilla `14914782461993601941`.
+- Batalla 69: **Carballedo** (3912 🐄) ataca a **A Peroxa** (646 🐄) → gana **A Peroxa**; semilla `10808040987875377393`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Cospeito (2), Paradela (2), Friol (2), Negueira de Muñiz (2), O Castro de Caldelas (2)
+- Vacas: Cospeito (36844), Paradela (16022), Sarria (16022), Friol (15810), Palas de Rei (15346)
+- Dueños que quedan: 244.
+
+## Episodio 24
+
+Portada: «Tanta vaca dálle moita forza a Celanova!» (frase 34, protagonista Celanova).
+
+- Batalla 70: **A Arnoia** (1 🐄) ataca a **Cartelle** (159 🐄) → gana **A Arnoia**; semilla `15680918508824115495`.
+- Batalla 71: **A Merca** (81 🐄) ataca a **Celanova** (396 🐄) → gana **Celanova**; semilla `6046454329174686309`.
+- Batalla 72: **Aranga** (6111 🐄) ataca a **Coirós** (63 🐄) → gana **Coirós**; semilla `2321261635486212092`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Cospeito (2), Paradela (2), Friol (2), Negueira de Muñiz (2), O Castro de Caldelas (2)
+- Vacas: Cospeito (36844), Paradela (16022), Sarria (16022), Friol (15810), Palas de Rei (15346)
+- Dueños que quedan: 241.
