@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 90,
+ "batallas_jugadas": 93,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -85,7 +85,7 @@
      1.0
     ]
    },
-   "dono": "34121515051",
+   "dono": "34121515035",
    "nome": "Ares",
    "provincia": "A Coruña",
    "vacas": 1,
@@ -105,7 +105,7 @@
      1.0
     ]
    },
-   "dono": "34121515005",
+   "dono": "34121515041",
    "nome": "Arteixo",
    "provincia": "A Coruña",
    "vacas": 399,
@@ -1167,7 +1167,7 @@
      0.4367
     ]
    },
-   "dono": "34121515051",
+   "dono": "34121515035",
    "nome": "Mugardos",
    "provincia": "A Coruña",
    "vacas": 107,
@@ -7474,7 +7474,7 @@
      1.0
     ]
    },
-   "dono": "34123636060",
+   "dono": "34123636015",
    "nome": "Vilagarcía de Arousa",
    "provincia": "Pontevedra",
    "vacas": 15,
@@ -7595,24 +7595,6 @@
     "34121515002"
    ],
    "vacas": 242,
-   "victorias": 0
-  },
-  "34121515005": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/15005.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Arteixo",
-   "territorio": [
-    "34121515005"
-   ],
-   "vacas": 399,
    "victorias": 0
   },
   "34121515006": {
@@ -8072,10 +8054,12 @@
    },
    "nome": "Fene",
    "territorio": [
-    "34121515035"
+    "34121515004",
+    "34121515035",
+    "34121515051"
    ],
-   "vacas": 92,
-   "victorias": 0
+   "vacas": 200,
+   "victorias": 1
   },
   "34121515036": {
    "cor": {
@@ -8186,10 +8170,11 @@
    },
    "nome": "A Laracha",
    "territorio": [
+    "34121515005",
     "34121515041"
    ],
-   "vacas": 1971,
-   "victorias": 0
+   "vacas": 2370,
+   "victorias": 1
   },
   "34121515043": {
    "cor": {
@@ -8288,26 +8273,6 @@
    ],
    "vacas": 1030,
    "victorias": 0
-  },
-  "34121515051": {
-   "cor": {
-    "colores": [
-     "#f2ca3e",
-     "#558fca"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.5633,
-     0.4367
-    ]
-   },
-   "nome": "Mugardos",
-   "territorio": [
-    "34121515004",
-    "34121515051"
-   ],
-   "vacas": 108,
-   "victorias": 1
   },
   "34121515052": {
    "cor": {
@@ -11146,10 +11111,11 @@
     "34121515033",
     "34123636010",
     "34123636015",
-    "34123636056"
+    "34123636056",
+    "34123636060"
    ],
-   "vacas": 378,
-   "victorias": 1
+   "vacas": 393,
+   "victorias": 2
   },
   "34123636016": {
    "cor": {
@@ -11825,24 +11791,6 @@
    "vacas": 3088,
    "victorias": 0
   },
-  "34123636060": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/36060.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Vilagarcía de Arousa",
-   "territorio": [
-    "34123636060"
-   ],
-   "vacas": 15,
-   "victorias": 0
-  },
   "34123636061": {
    "cor": {
     "colores": [
@@ -11904,6 +11852,6 @@
    "victorias": 0
   }
  },
- "episodio": 30,
+ "episodio": 31,
  "version": 1
 }

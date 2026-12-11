@@ -421,3 +421,17 @@ Clasificación tras el episodio:
 - Vitorias: Vilalba (3), Negueira de Muñiz (3), Cospeito (2), Paradela (2), Friol (2)
 - Vacas: Cospeito (36844), Vilalba (21524), Agolada (18193), Paradela (16022), Sarria (16022)
 - Dueños que quedan: 223.
+
+## Episodio 31
+
+Portada: «Aquí o que importa é o tamaño… do gando! A Laracha!» (frase 37, protagonista A Laracha).
+
+- Batalla 91: **Mugardos** (108 🐄) ataca a **Fene** (92 🐄) → gana **Fene**; semilla `13589540618542283128`.
+- Batalla 92: **Arteixo** (399 🐄) ataca a **A Laracha** (1971 🐄) → gana **A Laracha**; semilla `18233813287623738836`.
+- Batalla 93: **Vilagarcía de Arousa** (15 🐄) ataca a **Cuntis** (378 🐄) → gana **Cuntis**; semilla `13442896189507049276`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Vilalba (3), Negueira de Muñiz (3), Cospeito (2), Paradela (2), Friol (2)
+- Vacas: Cospeito (36844), Vilalba (21524), Agolada (18193), Paradela (16022), Sarria (16022)
+- Dueños que quedan: 220.
