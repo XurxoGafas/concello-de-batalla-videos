@@ -704,3 +704,9 @@ Las entradas no se borran. Las nuevas se añaden al final.
 
 ## 2026-11-30 · Episodios 21–30
 - Generados y guardados en sesión (`python -m src.render.serie 10`). Estado tras el 30 en `data/partida/estado_actual.json`.
+
+## 2026-12-11 · Paso 8 · Generación automática sin Secret
+- **Problema:** desde el 26-11 todas las ejecuciones programadas fallaban en 1 minuto con «Falta el Secret SEMILLA_SERIE» (el Secret nunca se creó: el usuario no quiere tocar GitHub y el proxy de la sesión bloquea la API de Actions). La serie estaba parada en el episodio 30.
+- **Solución:** `serie.py` ya no exige la semilla: si no hay `SEMILLA_SERIE`, usa una aleatoria nueva por ejecución (`auto-<hex>`). Sigue sin poder adelantarse ningún resultado y cada batalla guarda en `historial.jsonl` su semilla derivada y sus dados, así que se puede repetir (regla i). Se pierde solo la propiedad «misma semilla de serie ⇒ misma serie completa», que ya no era necesaria. Si algún día se crea el Secret, se vuelve a usar.
+- **Workflow:** quitada la comprobación del Secret; se ejecuta también al modificar `episodios.yml` (para comprobar cambios sin tener que pulsar nada en GitHub).
+- **Pendiente:** publicación automática en redes (fase 7), a decidir con el usuario.

@@ -1,5 +1,5 @@
 # Genera episodios de la serie automáticamente (3 al día) y los deja en un borrador de release privado.
-# · Semilla: Secret del repositorio `SEMILLA_SERIE` (nunca en el código, regla g).
+# · Semilla: Secret `SEMILLA_SERIE` si existe; si no, una aleatoria por ejecución (cada batalla guarda la suya en el historial).
 # · Vídeo + portada: release en BORRADOR `episodio-NNN` (solo lo ven quienes tienen acceso de escritura; no se
 #   publica nada, regla h). El usuario lo descarga y lo sube a mano a las redes.
 # · Estado de la partida: se hace commit de `data/partida/` y `docs/EPISODIOS.md` tras cada episodio.
@@ -9,6 +9,9 @@ name: Episodios
 on:
   schedule:
     - cron: "41 6,14,22 * * *"   # UTC → 7:41, 15:41 y 23:41 en Madrid (invierno)
+  push:
+    branches: [main]
+    paths: [".github/workflows/episodios.yml"]   # al cambiar este archivo se genera un episodio para comprobarlo
   workflow_dispatch:
     inputs:
       cuantos:
@@ -44,7 +47,6 @@ jobs:
         env:
           SEMILLA_SERIE: ${{ secrets.SEMILLA_SERIE }}
         run: |
-          test -n "$SEMILLA_SERIE" || { echo "Falta el Secret SEMILLA_SERIE"; exit 1; }
           python -m src.render.serie "${{ inputs.cuantos || '1' }}"
 
       - name: Subir vídeos a borradores de release

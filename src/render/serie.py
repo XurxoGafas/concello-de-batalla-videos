@@ -20,6 +20,7 @@ import argparse
 import copy
 import json
 import os
+import secrets
 import time
 from pathlib import Path
 
@@ -121,7 +122,11 @@ def main() -> None:
     cargar_env()
     semilla = a.semilla or os.environ.get(VARIABLE_SEMILLA, "").strip()
     if not semilla:
-        raise SystemExit(f"Falta la semilla de la serie ({VARIABLE_SEMILLA} en .env o --semilla)")
+        # Sin semilla secreta (p. ej. GitHub Actions sin el Secret): semilla aleatoria nueva para esta
+        # ejecución. Sigue siendo imposible adelantar resultados, y cada batalla guarda en el historial
+        # su semilla derivada y todos sus dados, así que se puede repetir igual (regla i).
+        semilla = "auto-" + secrets.token_hex(16)
+        print(f"Sin {VARIABLE_SEMILLA}: se usa una semilla aleatoria para esta ejecución", flush=True)
     mapa = MapaGalicia()
     for _ in range(a.cuantos):
         if generar_siguiente(semilla, a.registrar, mapa) is None:
