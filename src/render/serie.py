@@ -27,8 +27,9 @@ from pathlib import Path
 from src.audio.mezcla import medir_lufs, poner_audio
 from src.motor import momentos
 from src.motor.persistencia import (RUTA_ESTADO, RUTA_HISTORIAL, VARIABLE_SEMILLA, anadir_al_historial, cargar_estado,
-                                    guardar_estado, jugar_episodio, nueva_partida)
+                                    guardar_estado, jugar_episodio, leer_historial, nueva_partida)
 from src.motor.estado import partida_terminada
+from src.publicar import descripcion as D
 from src.render import estilo as E
 from src.render import ranking as R
 from src.render.escenas import Montaje, construir_episodio, renderizar
@@ -89,6 +90,22 @@ def registrar(estado: dict, semilla: str, montaje: Montaje, *, ruta_estado: Path
     return final
 
 
+def textos_publicacion(estado_antes: dict, final: dict, portada, registros: list[dict]) -> dict:
+    """Título y descripción del episodio para las redes (ver `src/publicar/descripcion.py`)."""
+    nombre = lambda i: estado_antes["donos"][i]["nome"]
+    batallas = [(nombre(r["atacante"]), nombre(r["defensor"]), nombre(r["ganador"])) for r in registros]
+    campion = nombre(next(iter(final["donos"]))) if partida_terminada(final) else None
+    n = final["episodio"]
+    return {"titulo": D.titulo(n, portada.texto),
+            "descripcion": D.descripcion(n, portada.texto, batallas, len(final["donos"]), campion)}
+
+
+def guardar_textos(estado_antes: dict, final: dict, portada, ruta: Path, ruta_historial: Path = RUTA_HISTORIAL) -> None:
+    registros = [r for r in leer_historial(ruta_historial) if r["episodio"] == final["episodio"]]
+    ruta.write_text(json.dumps(textos_publicacion(estado_antes, final, portada, registros), ensure_ascii=False, indent=1),
+                    encoding="utf-8")
+
+
 def generar_siguiente(semilla: str, solo_registrar: bool = False, mapa: MapaGalicia | None = None) -> dict | None:
     """Genera (vídeo con sonido) y registra el siguiente episodio de la partida. `None` si la serie ya acabó."""
     t0 = time.time()
@@ -109,6 +126,8 @@ def generar_siguiente(semilla: str, solo_registrar: bool = False, mapa: MapaGali
         sin.unlink()
         print(con, medir_lufs(con), f"({time.time() - t0:.0f} s)", flush=True)
     final = registrar(estado, semilla, m)
+    if not solo_registrar:
+        guardar_textos(estado, final, m.escenas[0].portada, CARPETA_VIDEOS / f"episodio_{n:03d}.json")
     print(f"Episodio {n} guardado en data/partida/ y docs/EPISODIOS.md", flush=True)
     return final
 

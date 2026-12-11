@@ -3,15 +3,14 @@
 # · Vídeo + portada: release en BORRADOR `episodio-NNN` (solo lo ven quienes tienen acceso de escritura; no se
 #   publica nada, regla h). El usuario lo descarga y lo sube a mano a las redes.
 # · Estado de la partida: se hace commit de `data/partida/` y `docs/EPISODIOS.md` tras cada episodio.
+# · Publicación: si existe el Secret `BUFFER_API_KEY`, cada episodio nuevo se publica en público en TikTok,
+#   Instagram y YouTube vía Buffer (decisión del usuario, 2026-12-11). Sin él, no se publica nada.
 # · Al terminar la serie, las ejecuciones acaban sin hacer nada.
 name: Episodios
 
 on:
   schedule:
     - cron: "41 6,14,22 * * *"   # UTC → 7:41, 15:41 y 23:41 en Madrid (invierno)
-  push:
-    branches: [main]
-    paths: [".github/workflows/episodios.yml"]   # al cambiar este archivo se genera un episodio para comprobarlo
   workflow_dispatch:
     inputs:
       cuantos:
@@ -60,6 +59,15 @@ jobs:
             gh release create "episodio-$n" --draft --target "$GITHUB_SHA" --title "Episodio $((10#$n))" \
               --notes "$notas" "$v" "output/episodios/episodio_${n}_portada.png"
           done
+
+      - name: Publicar en TikTok, Instagram y YouTube (Buffer)
+        continue-on-error: true
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: |
+          shopt -s nullglob
+          eps=(); for t in output/episodios/episodio_*.json; do n=$(basename "$t" .json); eps+=($((10#${n#episodio_}))); done
+          test ${#eps[@]} -gt 0 && python -m src.publicar.buffer "${eps[@]}"
 
       - name: Guardar el estado de la partida
         run: |
