@@ -435,3 +435,17 @@ Clasificación tras el episodio:
 - Vitorias: Vilalba (3), Negueira de Muñiz (3), Cospeito (2), Paradela (2), Friol (2)
 - Vacas: Cospeito (36844), Vilalba (21524), Agolada (18193), Paradela (16022), Sarria (16022)
 - Dueños que quedan: 220.
+
+## Episodio 32
+
+Portada: «Vilalba presume de ubres… e con razón!» (frase 38, protagonista Vilalba).
+
+- Batalla 94: **Forcarei** (2410 🐄) ataca a **A Lama** (812 🐄) → gana **Forcarei**; semilla `15358206279558043198`.
+- Batalla 95: **Cabanas** (3627 🐄) ataca a **Vilalba** (21524 🐄) → gana **Cabanas**; semilla `8120142728410476633`.
+- Batalla 96: **As Nogais** (1747 🐄) ataca a **Triacastela** (4137 🐄) → gana **Triacastela**; semilla `15698848648862050591`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Negueira de Muñiz (3), Cospeito (2), Cabanas (2), Paradela (2), Friol (2)
+- Vacas: Cospeito (36844), Cabanas (25151), Agolada (18193), Paradela (16022), Sarria (16022)
+- Dueños que quedan: 217.
