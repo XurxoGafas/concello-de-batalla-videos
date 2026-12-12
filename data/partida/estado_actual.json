@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 96,
+ "batallas_jugadas": 99,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -1889,7 +1889,7 @@
      0.0717
     ]
    },
-   "dono": "34121515082",
+   "dono": "34121515013",
    "nome": "Teo",
    "provincia": "A Coruña",
    "vacas": 190,
@@ -4613,7 +4613,7 @@
      0.1633
     ]
    },
-   "dono": "34123232032",
+   "dono": "34123232082",
    "nome": "Xinzo de Limia",
    "provincia": "Ourense",
    "vacas": 395,
@@ -5447,7 +5447,7 @@
      1.0
     ]
    },
-   "dono": "34123232084",
+   "dono": "34123232027",
    "nome": "Quintela de Leirado",
    "provincia": "Ourense",
    "vacas": 155,
@@ -5881,7 +5881,7 @@
      0.3228
     ]
    },
-   "dono": "34123232084",
+   "dono": "34123232027",
    "nome": "Verea",
    "provincia": "Ourense",
    "vacas": 636,
@@ -7702,10 +7702,11 @@
    },
    "nome": "Brión",
    "territorio": [
-    "34121515013"
+    "34121515013",
+    "34121515082"
    ],
-   "vacas": 1834,
-   "victorias": 0
+   "vacas": 2024,
+   "victorias": 1
   },
   "34121515014": {
    "cor": {
@@ -8673,27 +8674,6 @@
     "34121515081"
    ],
    "vacas": 1198,
-   "victorias": 0
-  },
-  "34121515082": {
-   "cor": {
-    "colores": [
-     "#0071bc",
-     "#f9cb1a",
-     "#000000"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.8145,
-     0.1137,
-     0.0717
-    ]
-   },
-   "nome": "Teo",
-   "territorio": [
-    "34121515082"
-   ],
-   "vacas": 190,
    "victorias": 0
   },
   "34121515084": {
@@ -9992,10 +9972,12 @@
    "territorio": [
     "34123232027",
     "34123232033",
-    "34123232064"
+    "34123232064",
+    "34123232066",
+    "34123232084"
    ],
-   "vacas": 44,
-   "victorias": 1
+   "vacas": 835,
+   "victorias": 2
   },
   "34123232028": {
    "cor": {
@@ -10053,29 +10035,6 @@
    ],
    "vacas": 181,
    "victorias": 1
-  },
-  "34123232032": {
-   "cor": {
-    "colores": [
-     "#fece02",
-     "#e6e1db",
-     "#409c39",
-     "#440108"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.3015,
-     0.2836,
-     0.2517,
-     0.1633
-    ]
-   },
-   "nome": "Xinzo de Limia",
-   "territorio": [
-    "34123232032"
-   ],
-   "vacas": 395,
-   "victorias": 0
   },
   "34123232038": {
    "cor": {
@@ -10749,10 +10708,11 @@
    },
    "nome": "Trasmiras",
    "territorio": [
+    "34123232032",
     "34123232082"
    ],
-   "vacas": 114,
-   "victorias": 0
+   "vacas": 509,
+   "victorias": 1
   },
   "34123232083": {
    "cor": {
@@ -10771,26 +10731,6 @@
    ],
    "vacas": 1404,
    "victorias": 0
-  },
-  "34123232084": {
-   "cor": {
-    "colores": [
-     "#eac102",
-     "#008f4c"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.6772,
-     0.3228
-    ]
-   },
-   "nome": "Verea",
-   "territorio": [
-    "34123232066",
-    "34123232084"
-   ],
-   "vacas": 791,
-   "victorias": 1
   },
   "34123232085": {
    "cor": {
@@ -11800,6 +11740,6 @@
    "victorias": 0
   }
  },
- "episodio": 32,
+ "episodio": 33,
  "version": 1
 }

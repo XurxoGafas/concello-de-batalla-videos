@@ -449,3 +449,17 @@ Clasificación tras el episodio:
 - Vitorias: Negueira de Muñiz (3), Cospeito (2), Cabanas (2), Paradela (2), Friol (2)
 - Vacas: Cospeito (36844), Cabanas (25151), Agolada (18193), Paradela (16022), Sarria (16022)
 - Dueños que quedan: 217.
+
+## Episodio 33
+
+Portada: «Brión ten moito que ofrecer: leite, forza e moita vaca!» (frase 39, protagonista Brión).
+
+- Batalla 97: **Trasmiras** (114 🐄) ataca a **Xinzo de Limia** (395 🐄) → gana **Trasmiras**; semilla `10831865660637333176`.
+- Batalla 98: **Brión** (1834 🐄) ataca a **Teo** (190 🐄) → gana **Brión**; semilla `9866209085540294971`.
+- Batalla 99: **Verea** (791 🐄) ataca a **Cortegada** (44 🐄) → gana **Cortegada**; semilla `14894591147432299643`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Negueira de Muñiz (3), Cospeito (2), Cabanas (2), Paradela (2), Friol (2)
+- Vacas: Cospeito (36844), Cabanas (25151), Agolada (18193), Paradela (16022), Sarria (16022)
+- Dueños que quedan: 214.
