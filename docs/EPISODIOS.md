@@ -477,3 +477,17 @@ Clasificación tras el episodio:
 - Vitorias: Negueira de Muñiz (3), Cospeito (2), Cabanas (2), Paradela (2), Friol (2)
 - Vacas: Cospeito (36844), Cabanas (25151), Agolada (18193), Paradela (16022), Sarria (16022)
 - Dueños que quedan: 211.
+
+## Episodio 35
+
+Portada: «Ortigueira ten tanto gando que non hai quen o aguante!» (frase 40, protagonista Ortigueira).
+
+- Batalla 103: **Ortigueira** (2249 🐄) ataca a **Cedeira** (1213 🐄) → gana **Ortigueira**; semilla `12390271140075228763`.
+- Batalla 104: **Corcubión** (9 🐄) ataca a **Cee** (265 🐄) → gana **Corcubión**; semilla `3072808745169834965`.
+- Batalla 105: **Trabada** (3063 🐄) ataca a **Burela** (1009 🐄) → gana **Burela**; semilla `14688023887307960772`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Negueira de Muñiz (3), Cospeito (2), Cabanas (2), Paradela (2), Friol (2)
+- Vacas: Cospeito (36844), Cabanas (25151), Agolada (18193), Paradela (16022), Sarria (16022)
+- Dueños que quedan: 208.

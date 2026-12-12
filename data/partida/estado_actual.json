@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 102,
+ "batallas_jugadas": 105,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -502,7 +502,7 @@
      0.4044
     ]
    },
-   "dono": "34121515022",
+   "dono": "34121515061",
    "nome": "Cedeira",
    "provincia": "A Coruña",
    "vacas": 1213,
@@ -529,7 +529,7 @@
      0.085
     ]
    },
-   "dono": "34121515023",
+   "dono": "34121515028",
    "nome": "Cee",
    "provincia": "A Coruña",
    "vacas": 265,
@@ -2871,7 +2871,7 @@
      0.043
     ]
    },
-   "dono": "34122727061",
+   "dono": "34122727902",
    "nome": "Lourenzá",
    "provincia": "Lugo",
    "vacas": 716,
@@ -3674,7 +3674,7 @@
      0.1201
     ]
    },
-   "dono": "34122727061",
+   "dono": "34122727902",
    "nome": "Trabada",
    "provincia": "Lugo",
    "vacas": 2347,
@@ -7849,48 +7849,6 @@
    "vacas": 708,
    "victorias": 0
   },
-  "34121515022": {
-   "cor": {
-    "colores": [
-     "#ffd800",
-     "#006132"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.5956,
-     0.4044
-    ]
-   },
-   "nome": "Cedeira",
-   "territorio": [
-    "34121515022"
-   ],
-   "vacas": 1213,
-   "victorias": 0
-  },
-  "34121515023": {
-   "cor": {
-    "colores": [
-     "#018944",
-     "#f3d31c",
-     "#e11f1d",
-     "#290906"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.4069,
-     0.3146,
-     0.1935,
-     0.085
-    ]
-   },
-   "nome": "Cee",
-   "territorio": [
-    "34121515023"
-   ],
-   "vacas": 265,
-   "victorias": 0
-  },
   "34121515024": {
    "cor": {
     "colores": [
@@ -7961,10 +7919,11 @@
    },
    "nome": "Corcubión",
    "territorio": [
+    "34121515023",
     "34121515028"
    ],
-   "vacas": 9,
-   "victorias": 0
+   "vacas": 274,
+   "victorias": 1
   },
   "34121515029": {
    "cor": {
@@ -8375,10 +8334,11 @@
    },
    "nome": "Ortigueira",
    "territorio": [
+    "34121515022",
     "34121515061"
    ],
-   "vacas": 2249,
-   "victorias": 0
+   "vacas": 3462,
+   "victorias": 1
   },
   "34121515064": {
    "cor": {
@@ -9482,28 +9442,6 @@
    "vacas": 10590,
    "victorias": 1
   },
-  "34122727061": {
-   "cor": {
-    "colores": [
-     "#0f47af",
-     "#ffffff",
-     "#078930"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.451,
-     0.4288,
-     0.1201
-    ]
-   },
-   "nome": "Trabada",
-   "territorio": [
-    "34122727027",
-    "34122727061"
-   ],
-   "vacas": 3063,
-   "victorias": 1
-  },
   "34122727062": {
    "cor": {
     "colores": [
@@ -9581,10 +9519,12 @@
    "nome": "Burela",
    "territorio": [
     "34122727019",
+    "34122727027",
+    "34122727061",
     "34122727902"
    ],
-   "vacas": 1009,
-   "victorias": 1
+   "vacas": 4072,
+   "victorias": 2
   },
   "34123232001": {
    "cor": {
@@ -11679,6 +11619,6 @@
    "victorias": 0
   }
  },
- "episodio": 34,
+ "episodio": 35,
  "version": 1
 }
