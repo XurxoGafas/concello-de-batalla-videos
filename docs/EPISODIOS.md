@@ -463,3 +463,17 @@ Clasificación tras el episodio:
 - Vitorias: Negueira de Muñiz (3), Cospeito (2), Cabanas (2), Paradela (2), Friol (2)
 - Vacas: Cospeito (36844), Cabanas (25151), Agolada (18193), Paradela (16022), Sarria (16022)
 - Dueños que quedan: 214.
+
+## Episodio 34
+
+Portada: «Tanta vaca dálle moita forza ao Pereiro de Aguiar!» (frase 34, protagonista O Pereiro de Aguiar).
+
+- Batalla 100: **Vilamartín de Valdeorras** (69 🐄) ataca a **O Barco de Valdeorras** (146 🐄) → gana **Vilamartín de Valdeorras**; semilla `12118330272326937311`.
+- Batalla 101: **Taboadela** (198 🐄) ataca a **San Cibrao das Viñas** (14 🐄) → gana **Taboadela**; semilla `995076882098328842`.
+- Batalla 102: **Nogueira de Ramuín** (85 🐄) ataca a **O Pereiro de Aguiar** (179 🐄) → gana **O Pereiro de Aguiar**; semilla `5434801119190325161`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Negueira de Muñiz (3), Cospeito (2), Cabanas (2), Paradela (2), Friol (2)
+- Vacas: Cospeito (36844), Cabanas (25151), Agolada (18193), Paradela (16022), Sarria (16022)
+- Dueños que quedan: 211.

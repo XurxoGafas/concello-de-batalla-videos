@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 99,
+ "batallas_jugadas": 102,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -4055,7 +4055,7 @@
      0.04
     ]
    },
-   "dono": "34123232009",
+   "dono": "34123232088",
    "nome": "O Barco de Valdeorras",
    "provincia": "Ourense",
    "vacas": 3,
@@ -4236,7 +4236,7 @@
      1.0
     ]
    },
-   "dono": "34123232009",
+   "dono": "34123232088",
    "nome": "Carballeda de Valdeorras",
    "provincia": "Ourense",
    "vacas": 143,
@@ -5109,7 +5109,7 @@
      0.0511
     ]
    },
-   "dono": "34123232052",
+   "dono": "34123232058",
    "nome": "Nogueira de Ramuín",
    "provincia": "Ourense",
    "vacas": 85,
@@ -5664,7 +5664,7 @@
      1.0
     ]
    },
-   "dono": "34123232075",
+   "dono": "34123232079",
    "nome": "San Cibrao das Viñas",
    "provincia": "Ourense",
    "vacas": 14,
@@ -9696,30 +9696,6 @@
    "vacas": 2,
    "victorias": 1
   },
-  "34123232009": {
-   "cor": {
-    "colores": [
-     "#ed2d38",
-     "#ffffff",
-     "#5cbdda",
-     "#aa4754"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.4583,
-     0.2828,
-     0.2189,
-     0.04
-    ]
-   },
-   "nome": "O Barco de Valdeorras",
-   "territorio": [
-    "34123232009",
-    "34123232017"
-   ],
-   "vacas": 146,
-   "victorias": 1
-  },
   "34123232010": {
    "cor": {
     "colores": [
@@ -10231,29 +10207,6 @@
    "vacas": 357,
    "victorias": 0
   },
-  "34123232052": {
-   "cor": {
-    "colores": [
-     "#078930",
-     "#0f47af",
-     "#feee70",
-     "#97b930"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.4167,
-     0.3469,
-     0.1852,
-     0.0511
-    ]
-   },
-   "nome": "Nogueira de Ramuín",
-   "territorio": [
-    "34123232052"
-   ],
-   "vacas": 85,
-   "victorias": 0
-  },
   "34123232053": {
    "cor": {
     "colores": [
@@ -10343,10 +10296,11 @@
    },
    "nome": "O Pereiro de Aguiar",
    "territorio": [
+    "34123232052",
     "34123232058"
    ],
-   "vacas": 179,
-   "victorias": 0
+   "vacas": 264,
+   "victorias": 1
   },
   "34123232059": {
    "cor": {
@@ -10583,24 +10537,6 @@
    "vacas": 98,
    "victorias": 0
   },
-  "34123232075": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/32075.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "San Cibrao das Viñas",
-   "territorio": [
-    "34123232075"
-   ],
-   "vacas": 14,
-   "victorias": 0
-  },
   "34123232076": {
    "cor": {
     "colores": [
@@ -10669,10 +10605,11 @@
    },
    "nome": "Taboadela",
    "territorio": [
+    "34123232075",
     "34123232079"
    ],
-   "vacas": 198,
-   "victorias": 0
+   "vacas": 212,
+   "victorias": 1
   },
   "34123232080": {
    "cor": {
@@ -10763,10 +10700,12 @@
    },
    "nome": "Vilamartín de Valdeorras",
    "territorio": [
+    "34123232009",
+    "34123232017",
     "34123232088"
    ],
-   "vacas": 69,
-   "victorias": 0
+   "vacas": 215,
+   "victorias": 1
   },
   "34123232089": {
    "cor": {
@@ -11740,6 +11679,6 @@
    "victorias": 0
   }
  },
- "episodio": 33,
+ "episodio": 34,
  "version": 1
 }
