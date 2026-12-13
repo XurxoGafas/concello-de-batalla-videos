@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 108,
+ "batallas_jugadas": 111,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -290,7 +290,7 @@
      1.0
     ]
    },
-   "dono": "34121515013",
+   "dono": "34121515074",
    "nome": "Brión",
    "provincia": "A Coruña",
    "vacas": 1834,
@@ -1889,7 +1889,7 @@
      0.0717
     ]
    },
-   "dono": "34121515013",
+   "dono": "34121515074",
    "nome": "Teo",
    "provincia": "A Coruña",
    "vacas": 190,
@@ -2918,7 +2918,7 @@
      1.0
     ]
    },
-   "dono": "34122727029",
+   "dono": "34122727015",
    "nome": "Meira",
    "provincia": "Lugo",
    "vacas": 1849,
@@ -6431,7 +6431,7 @@
      0.32
     ]
    },
-   "dono": "34123636017",
+   "dono": "34121515012",
    "nome": "A Estrada",
    "provincia": "Pontevedra",
    "vacas": 3295,
@@ -7667,29 +7667,11 @@
    "nome": "Boqueixón",
    "territorio": [
     "34121515012",
-    "34121515089"
+    "34121515089",
+    "34123636017"
    ],
-   "vacas": 2557,
-   "victorias": 1
-  },
-  "34121515013": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/15013.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Brión",
-   "territorio": [
-    "34121515013",
-    "34121515082"
-   ],
-   "vacas": 2024,
-   "victorias": 1
+   "vacas": 5852,
+   "victorias": 2
   },
   "34121515014": {
    "cor": {
@@ -8475,10 +8457,12 @@
    },
    "nome": "Rois",
    "territorio": [
-    "34121515074"
+    "34121515013",
+    "34121515074",
+    "34121515082"
    ],
-   "vacas": 2415,
-   "victorias": 0
+   "vacas": 4439,
+   "victorias": 1
   },
   "34121515075": {
    "cor": {
@@ -8959,11 +8943,12 @@
    "territorio": [
     "34122727011",
     "34122727015",
+    "34122727029",
     "34122727044",
     "34122727046"
    ],
-   "vacas": 36844,
-   "victorias": 2
+   "vacas": 38693,
+   "victorias": 3
   },
   "34122727016": {
    "cor": {
@@ -9056,24 +9041,6 @@
     "34122727028"
    ],
    "vacas": 8669,
-   "victorias": 0
-  },
-  "34122727029": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/27029.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Meira",
-   "territorio": [
-    "34122727029"
-   ],
-   "vacas": 1849,
    "victorias": 0
   },
   "34122727030": {
@@ -10885,27 +10852,6 @@
    "vacas": 3765,
    "victorias": 0
   },
-  "34123636017": {
-   "cor": {
-    "colores": [
-     "#ffffff",
-     "#078930",
-     "#da121a"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.3584,
-     0.3216,
-     0.32
-    ]
-   },
-   "nome": "A Estrada",
-   "territorio": [
-    "34123636017"
-   ],
-   "vacas": 3295,
-   "victorias": 0
-  },
   "34123636019": {
    "cor": {
     "colores": [
@@ -11565,6 +11511,6 @@
    "victorias": 0
   }
  },
- "episodio": 36,
+ "episodio": 37,
  "version": 1
 }

@@ -505,3 +505,17 @@ Clasificación tras el episodio:
 - Vitorias: Negueira de Muñiz (3), Cospeito (2), Cabanas (2), Paradela (2), Friol (2)
 - Vacas: Cospeito (36844), Cabanas (25151), Agolada (18193), Paradela (16022), Sarria (16022)
 - Dueños que quedan: 205.
+
+## Episodio 37
+
+Portada: «Cospeito vén con reforzo de gando!» (frase 35, protagonista Cospeito).
+
+- Batalla 109: **Meira** (1849 🐄) ataca a **Cospeito** (36844 🐄) → gana **Cospeito**; semilla `7022088773476103818`.
+- Batalla 110: **A Estrada** (3295 🐄) ataca a **Boqueixón** (2557 🐄) → gana **Boqueixón**; semilla `14130161897452427641`.
+- Batalla 111: **Rois** (2415 🐄) ataca a **Brión** (2024 🐄) → gana **Rois**; semilla `5663703803644930587`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Cospeito (3), Negueira de Muñiz (3), Cabanas (2), Paradela (2), Friol (2)
+- Vacas: Cospeito (38693), Cabanas (25151), Agolada (18193), Paradela (16022), Sarria (16022)
+- Dueños que quedan: 202.
