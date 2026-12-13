@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 111,
+ "batallas_jugadas": 114,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -2429,7 +2429,7 @@
      1.0
     ]
    },
-   "dono": "34123232059",
+   "dono": "34123232058",
    "nome": "Carballedo",
    "provincia": "Lugo",
    "vacas": 3912,
@@ -5276,7 +5276,7 @@
      1.0
     ]
    },
-   "dono": "34123232059",
+   "dono": "34123232058",
    "nome": "A Peroxa",
    "provincia": "Ourense",
    "vacas": 646,
@@ -5498,7 +5498,7 @@
      0.2573
     ]
    },
-   "dono": "34123232068",
+   "dono": "34123232003",
    "nome": "Ramirás",
    "provincia": "Ourense",
    "vacas": 87,
@@ -6405,7 +6405,7 @@
      1.0
     ]
    },
-   "dono": "34123636016",
+   "dono": "34123232013",
    "nome": "Dozón",
    "provincia": "Pontevedra",
    "vacas": 3765,
@@ -9491,10 +9491,11 @@
    "nome": "A Arnoia",
    "territorio": [
     "34123232003",
-    "34123232020"
+    "34123232020",
+    "34123232068"
    ],
-   "vacas": 160,
-   "victorias": 1
+   "vacas": 247,
+   "victorias": 2
   },
   "34123232005": {
    "cor": {
@@ -9637,10 +9638,11 @@
    "nome": "Boborás",
    "territorio": [
     "34123232013",
-    "34123232035"
+    "34123232035",
+    "34123636016"
    ],
-   "vacas": 232,
-   "victorias": 1
+   "vacas": 3997,
+   "victorias": 2
   },
   "34123232014": {
    "cor": {
@@ -10169,30 +10171,13 @@
    },
    "nome": "O Pereiro de Aguiar",
    "territorio": [
-    "34123232052",
-    "34123232058"
-   ],
-   "vacas": 264,
-   "victorias": 1
-  },
-  "34123232059": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/32059.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "A Peroxa",
-   "territorio": [
     "34122727009",
+    "34123232052",
+    "34123232058",
     "34123232059"
    ],
-   "vacas": 4558,
-   "victorias": 1
+   "vacas": 4822,
+   "victorias": 2
   },
   "34123232060": {
    "cor": {
@@ -10291,27 +10276,6 @@
     "34123232065"
    ],
    "vacas": 16,
-   "victorias": 0
-  },
-  "34123232068": {
-   "cor": {
-    "colores": [
-     "#0071bc",
-     "#ffffff",
-     "#ed1c24"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.3834,
-     0.3593,
-     0.2573
-    ]
-   },
-   "nome": "Ramirás",
-   "territorio": [
-    "34123232068"
-   ],
-   "vacas": 87,
    "victorias": 0
   },
   "34123232069": {
@@ -10833,24 +10797,6 @@
    ],
    "vacas": 393,
    "victorias": 2
-  },
-  "34123636016": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/36016.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Dozón",
-   "territorio": [
-    "34123636016"
-   ],
-   "vacas": 3765,
-   "victorias": 0
   },
   "34123636019": {
    "cor": {
@@ -11511,6 +11457,6 @@
    "victorias": 0
   }
  },
- "episodio": 37,
+ "episodio": 38,
  "version": 1
 }

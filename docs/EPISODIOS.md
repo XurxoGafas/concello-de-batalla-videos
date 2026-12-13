@@ -519,3 +519,17 @@ Clasificación tras el episodio:
 - Vitorias: Cospeito (3), Negueira de Muñiz (3), Cabanas (2), Paradela (2), Friol (2)
 - Vacas: Cospeito (38693), Cabanas (25151), Agolada (18193), Paradela (16022), Sarria (16022)
 - Dueños que quedan: 202.
+
+## Episodio 38
+
+Portada: «As vacas da Arnoia pesan moito!» (frase 32, protagonista A Arnoia).
+
+- Batalla 112: **Ramirás** (87 🐄) ataca a **A Arnoia** (160 🐄) → gana **A Arnoia**; semilla `10944808718164800384`.
+- Batalla 113: **A Peroxa** (4558 🐄) ataca a **O Pereiro de Aguiar** (264 🐄) → gana **O Pereiro de Aguiar**; semilla `12449494125113500687`.
+- Batalla 114: **Dozón** (3765 🐄) ataca a **Boborás** (232 🐄) → gana **Boborás**; semilla `13912710810094682588`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Cospeito (3), Negueira de Muñiz (3), Cabanas (2), Paradela (2), Friol (2)
+- Vacas: Cospeito (38693), Cabanas (25151), Agolada (18193), Paradela (16022), Sarria (16022)
+- Dueños que quedan: 199.
