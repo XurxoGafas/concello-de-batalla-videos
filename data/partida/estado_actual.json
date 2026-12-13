@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 105,
+ "batallas_jugadas": 108,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -243,7 +243,7 @@
      1.0
     ]
    },
-   "dono": "34121515011",
+   "dono": "34121515067",
    "nome": "Boiro",
    "provincia": "A Coruña",
    "vacas": 281,
@@ -1815,7 +1815,7 @@
      1.0
     ]
    },
-   "dono": "34121515079",
+   "dono": "34121515006",
    "nome": "Santiso",
    "provincia": "A Coruña",
    "vacas": 2593,
@@ -6463,7 +6463,7 @@
      0.1576
     ]
    },
-   "dono": "34123636018",
+   "dono": "34123636052",
    "nome": "Forcarei",
    "provincia": "Pontevedra",
    "vacas": 2410,
@@ -6628,7 +6628,7 @@
      1.0
     ]
    },
-   "dono": "34123636018",
+   "dono": "34123636052",
    "nome": "A Lama",
    "provincia": "Pontevedra",
    "vacas": 812,
@@ -7610,10 +7610,11 @@
    },
    "nome": "Arzúa",
    "territorio": [
-    "34121515006"
+    "34121515006",
+    "34121515079"
    ],
-   "vacas": 8607,
-   "victorias": 0
+   "vacas": 11200,
+   "victorias": 1
   },
   "34121515007": {
    "cor": {
@@ -7650,24 +7651,6 @@
     "34121515009"
    ],
    "vacas": 111,
-   "victorias": 0
-  },
-  "34121515011": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/15011.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Boiro",
-   "territorio": [
-    "34121515011"
-   ],
-   "vacas": 281,
    "victorias": 0
   },
   "34121515012": {
@@ -8394,12 +8377,13 @@
    },
    "nome": "A Pobra do Caramiñal",
    "territorio": [
+    "34121515011",
     "34121515057",
     "34121515067",
     "34121515071"
    ],
-   "vacas": 350,
-   "victorias": 1
+   "vacas": 631,
+   "victorias": 2
   },
   "34121515068": {
    "cor": {
@@ -8580,24 +8564,6 @@
    ],
    "vacas": 7166,
    "victorias": 1
-  },
-  "34121515079": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/15079.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Santiso",
-   "territorio": [
-    "34121515079"
-   ],
-   "vacas": 2593,
-   "victorias": 0
   },
   "34121515080": {
    "cor": {
@@ -10940,28 +10906,6 @@
    "vacas": 3295,
    "victorias": 0
   },
-  "34123636018": {
-   "cor": {
-    "colores": [
-     "#00904a",
-     "#ffffff",
-     "#0089d5"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.4616,
-     0.3808,
-     0.1576
-    ]
-   },
-   "nome": "Forcarei",
-   "territorio": [
-    "34123636018",
-    "34123636025"
-   ],
-   "vacas": 3222,
-   "victorias": 1
-  },
   "34123636019": {
    "cor": {
     "colores": [
@@ -11476,10 +11420,12 @@
    },
    "nome": "Silleda",
    "territorio": [
+    "34123636018",
+    "34123636025",
     "34123636052"
    ],
-   "vacas": 6333,
-   "victorias": 0
+   "vacas": 9555,
+   "victorias": 1
   },
   "34123636053": {
    "cor": {
@@ -11619,6 +11565,6 @@
    "victorias": 0
   }
  },
- "episodio": 35,
+ "episodio": 36,
  "version": 1
 }

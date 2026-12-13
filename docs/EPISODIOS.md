@@ -491,3 +491,17 @@ Clasificación tras el episodio:
 - Vitorias: Negueira de Muñiz (3), Cospeito (2), Cabanas (2), Paradela (2), Friol (2)
 - Vacas: Cospeito (36844), Cabanas (25151), Agolada (18193), Paradela (16022), Sarria (16022)
 - Dueños que quedan: 208.
+
+## Episodio 36
+
+Portada: «Moito gando, moita guerra: Silleda multiplica!» (frase 36, protagonista Silleda).
+
+- Batalla 106: **Boiro** (281 🐄) ataca a **A Pobra do Caramiñal** (350 🐄) → gana **A Pobra do Caramiñal**; semilla `8987440402800556831`.
+- Batalla 107: **Santiso** (2593 🐄) ataca a **Arzúa** (8607 🐄) → gana **Arzúa**; semilla `7495103855036368059`.
+- Batalla 108: **Silleda** (6333 🐄) ataca a **Forcarei** (3222 🐄) → gana **Silleda**; semilla `2594633418033870871`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Negueira de Muñiz (3), Cospeito (2), Cabanas (2), Paradela (2), Friol (2)
+- Vacas: Cospeito (36844), Cabanas (25151), Agolada (18193), Paradela (16022), Sarria (16022)
+- Dueños que quedan: 205.
