@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 114,
+ "batallas_jugadas": 117,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -1374,7 +1374,7 @@
      0.3636
     ]
    },
-   "dono": "34121515078",
+   "dono": "34121515074",
    "nome": "Oroso",
    "provincia": "A Coruña",
    "vacas": 1842,
@@ -1498,7 +1498,7 @@
      1.0
     ]
    },
-   "dono": "34121515078",
+   "dono": "34121515074",
    "nome": "O Pino",
    "provincia": "A Coruña",
    "vacas": 2963,
@@ -1789,7 +1789,7 @@
      1.0
     ]
    },
-   "dono": "34121515078",
+   "dono": "34121515074",
    "nome": "Santiago de Compostela",
    "provincia": "A Coruña",
    "vacas": 2361,
@@ -2105,7 +2105,7 @@
      0.0589
     ]
    },
-   "dono": "34121515091",
+   "dono": "34121515069",
    "nome": "Vilarmaior",
    "provincia": "A Coruña",
    "vacas": 252,
@@ -6050,7 +6050,7 @@
      0.1799
     ]
    },
-   "dono": "34123232091",
+   "dono": "34123232085",
    "nome": "Vilardevós",
    "provincia": "Ourense",
    "vacas": 311,
@@ -8402,10 +8402,11 @@
    },
    "nome": "Pontedeume",
    "territorio": [
-    "34121515069"
+    "34121515069",
+    "34121515091"
    ],
-   "vacas": 37,
-   "victorias": 0
+   "vacas": 289,
+   "victorias": 1
   },
   "34121515072": {
    "cor": {
@@ -8458,11 +8459,14 @@
    "nome": "Rois",
    "territorio": [
     "34121515013",
+    "34121515060",
+    "34121515066",
     "34121515074",
+    "34121515078",
     "34121515082"
    ],
-   "vacas": 4439,
-   "victorias": 1
+   "vacas": 11605,
+   "victorias": 2
   },
   "34121515075": {
    "cor": {
@@ -8529,25 +8533,6 @@
    ],
    "vacas": 10729,
    "victorias": 0
-  },
-  "34121515078": {
-   "cor": {
-    "colores": [
-     "#800000"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Santiago de Compostela",
-   "territorio": [
-    "34121515060",
-    "34121515066",
-    "34121515078"
-   ],
-   "vacas": 7166,
-   "victorias": 1
   },
   "34121515080": {
    "cor": {
@@ -8675,27 +8660,6 @@
     "34121515090"
    ],
    "vacas": 2356,
-   "victorias": 0
-  },
-  "34121515091": {
-   "cor": {
-    "colores": [
-     "#3f9c3a",
-     "#f9da01",
-     "#af0b21"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.5793,
-     0.3619,
-     0.0589
-    ]
-   },
-   "nome": "Vilarmaior",
-   "territorio": [
-    "34121515091"
-   ],
-   "vacas": 252,
    "victorias": 0
   },
   "34121515093": {
@@ -10519,10 +10483,11 @@
    },
    "nome": "Verín",
    "territorio": [
-    "34123232085"
+    "34123232085",
+    "34123232091"
    ],
-   "vacas": 133,
-   "victorias": 0
+   "vacas": 444,
+   "victorias": 1
   },
   "34123232088": {
    "cor": {
@@ -10578,27 +10543,6 @@
     "34123232090"
    ],
    "vacas": 6,
-   "victorias": 0
-  },
-  "34123232091": {
-   "cor": {
-    "colores": [
-     "#ce0000",
-     "#0181b0",
-     "#ffffff"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.5766,
-     0.2435,
-     0.1799
-    ]
-   },
-   "nome": "Vilardevós",
-   "territorio": [
-    "34123232091"
-   ],
-   "vacas": 311,
    "victorias": 0
   },
   "34123636002": {
@@ -11457,6 +11401,6 @@
    "victorias": 0
   }
  },
- "episodio": 38,
+ "episodio": 39,
  "version": 1
 }

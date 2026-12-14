@@ -533,3 +533,17 @@ Clasificación tras el episodio:
 - Vitorias: Cospeito (3), Negueira de Muñiz (3), Cabanas (2), Paradela (2), Friol (2)
 - Vacas: Cospeito (38693), Cabanas (25151), Agolada (18193), Paradela (16022), Sarria (16022)
 - Dueños que quedan: 199.
+
+## Episodio 39
+
+Portada: «Santiago de Compostela ten máis vacas! Bonus!» (frase 31, protagonista Santiago de Compostela).
+
+- Batalla 115: **Pontedeume** (37 🐄) ataca a **Vilarmaior** (252 🐄) → gana **Pontedeume**; semilla `9131994770549762581`.
+- Batalla 116: **Vilardevós** (311 🐄) ataca a **Verín** (133 🐄) → gana **Verín**; semilla `11789882189248260877`.
+- Batalla 117: **Santiago de Compostela** (7166 🐄) ataca a **Rois** (4439 🐄) → gana **Rois**; semilla `159864610945371558`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Cospeito (3), Negueira de Muñiz (3), Cabanas (2), Paradela (2), Friol (2)
+- Vacas: Cospeito (38693), Cabanas (25151), Agolada (18193), Paradela (16022), Sarria (16022)
+- Dueños que quedan: 196.
