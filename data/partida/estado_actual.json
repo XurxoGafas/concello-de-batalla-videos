@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 120,
+ "batallas_jugadas": 123,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -552,7 +552,7 @@
      0.0985
     ]
    },
-   "dono": "34121515024",
+   "dono": "34121515084",
    "nome": "Cerceda",
    "provincia": "A Coruña",
    "vacas": 2147,
@@ -6964,7 +6964,7 @@
      0.068
     ]
    },
-   "dono": "34123636039",
+   "dono": "34123636021",
    "nome": "O Porriño",
    "provincia": "Pontevedra",
    "vacas": 16,
@@ -7301,7 +7301,7 @@
      0.0774
     ]
    },
-   "dono": "34123636053",
+   "dono": "34123636019",
    "nome": "Soutomaior",
    "provincia": "Pontevedra",
    "vacas": 39,
@@ -7350,7 +7350,7 @@
      0.0662
     ]
    },
-   "dono": "34123636039",
+   "dono": "34123636021",
    "nome": "Tui",
    "provincia": "Pontevedra",
    "vacas": 29,
@@ -7812,25 +7812,6 @@
     "34121515021"
    ],
    "vacas": 708,
-   "victorias": 0
-  },
-  "34121515024": {
-   "cor": {
-    "colores": [
-     "#ff0000",
-     "#ffff00"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.9015,
-     0.0985
-    ]
-   },
-   "nome": "Cerceda",
-   "territorio": [
-    "34121515024"
-   ],
-   "vacas": 2147,
    "victorias": 0
   },
   "34121515025": {
@@ -8584,10 +8565,11 @@
    },
    "nome": "Tordoia",
    "territorio": [
+    "34121515024",
     "34121515084"
    ],
-   "vacas": 5755,
-   "victorias": 0
+   "vacas": 7902,
+   "victorias": 1
   },
   "34121515085": {
    "cor": {
@@ -10705,10 +10687,11 @@
    "territorio": [
     "34123636019",
     "34123636030",
-    "34123636043"
+    "34123636043",
+    "34123636053"
    ],
-   "vacas": 619,
-   "victorias": 2
+   "vacas": 658,
+   "victorias": 3
   },
   "34123636020": {
    "cor": {
@@ -10746,10 +10729,12 @@
    },
    "nome": "Gondomar",
    "territorio": [
-    "34123636021"
+    "34123636021",
+    "34123636039",
+    "34123636055"
    ],
-   "vacas": 117,
-   "victorias": 0
+   "vacas": 162,
+   "victorias": 1
   },
   "34123636022": {
    "cor": {
@@ -10977,30 +10962,6 @@
    "vacas": 146,
    "victorias": 1
   },
-  "34123636039": {
-   "cor": {
-    "colores": [
-     "#0f47af",
-     "#e4e5e6",
-     "#ecc718",
-     "#b29a23"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.7182,
-     0.1082,
-     0.1057,
-     0.068
-    ]
-   },
-   "nome": "O Porriño",
-   "territorio": [
-    "34123636039",
-    "34123636055"
-   ],
-   "vacas": 45,
-   "victorias": 1
-  },
   "34123636040": {
    "cor": {
     "colores": [
@@ -11211,29 +11172,6 @@
    "vacas": 9555,
    "victorias": 1
   },
-  "34123636053": {
-   "cor": {
-    "colores": [
-     "#ffd801",
-     "#e72325",
-     "#02a7eb",
-     "#fbf3df"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.3258,
-     0.323,
-     0.2738,
-     0.0774
-    ]
-   },
-   "nome": "Soutomaior",
-   "territorio": [
-    "34123636053"
-   ],
-   "vacas": 39,
-   "victorias": 0
-  },
   "34123636054": {
    "cor": {
     "colores": [
@@ -11349,6 +11287,6 @@
    "victorias": 0
   }
  },
- "episodio": 40,
+ "episodio": 41,
  "version": 1
 }

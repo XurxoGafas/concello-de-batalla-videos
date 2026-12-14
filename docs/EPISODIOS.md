@@ -561,3 +561,17 @@ Clasificación tras el episodio:
 - Vitorias: Cospeito (3), Negueira de Muñiz (3), Cabanas (2), Paradela (2), Friol (2)
 - Vacas: Cospeito (38693), Cabanas (25151), Agolada (18193), Paradela (16022), Sarria (16022)
 - Dueños que quedan: 193.
+
+## Episodio 41
+
+Portada: «Aquí o que importa é o tamaño… do gando! Gondomar!» (frase 37, protagonista Gondomar).
+
+- Batalla 121: **Fornelos de Montes** (619 🐄) ataca a **Soutomaior** (39 🐄) → gana **Fornelos de Montes**; semilla `6571023750924357448`.
+- Batalla 122: **Cerceda** (2147 🐄) ataca a **Tordoia** (5755 🐄) → gana **Tordoia**; semilla `10873975193743004555`.
+- Batalla 123: **Gondomar** (117 🐄) ataca a **O Porriño** (45 🐄) → gana **Gondomar**; semilla `12328267831538198403`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Cospeito (3), Negueira de Muñiz (3), Fornelos de Montes (3), Cabanas (2), Paradela (2)
+- Vacas: Cospeito (38693), Cabanas (25151), Agolada (18193), Paradela (16022), Sarria (16022)
+- Dueños que quedan: 190.
