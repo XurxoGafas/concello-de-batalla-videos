@@ -547,3 +547,17 @@ Clasificación tras el episodio:
 - Vitorias: Cospeito (3), Negueira de Muñiz (3), Cabanas (2), Paradela (2), Friol (2)
 - Vacas: Cospeito (38693), Cabanas (25151), Agolada (18193), Paradela (16022), Sarria (16022)
 - Dueños que quedan: 196.
+
+## Episodio 40
+
+Portada: «Moraña saca o músculo bovino!» (frase 33, protagonista Moraña).
+
+- Batalla 118: **O Campo Lameiro** (161 🐄) ataca a **Moraña** (290 🐄) → gana **Moraña**; semilla `17941792287928263047`.
+- Batalla 119: **Muíños** (357 🐄) ataca a **Lobeira** (327 🐄) → gana **Muíños**; semilla `4951225042993907941`.
+- Batalla 120: **Vilar de Santos** (6 🐄) ataca a **Sandiás** (89 🐄) → gana **Vilar de Santos**; semilla `13046575789885559127`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Cospeito (3), Negueira de Muñiz (3), Cabanas (2), Paradela (2), Friol (2)
+- Vacas: Cospeito (38693), Cabanas (25151), Agolada (18193), Paradela (16022), Sarria (16022)
+- Dueños que quedan: 193.

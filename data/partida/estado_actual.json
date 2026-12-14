@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 117,
+ "batallas_jugadas": 120,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -4838,7 +4838,7 @@
      0.3112
     ]
    },
-   "dono": "34123232041",
+   "dono": "34123232051",
    "nome": "Lobeira",
    "provincia": "Ourense",
    "vacas": 327,
@@ -5714,7 +5714,7 @@
      1.0
     ]
    },
-   "dono": "34123232077",
+   "dono": "34123232090",
    "nome": "Sandiás",
    "provincia": "Ourense",
    "vacas": 89,
@@ -6236,7 +6236,7 @@
      1.0
     ]
    },
-   "dono": "34123636007",
+   "dono": "34123636032",
    "nome": "O Campo Lameiro",
    "provincia": "Pontevedra",
    "vacas": 161,
@@ -9889,25 +9889,6 @@
    "vacas": 268,
    "victorias": 2
   },
-  "34123232041": {
-   "cor": {
-    "colores": [
-     "#009442",
-     "#fff700"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.6888,
-     0.3112
-    ]
-   },
-   "nome": "Lobeira",
-   "territorio": [
-    "34123232041"
-   ],
-   "vacas": 327,
-   "victorias": 0
-  },
   "34123232043": {
    "cor": {
     "colores": [
@@ -10041,10 +10022,11 @@
    },
    "nome": "Muíños",
    "territorio": [
+    "34123232041",
     "34123232051"
    ],
-   "vacas": 357,
-   "victorias": 0
+   "vacas": 684,
+   "victorias": 1
   },
   "34123232053": {
    "cor": {
@@ -10356,24 +10338,6 @@
    "vacas": 500,
    "victorias": 0
   },
-  "34123232077": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/32077.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Sandiás",
-   "territorio": [
-    "34123232077"
-   ],
-   "vacas": 89,
-   "victorias": 0
-  },
   "34123232078": {
    "cor": {
     "colores": [
@@ -10540,10 +10504,11 @@
    },
    "nome": "Vilar de Santos",
    "territorio": [
+    "34123232077",
     "34123232090"
    ],
-   "vacas": 6,
-   "victorias": 0
+   "vacas": 95,
+   "victorias": 1
   },
   "34123636002": {
    "cor": {
@@ -10640,24 +10605,6 @@
    ],
    "vacas": 20,
    "victorias": 1
-  },
-  "34123636007": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/36007.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "O Campo Lameiro",
-   "territorio": [
-    "34123636007"
-   ],
-   "vacas": 161,
-   "victorias": 0
   },
   "34123636008": {
    "cor": {
@@ -10906,10 +10853,11 @@
    },
    "nome": "Moraña",
    "territorio": [
+    "34123636007",
     "34123636032"
    ],
-   "vacas": 290,
-   "victorias": 0
+   "vacas": 451,
+   "victorias": 1
   },
   "34123636033": {
    "cor": {
@@ -11401,6 +11349,6 @@
    "victorias": 0
   }
  },
- "episodio": 39,
+ "episodio": 40,
  "version": 1
 }
