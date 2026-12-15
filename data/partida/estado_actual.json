@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 129,
+ "batallas_jugadas": 132,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -5599,7 +5599,7 @@
      1.0
     ]
    },
-   "dono": "34123232072",
+   "dono": "34123232088",
    "nome": "A Rúa",
    "provincia": "Ourense",
    "vacas": 3,
@@ -6988,7 +6988,7 @@
      1.0
     ]
    },
-   "dono": "34123636040",
+   "dono": "34123636028",
    "nome": "Portas",
    "provincia": "Pontevedra",
    "vacas": 41,
@@ -7226,7 +7226,7 @@
      1.0
     ]
    },
-   "dono": "34123636050",
+   "dono": "34123636049",
    "nome": "Salvaterra de Miño",
    "provincia": "Pontevedra",
    "vacas": 58,
@@ -10162,24 +10162,6 @@
    "vacas": 1732,
    "victorias": 2
   },
-  "34123232072": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/32072.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "A Rúa",
-   "territorio": [
-    "34123232072"
-   ],
-   "vacas": 3,
-   "victorias": 0
-  },
   "34123232073": {
    "cor": {
     "colores": [
@@ -10364,10 +10346,11 @@
    "territorio": [
     "34123232009",
     "34123232017",
+    "34123232072",
     "34123232088"
    ],
-   "vacas": 215,
-   "victorias": 1
+   "vacas": 218,
+   "victorias": 2
   },
   "34123232089": {
    "cor": {
@@ -10699,10 +10682,11 @@
    },
    "nome": "Meis",
    "territorio": [
-    "34123636028"
+    "34123636028",
+    "34123636040"
    ],
-   "vacas": 27,
-   "victorias": 0
+   "vacas": 68,
+   "victorias": 1
   },
   "34123636029": {
    "cor": {
@@ -10858,24 +10842,6 @@
    "vacas": 146,
    "victorias": 1
   },
-  "34123636040": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/36040.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Portas",
-   "territorio": [
-    "34123636040"
-   ],
-   "vacas": 41,
-   "victorias": 0
-  },
   "34123636041": {
    "cor": {
     "colores": [
@@ -11005,28 +10971,11 @@
    "nome": "Salceda de Caselas",
    "territorio": [
     "34123636042",
-    "34123636049"
-   ],
-   "vacas": 108,
-   "victorias": 1
-  },
-  "34123636050": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/36050.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Salvaterra de Miño",
-   "territorio": [
+    "34123636049",
     "34123636050"
    ],
-   "vacas": 58,
-   "victorias": 0
+   "vacas": 166,
+   "victorias": 2
   },
   "34123636051": {
    "cor": {
@@ -11184,6 +11133,6 @@
    "victorias": 0
   }
  },
- "episodio": 43,
+ "episodio": 44,
  "version": 1
 }

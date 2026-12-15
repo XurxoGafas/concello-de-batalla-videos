@@ -603,3 +603,17 @@ Clasificación tras el episodio:
 - Vitorias: Cospeito (3), Negueira de Muñiz (3), San Sadurniño (3), Fornelos de Montes (3), Cabanas (2)
 - Vacas: Cospeito (38693), Cabanas (25151), Agolada (18193), Paradela (16022), Sarria (16022)
 - Dueños que quedan: 184.
+
+## Episodio 44
+
+Portada: «Tanta vaca dálle moita forza a Vilamartín de Valdeorras!» (frase 34, protagonista Vilamartín de Valdeorras).
+
+- Batalla 130: **Salvaterra de Miño** (58 🐄) ataca a **Salceda de Caselas** (108 🐄) → gana **Salceda de Caselas**; semilla `10737434207684134853`.
+- Batalla 131: **A Rúa** (3 🐄) ataca a **Vilamartín de Valdeorras** (215 🐄) → gana **Vilamartín de Valdeorras**; semilla `807174036871313043`.
+- Batalla 132: **Meis** (27 🐄) ataca a **Portas** (41 🐄) → gana **Meis**; semilla `9160105496421407662`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Cospeito (3), Negueira de Muñiz (3), San Sadurniño (3), Fornelos de Montes (3), Cabanas (2)
+- Vacas: Cospeito (38693), Cabanas (25151), Agolada (18193), Paradela (16022), Sarria (16022)
+- Dueños que quedan: 181.
