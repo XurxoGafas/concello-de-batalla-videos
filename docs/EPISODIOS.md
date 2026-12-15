@@ -575,3 +575,17 @@ Clasificación tras el episodio:
 - Vitorias: Cospeito (3), Negueira de Muñiz (3), Fornelos de Montes (3), Cabanas (2), Paradela (2)
 - Vacas: Cospeito (38693), Cabanas (25151), Agolada (18193), Paradela (16022), Sarria (16022)
 - Dueños que quedan: 190.
+
+## Episodio 42
+
+Portada: «A Pobra de Trives presume de ubres… e con razón!» (frase 38, protagonista A Pobra de Trives).
+
+- Batalla 124: **A Pobra de Trives** (1082 🐄) ataca a **San Xoán de Río** (650 🐄) → gana **San Xoán de Río**; semilla `8696794707112566857`.
+- Batalla 125: **A Capela** (1444 🐄) ataca a **San Sadurniño** (1959 🐄) → gana **San Sadurniño**; semilla `10065009144490122630`.
+- Batalla 126: **Oia** (249 🐄) ataca a **Tomiño** (237 🐄) → gana **Tomiño**; semilla `819571230928393154`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Cospeito (3), Negueira de Muñiz (3), Fornelos de Montes (3), Cabanas (2), Paradela (2)
+- Vacas: Cospeito (38693), Cabanas (25151), Agolada (18193), Paradela (16022), Sarria (16022)
+- Dueños que quedan: 187.

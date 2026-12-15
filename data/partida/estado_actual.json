@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 123,
+ "batallas_jugadas": 126,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -404,7 +404,7 @@
      1.0
     ]
    },
-   "dono": "34121515018",
+   "dono": "34121515076",
    "nome": "A Capela",
    "provincia": "A Coruña",
    "vacas": 1444,
@@ -3408,7 +3408,7 @@
      0.0963
     ]
    },
-   "dono": "34123232063",
+   "dono": "34123232070",
    "nome": "Quiroga",
    "provincia": "Lugo",
    "vacas": 243,
@@ -5372,7 +5372,7 @@
      1.0
     ]
    },
-   "dono": "34123232063",
+   "dono": "34123232070",
    "nome": "A Pobra de Trives",
    "provincia": "Ourense",
    "vacas": 839,
@@ -6886,7 +6886,7 @@
      1.0
     ]
    },
-   "dono": "34123636036",
+   "dono": "34123636054",
    "nome": "Oia",
    "provincia": "Pontevedra",
    "vacas": 249,
@@ -7734,24 +7734,6 @@
    "vacas": 262,
    "victorias": 0
   },
-  "34121515018": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/15018.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "A Capela",
-   "territorio": [
-    "34121515018"
-   ],
-   "vacas": 1444,
-   "victorias": 0
-  },
   "34121515019": {
    "cor": {
     "colores": [
@@ -8486,11 +8468,12 @@
    },
    "nome": "San Sadurniño",
    "territorio": [
+    "34121515018",
     "34121515055",
     "34121515076"
    ],
-   "vacas": 1959,
-   "victorias": 1
+   "vacas": 3403,
+   "victorias": 2
   },
   "34121515077": {
    "cor": {
@@ -10164,25 +10147,6 @@
    "vacas": 719,
    "victorias": 1
   },
-  "34123232063": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/32063.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "A Pobra de Trives",
-   "territorio": [
-    "34122727050",
-    "34123232063"
-   ],
-   "vacas": 1082,
-   "victorias": 1
-  },
   "34123232065": {
    "cor": {
     "colores": [
@@ -10242,11 +10206,13 @@
    },
    "nome": "San Xoán de Río",
    "territorio": [
+    "34122727050",
     "34122727052",
+    "34123232063",
     "34123232070"
    ],
-   "vacas": 650,
-   "victorias": 1
+   "vacas": 1732,
+   "victorias": 2
   },
   "34123232072": {
    "cor": {
@@ -10904,24 +10870,6 @@
    "vacas": 14,
    "victorias": 0
   },
-  "34123636036": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/36036.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Oia",
-   "territorio": [
-    "34123636036"
-   ],
-   "vacas": 249,
-   "victorias": 0
-  },
   "34123636037": {
    "cor": {
     "colores": [
@@ -11185,10 +11133,11 @@
    },
    "nome": "Tomiño",
    "territorio": [
+    "34123636036",
     "34123636054"
    ],
-   "vacas": 237,
-   "victorias": 0
+   "vacas": 486,
+   "victorias": 1
   },
   "34123636057": {
    "cor": {
@@ -11287,6 +11236,6 @@
    "victorias": 0
   }
  },
- "episodio": 41,
+ "episodio": 42,
  "version": 1
 }
