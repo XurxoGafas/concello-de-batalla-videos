@@ -589,3 +589,17 @@ Clasificación tras el episodio:
 - Vitorias: Cospeito (3), Negueira de Muñiz (3), Fornelos de Montes (3), Cabanas (2), Paradela (2)
 - Vacas: Cospeito (38693), Cabanas (25151), Agolada (18193), Paradela (16022), Sarria (16022)
 - Dueños que quedan: 187.
+
+## Episodio 43
+
+Portada: «Barbadás ten moito que ofrecer: leite, forza e moita vaca!» (frase 39, protagonista Barbadás).
+
+- Batalla 127: **Fene** (200 🐄) ataca a **San Sadurniño** (3403 🐄) → gana **San Sadurniño**; semilla `874521600406849979`.
+- Batalla 128: **Cerdido** (362 🐄) ataca a **Ortigueira** (3462 🐄) → gana **Cerdido**; semilla `16831329951991660784`.
+- Batalla 129: **Barbadás** (2 🐄) ataca a **Castrelo de Miño** (1 🐄) → gana **Barbadás**; semilla `4617627802132319663`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Cospeito (3), Negueira de Muñiz (3), San Sadurniño (3), Fornelos de Montes (3), Cabanas (2)
+- Vacas: Cospeito (38693), Cabanas (25151), Agolada (18193), Paradela (16022), Sarria (16022)
+- Dueños que quedan: 184.

@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 126,
+ "batallas_jugadas": 129,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -85,7 +85,7 @@
      1.0
     ]
    },
-   "dono": "34121515035",
+   "dono": "34121515076",
    "nome": "Ares",
    "provincia": "A Coruña",
    "vacas": 1,
@@ -502,7 +502,7 @@
      0.4044
     ]
    },
-   "dono": "34121515061",
+   "dono": "34121515025",
    "nome": "Cedeira",
    "provincia": "A Coruña",
    "vacas": 1213,
@@ -788,7 +788,7 @@
      1.0
     ]
    },
-   "dono": "34121515035",
+   "dono": "34121515076",
    "nome": "Fene",
    "provincia": "A Coruña",
    "vacas": 92,
@@ -1167,7 +1167,7 @@
      0.4367
     ]
    },
-   "dono": "34121515035",
+   "dono": "34121515076",
    "nome": "Mugardos",
    "provincia": "A Coruña",
    "vacas": 107,
@@ -1399,7 +1399,7 @@
      0.4147
     ]
    },
-   "dono": "34121515061",
+   "dono": "34121515025",
    "nome": "Ortigueira",
    "provincia": "A Coruña",
    "vacas": 2249,
@@ -4366,7 +4366,7 @@
      1.0
     ]
    },
-   "dono": "34123232022",
+   "dono": "34123232008",
    "nome": "Castrelo de Miño",
    "provincia": "Ourense",
    "vacas": 1,
@@ -7809,10 +7809,12 @@
    },
    "nome": "Cerdido",
    "territorio": [
-    "34121515025"
+    "34121515022",
+    "34121515025",
+    "34121515061"
    ],
-   "vacas": 362,
-   "victorias": 0
+   "vacas": 3824,
+   "victorias": 1
   },
   "34121515027": {
    "cor": {
@@ -7933,26 +7935,6 @@
    ],
    "vacas": 3067,
    "victorias": 0
-  },
-  "34121515035": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/15035.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Fene",
-   "territorio": [
-    "34121515004",
-    "34121515035",
-    "34121515051"
-   ],
-   "vacas": 200,
-   "victorias": 1
   },
   "34121515036": {
    "cor": {
@@ -8248,26 +8230,6 @@
    "vacas": 3751,
    "victorias": 0
   },
-  "34121515061": {
-   "cor": {
-    "colores": [
-     "#ffffff",
-     "#127db6"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.5853,
-     0.4147
-    ]
-   },
-   "nome": "Ortigueira",
-   "territorio": [
-    "34121515022",
-    "34121515061"
-   ],
-   "vacas": 3462,
-   "victorias": 1
-  },
   "34121515064": {
    "cor": {
     "colores": [
@@ -8468,12 +8430,15 @@
    },
    "nome": "San Sadurniño",
    "territorio": [
+    "34121515004",
     "34121515018",
+    "34121515035",
+    "34121515051",
     "34121515055",
     "34121515076"
    ],
-   "vacas": 3403,
-   "victorias": 2
+   "vacas": 3603,
+   "victorias": 3
   },
   "34121515077": {
    "cor": {
@@ -9494,10 +9459,11 @@
    "nome": "Barbadás",
    "territorio": [
     "34123232008",
+    "34123232022",
     "34123232081"
    ],
-   "vacas": 2,
-   "victorias": 1
+   "vacas": 3,
+   "victorias": 2
   },
   "34123232010": {
    "cor": {
@@ -9674,24 +9640,6 @@
    ],
    "vacas": 3695,
    "victorias": 2
-  },
-  "34123232022": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/32022.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Castrelo de Miño",
-   "territorio": [
-    "34123232022"
-   ],
-   "vacas": 1,
-   "victorias": 0
   },
   "34123232023": {
    "cor": {
@@ -11236,6 +11184,6 @@
    "victorias": 0
   }
  },
- "episodio": 42,
+ "episodio": 43,
  "version": 1
 }
