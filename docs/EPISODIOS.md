@@ -631,3 +631,17 @@ Clasificación tras el episodio:
 - Vitorias: Cospeito (4), Cabanas (3), Negueira de Muñiz (3), San Sadurniño (3), Fornelos de Montes (3)
 - Vacas: Cospeito (50026), Cabanas (26676), Agolada (18193), Paradela (16022), Sarria (16022)
 - Dueños que quedan: 178.
+
+## Episodio 46
+
+Portada: «Moito gando, moita guerra: Oleiros multiplica!» (frase 36, protagonista Oleiros).
+
+- Batalla 136: **Cerdedo Cotobade** (1171 🐄) ataca a **Silleda** (9555 🐄) → gana **Cerdedo Cotobade**; semilla `2338825735884176616`.
+- Batalla 137: **Sada** (11 🐄) ataca a **Oleiros** (35 🐄) → gana **Sada**; semilla `17093068920990233865`.
+- Batalla 138: **Calvos de Randín** (651 🐄) ataca a **Muíños** (684 🐄) → gana **Muíños**; semilla `8563651663589688955`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Cospeito (4), Cabanas (3), Negueira de Muñiz (3), San Sadurniño (3), Fornelos de Montes (3)
+- Vacas: Cospeito (50026), Cabanas (26676), Agolada (18193), Paradela (16022), Sarria (16022)
+- Dueños que quedan: 175.

@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 135,
+ "batallas_jugadas": 138,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -668,7 +668,7 @@
      1.0
     ]
    },
-   "dono": "34121515058",
+   "dono": "34121515075",
    "nome": "A Coruña",
    "provincia": "A Coruña",
    "vacas": 7,
@@ -1323,7 +1323,7 @@
      0.183
     ]
    },
-   "dono": "34121515058",
+   "dono": "34121515075",
    "nome": "Oleiros",
    "provincia": "A Coruña",
    "vacas": 28,
@@ -4215,7 +4215,7 @@
      0.0646
     ]
    },
-   "dono": "34123232016",
+   "dono": "34123232051",
    "nome": "Calvos de Randín",
    "provincia": "Ourense",
    "vacas": 651,
@@ -6463,7 +6463,7 @@
      0.1576
     ]
    },
-   "dono": "34123636052",
+   "dono": "34123636902",
    "nome": "Forcarei",
    "provincia": "Pontevedra",
    "vacas": 2410,
@@ -6628,7 +6628,7 @@
      1.0
     ]
    },
-   "dono": "34123636052",
+   "dono": "34123636902",
    "nome": "A Lama",
    "provincia": "Pontevedra",
    "vacas": 812,
@@ -7273,7 +7273,7 @@
      1.0
     ]
    },
-   "dono": "34123636052",
+   "dono": "34123636902",
    "nome": "Silleda",
    "provincia": "Pontevedra",
    "vacas": 6333,
@@ -8188,28 +8188,6 @@
    "vacas": 461,
    "victorias": 0
   },
-  "34121515058": {
-   "cor": {
-    "colores": [
-     "#ffffff",
-     "#0099cc",
-     "#00f173"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.5736,
-     0.2433,
-     0.183
-    ]
-   },
-   "nome": "Oleiros",
-   "territorio": [
-    "34121515030",
-    "34121515058"
-   ],
-   "vacas": 35,
-   "victorias": 1
-  },
   "34121515059": {
    "cor": {
     "colores": [
@@ -8412,10 +8390,12 @@
    },
    "nome": "Sada",
    "territorio": [
+    "34121515030",
+    "34121515058",
     "34121515075"
    ],
-   "vacas": 11,
-   "victorias": 0
+   "vacas": 46,
+   "victorias": 1
   },
   "34121515076": {
    "cor": {
@@ -9541,27 +9521,6 @@
    "vacas": 319,
    "victorias": 0
   },
-  "34123232016": {
-   "cor": {
-    "colores": [
-     "#0b8837",
-     "#ffcc00",
-     "#010000"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.666,
-     0.2694,
-     0.0646
-    ]
-   },
-   "nome": "Calvos de Randín",
-   "territorio": [
-    "34123232016"
-   ],
-   "vacas": 651,
-   "victorias": 0
-  },
   "34123232018": {
    "cor": {
     "colores": [
@@ -9902,11 +9861,12 @@
    },
    "nome": "Muíños",
    "territorio": [
+    "34123232016",
     "34123232041",
     "34123232051"
    ],
-   "vacas": 684,
-   "victorias": 1
+   "vacas": 1335,
+   "victorias": 2
   },
   "34123232053": {
    "cor": {
@@ -10948,25 +10908,6 @@
    "vacas": 17,
    "victorias": 0
   },
-  "34123636052": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Silleda",
-   "territorio": [
-    "34123636018",
-    "34123636025",
-    "34123636052"
-   ],
-   "vacas": 9555,
-   "victorias": 1
-  },
   "34123636054": {
    "cor": {
     "colores": [
@@ -11077,12 +11018,15 @@
    },
    "nome": "Cerdedo Cotobade",
    "territorio": [
+    "34123636018",
+    "34123636025",
+    "34123636052",
     "34123636902"
    ],
-   "vacas": 1171,
-   "victorias": 0
+   "vacas": 10726,
+   "victorias": 1
   }
  },
- "episodio": 45,
+ "episodio": 46,
  "version": 1
 }
