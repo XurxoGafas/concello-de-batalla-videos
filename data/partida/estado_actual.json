@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 138,
+ "batallas_jugadas": 141,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -1962,7 +1962,7 @@
      1.0
     ]
    },
-   "dono": "34121515085",
+   "dono": "34121515074",
    "nome": "Touro",
    "provincia": "A Coruña",
    "vacas": 4261,
@@ -2675,7 +2675,7 @@
      0.2685
     ]
    },
-   "dono": "34122727902",
+   "dono": "34122727054",
    "nome": "Foz",
    "provincia": "Lugo",
    "vacas": 963,
@@ -2871,7 +2871,7 @@
      0.043
     ]
    },
-   "dono": "34122727902",
+   "dono": "34122727054",
    "nome": "Lourenzá",
    "provincia": "Lugo",
    "vacas": 716,
@@ -3674,7 +3674,7 @@
      0.1201
     ]
    },
-   "dono": "34122727902",
+   "dono": "34122727054",
    "nome": "Trabada",
    "provincia": "Lugo",
    "vacas": 2347,
@@ -3843,7 +3843,7 @@
      0.2951
     ]
    },
-   "dono": "34122727902",
+   "dono": "34122727054",
    "nome": "Burela",
    "provincia": "Lugo",
    "vacas": 46,
@@ -7084,7 +7084,7 @@
      1.0
     ]
    },
-   "dono": "34123636044",
+   "dono": "34121515065",
    "nome": "Pontecesures",
    "provincia": "Pontevedra",
    "vacas": 15,
@@ -8245,10 +8245,11 @@
    },
    "nome": "Padrón",
    "territorio": [
-    "34121515065"
+    "34121515065",
+    "34123636044"
    ],
-   "vacas": 222,
-   "victorias": 0
+   "vacas": 237,
+   "victorias": 1
   },
   "34121515067": {
    "cor": {
@@ -8367,10 +8368,11 @@
     "34121515066",
     "34121515074",
     "34121515078",
-    "34121515082"
+    "34121515082",
+    "34121515085"
    ],
-   "vacas": 11605,
-   "victorias": 2
+   "vacas": 15866,
+   "victorias": 3
   },
   "34121515075": {
    "cor": {
@@ -8499,24 +8501,6 @@
    ],
    "vacas": 7902,
    "victorias": 1
-  },
-  "34121515085": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/15085.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Touro",
-   "territorio": [
-    "34121515085"
-   ],
-   "vacas": 4261,
-   "victorias": 0
   },
   "34121515086": {
    "cor": {
@@ -9134,11 +9118,15 @@
    },
    "nome": "Riotorto",
    "territorio": [
+    "34122727019",
+    "34122727027",
     "34122727048",
-    "34122727054"
+    "34122727054",
+    "34122727061",
+    "34122727902"
    ],
-   "vacas": 2494,
-   "victorias": 1
+   "vacas": 6566,
+   "victorias": 2
   },
   "34122727056": {
    "cor": {
@@ -9277,28 +9265,6 @@
    ],
    "vacas": 6315,
    "victorias": 1
-  },
-  "34122727902": {
-   "cor": {
-    "colores": [
-     "#89c5e3",
-     "#072357"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.7049,
-     0.2951
-    ]
-   },
-   "nome": "Burela",
-   "territorio": [
-    "34122727019",
-    "34122727027",
-    "34122727061",
-    "34122727902"
-   ],
-   "vacas": 4072,
-   "victorias": 2
   },
   "34123232001": {
    "cor": {
@@ -10769,24 +10735,6 @@
    "vacas": 1,
    "victorias": 0
   },
-  "34123636044": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/36044.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Pontecesures",
-   "territorio": [
-    "34123636044"
-   ],
-   "vacas": 15,
-   "victorias": 0
-  },
   "34123636045": {
    "cor": {
     "colores": [
@@ -11027,6 +10975,6 @@
    "victorias": 1
   }
  },
- "episodio": 46,
+ "episodio": 47,
  "version": 1
 }

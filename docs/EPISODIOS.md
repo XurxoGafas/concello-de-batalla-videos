@@ -645,3 +645,17 @@ Clasificación tras el episodio:
 - Vitorias: Cospeito (4), Cabanas (3), Negueira de Muñiz (3), San Sadurniño (3), Fornelos de Montes (3)
 - Vacas: Cospeito (50026), Cabanas (26676), Agolada (18193), Paradela (16022), Sarria (16022)
 - Dueños que quedan: 175.
+
+## Episodio 47
+
+Portada: «Burela vén con reforzo de gando!» (frase 35, protagonista Burela).
+
+- Batalla 139: **Rois** (11605 🐄) ataca a **Touro** (4261 🐄) → gana **Rois**; semilla `5658739000568478963`.
+- Batalla 140: **Riotorto** (2494 🐄) ataca a **Burela** (4072 🐄) → gana **Riotorto**; semilla `10843913081511062908`.
+- Batalla 141: **Padrón** (222 🐄) ataca a **Pontecesures** (15 🐄) → gana **Padrón**; semilla `3525163156138463092`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Cospeito (4), Cabanas (3), Rois (3), Negueira de Muñiz (3), San Sadurniño (3)
+- Vacas: Cospeito (50026), Cabanas (26676), Agolada (18193), Paradela (16022), Sarria (16022)
+- Dueños que quedan: 172.
