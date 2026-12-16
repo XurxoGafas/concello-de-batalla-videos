@@ -617,3 +617,17 @@ Clasificación tras el episodio:
 - Vitorias: Cospeito (3), Negueira de Muñiz (3), San Sadurniño (3), Fornelos de Montes (3), Cabanas (2)
 - Vacas: Cospeito (38693), Cabanas (25151), Agolada (18193), Paradela (16022), Sarria (16022)
 - Dueños que quedan: 181.
+
+## Episodio 45
+
+Portada: «Vilamartín de Valdeorras ten tanto gando que non hai quen o aguante!» (frase 40, protagonista Vilamartín de Valdeorras).
+
+- Batalla 133: **Alfoz do Castrodouro** (1525 🐄) ataca a **Cabanas** (25151 🐄) → gana **Cabanas**; semilla `13072129512808977330`.
+- Batalla 134: **Vilamartín de Valdeorras** (218 🐄) ataca a **Rubiá** (1 🐄) → gana **Rubiá**; semilla `14418910624293657344`.
+- Batalla 135: **Castro de Rei** (11333 🐄) ataca a **Cospeito** (38693 🐄) → gana **Cospeito**; semilla `237549183962275591`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Cospeito (4), Cabanas (3), Negueira de Muñiz (3), San Sadurniño (3), Fornelos de Montes (3)
+- Vacas: Cospeito (50026), Cabanas (26676), Agolada (18193), Paradela (16022), Sarria (16022)
+- Dueños que quedan: 178.

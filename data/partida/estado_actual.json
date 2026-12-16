@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 132,
+ "batallas_jugadas": 135,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -2254,7 +2254,7 @@
      1.0
     ]
    },
-   "dono": "34122727002",
+   "dono": "34121515015",
    "nome": "Alfoz do Castrodouro",
    "provincia": "Lugo",
    "vacas": 1525,
@@ -2453,7 +2453,7 @@
      1.0
     ]
    },
-   "dono": "34122727010",
+   "dono": "34122727015",
    "nome": "Castro de Rei",
    "provincia": "Lugo",
    "vacas": 11333,
@@ -4055,7 +4055,7 @@
      0.04
     ]
    },
-   "dono": "34123232088",
+   "dono": "34123232073",
    "nome": "O Barco de Valdeorras",
    "provincia": "Ourense",
    "vacas": 3,
@@ -4236,7 +4236,7 @@
      1.0
     ]
    },
-   "dono": "34123232088",
+   "dono": "34123232073",
    "nome": "Carballeda de Valdeorras",
    "provincia": "Ourense",
    "vacas": 143,
@@ -5599,7 +5599,7 @@
      1.0
     ]
    },
-   "dono": "34123232088",
+   "dono": "34123232073",
    "nome": "A Rúa",
    "provincia": "Ourense",
    "vacas": 3,
@@ -5979,7 +5979,7 @@
      1.0
     ]
    },
-   "dono": "34123232088",
+   "dono": "34123232073",
    "nome": "Vilamartín de Valdeorras",
    "provincia": "Ourense",
    "vacas": 69,
@@ -7707,13 +7707,14 @@
     "34121515015",
     "34121515050",
     "34121515070",
+    "34122727002",
     "34122727021",
     "34122727033",
     "34122727063",
     "34122727065"
    ],
-   "vacas": 25151,
-   "victorias": 2
+   "vacas": 26676,
+   "victorias": 3
   },
   "34121515017": {
    "cor": {
@@ -8657,23 +8658,6 @@
    "vacas": 6640,
    "victorias": 0
   },
-  "34122727002": {
-   "cor": {
-    "colores": [
-     "#3cbcbd"
-    ],
-    "fonte": "provisional",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Alfoz do Castrodouro",
-   "territorio": [
-    "34122727002"
-   ],
-   "vacas": 1525,
-   "victorias": 0
-  },
   "34122727003": {
    "cor": {
     "colores": [
@@ -8736,24 +8720,6 @@
     "34122727007"
    ],
    "vacas": 1580,
-   "victorias": 0
-  },
-  "34122727010": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/27010.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Castro de Rei",
-   "territorio": [
-    "34122727010"
-   ],
-   "vacas": 11333,
    "victorias": 0
   },
   "34122727012": {
@@ -8835,14 +8801,15 @@
    },
    "nome": "Cospeito",
    "territorio": [
+    "34122727010",
     "34122727011",
     "34122727015",
     "34122727029",
     "34122727044",
     "34122727046"
    ],
-   "vacas": 38693,
-   "victorias": 3
+   "vacas": 50026,
+   "victorias": 4
   },
   "34122727016": {
    "cor": {
@@ -10175,10 +10142,14 @@
    },
    "nome": "Rubiá",
    "territorio": [
-    "34123232073"
+    "34123232009",
+    "34123232017",
+    "34123232072",
+    "34123232073",
+    "34123232088"
    ],
-   "vacas": 1,
-   "victorias": 0
+   "vacas": 219,
+   "victorias": 1
   },
   "34123232074": {
    "cor": {
@@ -10330,27 +10301,6 @@
    ],
    "vacas": 444,
    "victorias": 1
-  },
-  "34123232088": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/32088.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Vilamartín de Valdeorras",
-   "territorio": [
-    "34123232009",
-    "34123232017",
-    "34123232072",
-    "34123232088"
-   ],
-   "vacas": 218,
-   "victorias": 2
   },
   "34123232089": {
    "cor": {
@@ -11133,6 +11083,6 @@
    "victorias": 0
   }
  },
- "episodio": 44,
+ "episodio": 45,
  "version": 1
 }
