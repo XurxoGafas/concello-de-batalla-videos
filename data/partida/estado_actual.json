@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 147,
+ "batallas_jugadas": 150,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -811,7 +811,7 @@
      1.0
     ]
    },
-   "dono": "34121515036",
+   "dono": "34121515087",
    "nome": "Ferrol",
    "provincia": "A Coruña",
    "vacas": 340,
@@ -4585,7 +4585,7 @@
      0.3317
     ]
    },
-   "dono": "34123232031",
+   "dono": "34123232078",
    "nome": "Esgos",
    "provincia": "Ourense",
    "vacas": 118,
@@ -5180,7 +5180,7 @@
      1.0
     ]
    },
-   "dono": "34123232031",
+   "dono": "34123232078",
    "nome": "Paderne de Allariz",
    "provincia": "Ourense",
    "vacas": 63,
@@ -6724,7 +6724,7 @@
      1.0
     ]
    },
-   "dono": "34123636029",
+   "dono": "34123636038",
    "nome": "Moaña",
    "provincia": "Pontevedra",
    "vacas": 4,
@@ -7899,24 +7899,6 @@
    "vacas": 3067,
    "victorias": 0
   },
-  "34121515036": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/15036.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Ferrol",
-   "territorio": [
-    "34121515036"
-   ],
-   "vacas": 340,
-   "victorias": 0
-  },
   "34121515037": {
    "cor": {
     "colores": [
@@ -8463,11 +8445,12 @@
    },
    "nome": "Valdoviño",
    "territorio": [
+    "34121515036",
     "34121515054",
     "34121515087"
    ],
-   "vacas": 1098,
-   "victorias": 1
+   "vacas": 1438,
+   "victorias": 2
   },
   "34121515090": {
    "cor": {
@@ -9566,26 +9549,6 @@
    "vacas": 562,
    "victorias": 1
   },
-  "34123232031": {
-   "cor": {
-    "colores": [
-     "#0090ca",
-     "#fadb00"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.6683,
-     0.3317
-    ]
-   },
-   "nome": "Esgos",
-   "territorio": [
-    "34123232031",
-    "34123232055"
-   ],
-   "vacas": 181,
-   "victorias": 1
-  },
   "34123232038": {
    "cor": {
     "colores": [
@@ -10034,11 +9997,13 @@
    },
    "nome": "Sarreaus",
    "territorio": [
+    "34123232031",
     "34123232036",
+    "34123232055",
     "34123232078"
    ],
-   "vacas": 531,
-   "victorias": 1
+   "vacas": 712,
+   "victorias": 2
   },
   "34123232079": {
    "cor": {
@@ -10447,23 +10412,6 @@
    "vacas": 68,
    "victorias": 1
   },
-  "34123636029": {
-   "cor": {
-    "colores": [
-     "#e5000c"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Moaña",
-   "territorio": [
-    "34123636029"
-   ],
-   "vacas": 4,
-   "victorias": 0
-  },
   "34123636031": {
    "cor": {
     "colores": [
@@ -10595,11 +10543,12 @@
    "nome": "Pontevedra",
    "territorio": [
     "34123636026",
+    "34123636029",
     "34123636038",
     "34123636058"
    ],
-   "vacas": 146,
-   "victorias": 1
+   "vacas": 150,
+   "victorias": 2
   },
   "34123636041": {
    "cor": {
@@ -10858,6 +10807,6 @@
    "victorias": 1
   }
  },
- "episodio": 49,
+ "episodio": 50,
  "version": 1
 }

@@ -687,3 +687,17 @@ Clasificación tras el episodio:
 - Vitorias: Cospeito (4), Rois (4), Cabanas (3), Negueira de Muñiz (3), San Sadurniño (3)
 - Vacas: Cospeito (50026), Cabanas (26676), Agolada (18193), Rois (16259), Paradela (16022)
 - Dueños que quedan: 166.
+
+## Episodio 50
+
+Portada: «Pontevedra saca o músculo bovino!» (frase 33, protagonista Pontevedra).
+
+- Batalla 148: **Pontevedra** (146 🐄) ataca a **Moaña** (4 🐄) → gana **Pontevedra**; semilla `13229939654065844777`.
+- Batalla 149: **Ferrol** (340 🐄) ataca a **Valdoviño** (1098 🐄) → gana **Valdoviño**; semilla `1008462501558123725`.
+- Batalla 150: **Sarreaus** (531 🐄) ataca a **Esgos** (181 🐄) → gana **Sarreaus**; semilla `5995390766334257003`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Cospeito (4), Rois (4), Cabanas (3), Negueira de Muñiz (3), San Sadurniño (3)
+- Vacas: Cospeito (50026), Cabanas (26676), Agolada (18193), Rois (16259), Paradela (16022)
+- Dueños que quedan: 163.
