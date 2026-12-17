@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 144,
+ "batallas_jugadas": 147,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -644,7 +644,7 @@
      0.0498
     ]
    },
-   "dono": "34121515029",
+   "dono": "34121515019",
    "nome": "Coristanco",
    "provincia": "A Coruña",
    "vacas": 2099,
@@ -738,7 +738,7 @@
      1.0
     ]
    },
-   "dono": "34123636015",
+   "dono": "34121515074",
    "nome": "Dodro",
    "provincia": "A Coruña",
    "vacas": 36,
@@ -1231,7 +1231,7 @@
      0.086
     ]
    },
-   "dono": "34121515054",
+   "dono": "34121515087",
    "nome": "Narón",
    "provincia": "A Coruña",
    "vacas": 461,
@@ -6311,7 +6311,7 @@
      0.0799
     ]
    },
-   "dono": "34123636015",
+   "dono": "34121515074",
    "nome": "Catoira",
    "provincia": "Pontevedra",
    "vacas": 1,
@@ -6382,7 +6382,7 @@
      0.076
     ]
    },
-   "dono": "34123636015",
+   "dono": "34121515074",
    "nome": "Cuntis",
    "provincia": "Pontevedra",
    "vacas": 256,
@@ -7376,7 +7376,7 @@
      0.0692
     ]
    },
-   "dono": "34123636015",
+   "dono": "34121515074",
    "nome": "Valga",
    "provincia": "Pontevedra",
    "vacas": 85,
@@ -7474,7 +7474,7 @@
      1.0
     ]
    },
-   "dono": "34123636015",
+   "dono": "34121515074",
    "nome": "Vilagarcía de Arousa",
    "provincia": "Pontevedra",
    "vacas": 15,
@@ -7752,10 +7752,11 @@
    },
    "nome": "Carballo",
    "territorio": [
-    "34121515019"
+    "34121515019",
+    "34121515029"
    ],
-   "vacas": 1734,
-   "victorias": 0
+   "vacas": 3833,
+   "victorias": 1
   },
   "34121515020": {
    "cor": {
@@ -7837,27 +7838,6 @@
    ],
    "vacas": 6174,
    "victorias": 1
-  },
-  "34121515029": {
-   "cor": {
-    "colores": [
-     "#0f47af",
-     "#b7b23a",
-     "#f2d80f"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.8999,
-     0.0502,
-     0.0498
-    ]
-   },
-   "nome": "Coristanco",
-   "territorio": [
-    "34121515029"
-   ],
-   "vacas": 2099,
-   "victorias": 0
   },
   "34121515031": {
    "cor": {
@@ -8153,25 +8133,6 @@
    "vacas": 3986,
    "victorias": 2
   },
-  "34121515054": {
-   "cor": {
-    "colores": [
-     "#00205b",
-     "#ffcd00"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.914,
-     0.086
-    ]
-   },
-   "nome": "Narón",
-   "territorio": [
-    "34121515054"
-   ],
-   "vacas": 461,
-   "victorias": 0
-  },
   "34121515064": {
    "cor": {
     "colores": [
@@ -8327,15 +8288,20 @@
    "nome": "Rois",
    "territorio": [
     "34121515013",
+    "34121515033",
     "34121515060",
     "34121515066",
     "34121515074",
     "34121515078",
     "34121515082",
-    "34121515085"
+    "34121515085",
+    "34123636010",
+    "34123636015",
+    "34123636056",
+    "34123636060"
    ],
-   "vacas": 15866,
-   "victorias": 3
+   "vacas": 16259,
+   "victorias": 4
   },
   "34121515075": {
    "cor": {
@@ -8497,10 +8463,11 @@
    },
    "nome": "Valdoviño",
    "territorio": [
+    "34121515054",
     "34121515087"
    ],
-   "vacas": 637,
-   "victorias": 0
+   "vacas": 1098,
+   "victorias": 1
   },
   "34121515090": {
    "cor": {
@@ -10360,31 +10327,6 @@
    "vacas": 440,
    "victorias": 0
   },
-  "34123636015": {
-   "cor": {
-    "colores": [
-     "#006ab3",
-     "#fcc917",
-     "#532e26"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.6687,
-     0.2553,
-     0.076
-    ]
-   },
-   "nome": "Cuntis",
-   "territorio": [
-    "34121515033",
-    "34123636010",
-    "34123636015",
-    "34123636056",
-    "34123636060"
-   ],
-   "vacas": 393,
-   "victorias": 2
-  },
   "34123636019": {
    "cor": {
     "colores": [
@@ -10916,6 +10858,6 @@
    "victorias": 1
   }
  },
- "episodio": 48,
+ "episodio": 49,
  "version": 1
 }

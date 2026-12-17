@@ -673,3 +673,17 @@ Clasificación tras el episodio:
 - Vitorias: Cospeito (4), Cabanas (3), Rois (3), Negueira de Muñiz (3), San Sadurniño (3)
 - Vacas: Cospeito (50026), Cabanas (26676), Agolada (18193), Paradela (16022), Sarria (16022)
 - Dueños que quedan: 169.
+
+## Episodio 49
+
+Portada: «Rois ten máis vacas! Bonus!» (frase 31, protagonista Rois).
+
+- Batalla 145: **Valdoviño** (637 🐄) ataca a **Narón** (461 🐄) → gana **Valdoviño**; semilla `17720896026415482759`.
+- Batalla 146: **Coristanco** (2099 🐄) ataca a **Carballo** (1734 🐄) → gana **Carballo**; semilla `12282880575541055995`.
+- Batalla 147: **Rois** (15866 🐄) ataca a **Cuntis** (393 🐄) → gana **Rois**; semilla `11049690607837744008`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Cospeito (4), Rois (4), Cabanas (3), Negueira de Muñiz (3), San Sadurniño (3)
+- Vacas: Cospeito (50026), Cabanas (26676), Agolada (18193), Rois (16259), Paradela (16022)
+- Dueños que quedan: 166.
