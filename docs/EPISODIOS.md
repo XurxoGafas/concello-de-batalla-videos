@@ -659,3 +659,17 @@ Clasificación tras el episodio:
 - Vitorias: Cospeito (4), Cabanas (3), Rois (3), Negueira de Muñiz (3), San Sadurniño (3)
 - Vacas: Cospeito (50026), Cabanas (26676), Agolada (18193), Paradela (16022), Sarria (16022)
 - Dueños que quedan: 172.
+
+## Episodio 48
+
+Portada: «As vacas de Ourense pesan moito!» (frase 32, protagonista Ourense).
+
+- Batalla 142: **Corcubión** (274 🐄) ataca a **Muxía** (3712 🐄) → gana **Muxía**; semilla `6922169365944043629`.
+- Batalla 143: **Ourense** (605 🐄) ataca a **Punxín** (16 🐄) → gana **Ourense**; semilla `7436338128952986656`.
+- Batalla 144: **Ordes** (3751 🐄) ataca a **Abegondo** (762 🐄) → gana **Abegondo**; semilla `4490268810332277083`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Cospeito (4), Cabanas (3), Rois (3), Negueira de Muñiz (3), San Sadurniño (3)
+- Vacas: Cospeito (50026), Cabanas (26676), Agolada (18193), Paradela (16022), Sarria (16022)
+- Dueños que quedan: 169.

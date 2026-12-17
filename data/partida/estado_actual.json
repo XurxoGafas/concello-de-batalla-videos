@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 141,
+ "batallas_jugadas": 144,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -529,7 +529,7 @@
      0.085
     ]
    },
-   "dono": "34121515028",
+   "dono": "34121515052",
    "nome": "Cee",
    "provincia": "A Coruña",
    "vacas": 265,
@@ -622,7 +622,7 @@
      1.0
     ]
    },
-   "dono": "34121515028",
+   "dono": "34121515052",
    "nome": "Corcubión",
    "provincia": "A Coruña",
    "vacas": 9,
@@ -1348,7 +1348,7 @@
      0.1685
     ]
    },
-   "dono": "34121515059",
+   "dono": "34121515001",
    "nome": "Ordes",
    "provincia": "A Coruña",
    "vacas": 3751,
@@ -5423,7 +5423,7 @@
      0.0491
     ]
    },
-   "dono": "34123232065",
+   "dono": "34123232054",
    "nome": "Punxín",
    "provincia": "Ourense",
    "vacas": 16,
@@ -7574,10 +7574,11 @@
    "nome": "Abegondo",
    "territorio": [
     "34121515001",
-    "34121515008"
+    "34121515008",
+    "34121515059"
    ],
-   "vacas": 762,
-   "victorias": 1
+   "vacas": 4513,
+   "victorias": 2
   },
   "34121515002": {
    "cor": {
@@ -7835,25 +7836,6 @@
     "34121515902"
    ],
    "vacas": 6174,
-   "victorias": 1
-  },
-  "34121515028": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/15028.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Corcubión",
-   "territorio": [
-    "34121515023",
-    "34121515028"
-   ],
-   "vacas": 274,
    "victorias": 1
   },
   "34121515029": {
@@ -8164,10 +8146,12 @@
    "nome": "Muxía",
    "territorio": [
     "34121515016",
+    "34121515023",
+    "34121515028",
     "34121515052"
    ],
-   "vacas": 3712,
-   "victorias": 1
+   "vacas": 3986,
+   "victorias": 2
   },
   "34121515054": {
    "cor": {
@@ -8186,27 +8170,6 @@
     "34121515054"
    ],
    "vacas": 461,
-   "victorias": 0
-  },
-  "34121515059": {
-   "cor": {
-    "colores": [
-     "#049240",
-     "#fbf503",
-     "#000000"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.5931,
-     0.2384,
-     0.1685
-    ]
-   },
-   "nome": "Ordes",
-   "territorio": [
-    "34121515059"
-   ],
-   "vacas": 3751,
    "victorias": 0
   },
   "34121515064": {
@@ -9868,10 +9831,11 @@
     "34123232002",
     "34123232026",
     "34123232054",
+    "34123232065",
     "34123232087"
    ],
-   "vacas": 605,
-   "victorias": 2
+   "vacas": 621,
+   "victorias": 3
   },
   "34123232056": {
    "cor": {
@@ -9987,29 +9951,6 @@
    ],
    "vacas": 719,
    "victorias": 1
-  },
-  "34123232065": {
-   "cor": {
-    "colores": [
-     "#ffc501",
-     "#1490cc",
-     "#01a32f",
-     "#8fa17c"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.7356,
-     0.1243,
-     0.091,
-     0.0491
-    ]
-   },
-   "nome": "Punxín",
-   "territorio": [
-    "34123232065"
-   ],
-   "vacas": 16,
-   "victorias": 0
   },
   "34123232069": {
    "cor": {
@@ -10975,6 +10916,6 @@
    "victorias": 1
   }
  },
- "episodio": 47,
+ "episodio": 48,
  "version": 1
 }
