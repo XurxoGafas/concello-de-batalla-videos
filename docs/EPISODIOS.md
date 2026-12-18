@@ -715,3 +715,17 @@ Clasificación tras el episodio:
 - Vitorias: Cospeito (4), Rois (4), Cabanas (3), Negueira de Muñiz (3), Abegondo (3)
 - Vacas: Cospeito (50026), Cabanas (26676), Santa Comba (24593), Sobrado (18339), Agolada (18193)
 - Dueños que quedan: 160.
+
+## Episodio 52
+
+Portada: «Cando a cousa se pon dura, San Xoán de Río non afrouxa!» (frase 45, protagonista San Xoán de Río).
+
+- Batalla 154: **Folgoso do Courel** (438 🐄) ataca a **San Xoán de Río** (1732 🐄) → gana **Folgoso do Courel**; semilla `15280415363038053840`.
+- Batalla 155: **Fornelos de Montes** (658 🐄) ataca a **Mondariz Balneario** (9 🐄) → gana **Mondariz Balneario**; semilla `1644237343555684786`.
+- Batalla 156: **Zas** (3386 🐄) ataca a **Laxe** (4156 🐄) → gana **Laxe**; semilla `17834336825696148565`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Cospeito (4), Rois (4), Cabanas (3), Negueira de Muñiz (3), Abegondo (3)
+- Vacas: Cospeito (50026), Cabanas (26676), Santa Comba (24593), Sobrado (18339), Agolada (18193)
+- Dueños que quedan: 157.

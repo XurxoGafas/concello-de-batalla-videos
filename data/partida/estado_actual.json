@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 153,
+ "batallas_jugadas": 156,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -2156,7 +2156,7 @@
      0.1098
     ]
    },
-   "dono": "34121515093",
+   "dono": "34121515040",
    "nome": "Zas",
    "provincia": "A Coruña",
    "vacas": 3386,
@@ -3408,7 +3408,7 @@
      0.0963
     ]
    },
-   "dono": "34123232070",
+   "dono": "34122727017",
    "nome": "Quiroga",
    "provincia": "Lugo",
    "vacas": 243,
@@ -3456,7 +3456,7 @@
      0.0801
     ]
    },
-   "dono": "34123232070",
+   "dono": "34122727017",
    "nome": "Ribas de Sil",
    "provincia": "Lugo",
    "vacas": 71,
@@ -5372,7 +5372,7 @@
      1.0
     ]
    },
-   "dono": "34123232070",
+   "dono": "34122727017",
    "nome": "A Pobra de Trives",
    "provincia": "Ourense",
    "vacas": 839,
@@ -5551,7 +5551,7 @@
      0.0531
     ]
    },
-   "dono": "34123232070",
+   "dono": "34122727017",
    "nome": "San Xoán de Río",
    "provincia": "Ourense",
    "vacas": 579,
@@ -6488,7 +6488,7 @@
      0.4295
     ]
    },
-   "dono": "34123636019",
+   "dono": "34123636031",
    "nome": "Fornelos de Montes",
    "provincia": "Pontevedra",
    "vacas": 379,
@@ -6746,7 +6746,7 @@
      1.0
     ]
    },
-   "dono": "34123636019",
+   "dono": "34123636031",
    "nome": "Mondariz",
    "provincia": "Pontevedra",
    "vacas": 80,
@@ -7061,7 +7061,7 @@
      1.0
     ]
    },
-   "dono": "34123636019",
+   "dono": "34123636031",
    "nome": "Ponte Caldelas",
    "provincia": "Pontevedra",
    "vacas": 160,
@@ -7301,7 +7301,7 @@
      0.0774
     ]
    },
-   "dono": "34123636019",
+   "dono": "34123636031",
    "nome": "Soutomaior",
    "provincia": "Pontevedra",
    "vacas": 39,
@@ -7935,10 +7935,11 @@
    "nome": "Laxe",
    "territorio": [
     "34121515040",
-    "34121515092"
+    "34121515092",
+    "34121515093"
    ],
-   "vacas": 4156,
-   "victorias": 1
+   "vacas": 7542,
+   "victorias": 2
   },
   "34121515041": {
    "cor": {
@@ -8418,29 +8419,6 @@
    "vacas": 2356,
    "victorias": 0
   },
-  "34121515093": {
-   "cor": {
-    "colores": [
-     "#ffffff",
-     "#d41a25",
-     "#feda18",
-     "#551c19"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.5843,
-     0.1863,
-     0.1196,
-     0.1098
-    ]
-   },
-   "nome": "Zas",
-   "territorio": [
-    "34121515093"
-   ],
-   "vacas": 3386,
-   "victorias": 0
-  },
   "34121515901": {
    "cor": {
     "colores": [
@@ -8668,10 +8646,14 @@
    },
    "nome": "Folgoso do Courel",
    "territorio": [
-    "34122727017"
+    "34122727017",
+    "34122727050",
+    "34122727052",
+    "34123232063",
+    "34123232070"
    ],
-   "vacas": 438,
-   "victorias": 0
+   "vacas": 2170,
+   "victorias": 1
   },
   "34122727020": {
    "cor": {
@@ -9848,32 +9830,6 @@
    "vacas": 1,
    "victorias": 0
   },
-  "34123232070": {
-   "cor": {
-    "colores": [
-     "#f43c24",
-     "#ffd401",
-     "#50a94a",
-     "#842915"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.7872,
-     0.0865,
-     0.0733,
-     0.0531
-    ]
-   },
-   "nome": "San Xoán de Río",
-   "territorio": [
-    "34122727050",
-    "34122727052",
-    "34123232063",
-    "34123232070"
-   ],
-   "vacas": 1732,
-   "victorias": 2
-  },
   "34123232073": {
    "cor": {
     "colores": [
@@ -10240,28 +10196,6 @@
    "vacas": 440,
    "victorias": 0
   },
-  "34123636019": {
-   "cor": {
-    "colores": [
-     "#de2119",
-     "#fffdfd"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.5705,
-     0.4295
-    ]
-   },
-   "nome": "Fornelos de Montes",
-   "territorio": [
-    "34123636019",
-    "34123636030",
-    "34123636043",
-    "34123636053"
-   ],
-   "vacas": 658,
-   "victorias": 3
-  },
   "34123636020": {
    "cor": {
     "colores": [
@@ -10373,10 +10307,14 @@
    },
    "nome": "Mondariz Balneario",
    "territorio": [
-    "34123636031"
+    "34123636019",
+    "34123636030",
+    "34123636031",
+    "34123636043",
+    "34123636053"
    ],
-   "vacas": 9,
-   "victorias": 0
+   "vacas": 667,
+   "victorias": 1
   },
   "34123636032": {
    "cor": {
@@ -10755,6 +10693,6 @@
    "victorias": 1
   }
  },
- "episodio": 51,
+ "episodio": 52,
  "version": 1
 }
