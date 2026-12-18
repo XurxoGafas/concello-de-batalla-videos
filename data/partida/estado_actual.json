@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 156,
+ "batallas_jugadas": 159,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -2080,7 +2080,7 @@
      1.0
     ]
    },
-   "dono": "34121515090",
+   "dono": "34121515038",
    "nome": "Vilasantar",
    "provincia": "A Coruña",
    "vacas": 2356,
@@ -4285,7 +4285,7 @@
      0.1377
     ]
    },
-   "dono": "34123232061",
+   "dono": "34123232013",
    "nome": "O Carballiño",
    "provincia": "Ourense",
    "vacas": 56,
@@ -5325,7 +5325,7 @@
      1.0
     ]
    },
-   "dono": "34123232061",
+   "dono": "34123232013",
    "nome": "Piñor",
    "provincia": "Ourense",
    "vacas": 449,
@@ -6488,7 +6488,7 @@
      0.4295
     ]
    },
-   "dono": "34123636031",
+   "dono": "34123636902",
    "nome": "Fornelos de Montes",
    "provincia": "Pontevedra",
    "vacas": 379,
@@ -6746,7 +6746,7 @@
      1.0
     ]
    },
-   "dono": "34123636031",
+   "dono": "34123636902",
    "nome": "Mondariz",
    "provincia": "Pontevedra",
    "vacas": 80,
@@ -6771,7 +6771,7 @@
      1.0
     ]
    },
-   "dono": "34123636031",
+   "dono": "34123636902",
    "nome": "Mondariz Balneario",
    "provincia": "Pontevedra",
    "vacas": 9,
@@ -7061,7 +7061,7 @@
      1.0
     ]
    },
-   "dono": "34123636031",
+   "dono": "34123636902",
    "nome": "Ponte Caldelas",
    "provincia": "Pontevedra",
    "vacas": 160,
@@ -7301,7 +7301,7 @@
      0.0774
     ]
    },
-   "dono": "34123636031",
+   "dono": "34123636902",
    "nome": "Soutomaior",
    "provincia": "Pontevedra",
    "vacas": 39,
@@ -7895,10 +7895,11 @@
    "nome": "Frades",
    "territorio": [
     "34121515010",
-    "34121515038"
+    "34121515038",
+    "34121515090"
    ],
-   "vacas": 14114,
-   "victorias": 1
+   "vacas": 16470,
+   "victorias": 2
   },
   "34121515039": {
    "cor": {
@@ -8400,24 +8401,6 @@
    ],
    "vacas": 1438,
    "victorias": 2
-  },
-  "34121515090": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/15090.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Vilasantar",
-   "territorio": [
-    "34121515090"
-   ],
-   "vacas": 2356,
-   "victorias": 0
   },
   "34121515901": {
    "cor": {
@@ -9289,11 +9272,13 @@
    "nome": "Boborás",
    "territorio": [
     "34123232013",
+    "34123232019",
     "34123232035",
+    "34123232061",
     "34123636016"
    ],
-   "vacas": 3997,
-   "victorias": 2
+   "vacas": 4502,
+   "victorias": 3
   },
   "34123232014": {
    "cor": {
@@ -9773,25 +9758,6 @@
    ],
    "vacas": 67,
    "victorias": 0
-  },
-  "34123232061": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/32061.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Piñor",
-   "territorio": [
-    "34123232019",
-    "34123232061"
-   ],
-   "vacas": 505,
-   "victorias": 1
   },
   "34123232062": {
    "cor": {
@@ -10294,28 +10260,6 @@
    "vacas": 68,
    "victorias": 1
   },
-  "34123636031": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/36031.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Mondariz Balneario",
-   "territorio": [
-    "34123636019",
-    "34123636030",
-    "34123636031",
-    "34123636043",
-    "34123636053"
-   ],
-   "vacas": 667,
-   "victorias": 1
-  },
   "34123636032": {
    "cor": {
     "colores": [
@@ -10685,14 +10629,19 @@
    "nome": "Cerdedo Cotobade",
    "territorio": [
     "34123636018",
+    "34123636019",
     "34123636025",
+    "34123636030",
+    "34123636031",
+    "34123636043",
     "34123636052",
+    "34123636053",
     "34123636902"
    ],
-   "vacas": 10726,
-   "victorias": 1
+   "vacas": 11393,
+   "victorias": 2
   }
  },
- "episodio": 52,
+ "episodio": 53,
  "version": 1
 }

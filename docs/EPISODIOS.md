@@ -729,3 +729,17 @@ Clasificación tras el episodio:
 - Vitorias: Cospeito (4), Rois (4), Cabanas (3), Negueira de Muñiz (3), Abegondo (3)
 - Vacas: Cospeito (50026), Cabanas (26676), Santa Comba (24593), Sobrado (18339), Agolada (18193)
 - Dueños que quedan: 157.
+
+## Episodio 53
+
+Portada: «Frades presume de ubres… e con razón!» (frase 38, protagonista Frades).
+
+- Batalla 157: **Boborás** (3997 🐄) ataca a **Piñor** (505 🐄) → gana **Boborás**; semilla `11998990777559642979`.
+- Batalla 158: **Vilasantar** (2356 🐄) ataca a **Frades** (14114 🐄) → gana **Frades**; semilla `12777630755220816243`.
+- Batalla 159: **Mondariz Balneario** (667 🐄) ataca a **Cerdedo Cotobade** (10726 🐄) → gana **Cerdedo Cotobade**; semilla `7675444398778600780`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Cospeito (4), Rois (4), Cabanas (3), Negueira de Muñiz (3), Abegondo (3)
+- Vacas: Cospeito (50026), Cabanas (26676), Santa Comba (24593), Sobrado (18339), Agolada (18193)
+- Dueños que quedan: 154.
