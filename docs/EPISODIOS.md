@@ -701,3 +701,17 @@ Clasificación tras el episodio:
 - Vitorias: Cospeito (4), Rois (4), Cabanas (3), Negueira de Muñiz (3), San Sadurniño (3)
 - Vacas: Cospeito (50026), Cabanas (26676), Agolada (18193), Rois (16259), Paradela (16022)
 - Dueños que quedan: 163.
+
+## Episodio 51
+
+Portada: «Aquí o que importa é o tamaño… do gando! Abegondo!» (frase 37, protagonista Abegondo).
+
+- Batalla 151: **Curtis** (5860 🐄) ataca a **Sobrado** (12479 🐄) → gana **Sobrado**; semilla `1857640923498813150`.
+- Batalla 152: **Santa Comba** (10729 🐄) ataca a **Mazaricos** (13864 🐄) → gana **Santa Comba**; semilla `14400946190829160791`.
+- Batalla 153: **Abegondo** (4513 🐄) ataca a **Betanzos** (111 🐄) → gana **Abegondo**; semilla `4235932286278560549`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Cospeito (4), Rois (4), Cabanas (3), Negueira de Muñiz (3), Abegondo (3)
+- Vacas: Cospeito (50026), Cabanas (26676), Santa Comba (24593), Sobrado (18339), Agolada (18193)
+- Dueños que quedan: 160.

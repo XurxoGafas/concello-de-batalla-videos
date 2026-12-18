@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 150,
+ "batallas_jugadas": 153,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -196,7 +196,7 @@
      1.0
     ]
    },
-   "dono": "34121515009",
+   "dono": "34121515001",
    "nome": "Betanzos",
    "provincia": "A Coruña",
    "vacas": 111,
@@ -715,7 +715,7 @@
      0.3165
     ]
    },
-   "dono": "34121515032",
+   "dono": "34121515080",
    "nome": "Curtis",
    "provincia": "A Coruña",
    "vacas": 5860,
@@ -1014,7 +1014,7 @@
      1.0
     ]
    },
-   "dono": "34121515045",
+   "dono": "34121515077",
    "nome": "Mazaricos",
    "provincia": "A Coruña",
    "vacas": 13864,
@@ -7575,10 +7575,11 @@
    "territorio": [
     "34121515001",
     "34121515008",
+    "34121515009",
     "34121515059"
    ],
-   "vacas": 4513,
-   "victorias": 2
+   "vacas": 4624,
+   "victorias": 3
   },
   "34121515002": {
    "cor": {
@@ -7635,24 +7636,6 @@
    ],
    "vacas": 5671,
    "victorias": 1
-  },
-  "34121515009": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/15009.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Betanzos",
-   "territorio": [
-    "34121515009"
-   ],
-   "vacas": 111,
-   "victorias": 0
   },
   "34121515012": {
    "cor": {
@@ -7857,25 +7840,6 @@
    "vacas": 168,
    "victorias": 0
   },
-  "34121515032": {
-   "cor": {
-    "colores": [
-     "#169c16",
-     "#ede136"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.6835,
-     0.3165
-    ]
-   },
-   "nome": "Curtis",
-   "territorio": [
-    "34121515032"
-   ],
-   "vacas": 5860,
-   "victorias": 0
-  },
   "34121515034": {
    "cor": {
     "colores": [
@@ -8015,24 +7979,6 @@
     "34121515043"
    ],
    "vacas": 824,
-   "victorias": 0
-  },
-  "34121515045": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/15045.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Mazaricos",
-   "territorio": [
-    "34121515045"
-   ],
-   "vacas": 13864,
    "victorias": 0
   },
   "34121515047": {
@@ -8352,10 +8298,11 @@
    },
    "nome": "Santa Comba",
    "territorio": [
+    "34121515045",
     "34121515077"
    ],
-   "vacas": 10729,
-   "victorias": 0
+   "vacas": 24593,
+   "victorias": 1
   },
   "34121515080": {
    "cor": {
@@ -8370,11 +8317,12 @@
    },
    "nome": "Sobrado",
    "territorio": [
+    "34121515032",
     "34121515080",
     "34122727022"
    ],
-   "vacas": 12479,
-   "victorias": 1
+   "vacas": 18339,
+   "victorias": 2
   },
   "34121515081": {
    "cor": {
@@ -10807,6 +10755,6 @@
    "victorias": 1
   }
  },
- "episodio": 50,
+ "episodio": 51,
  "version": 1
 }
