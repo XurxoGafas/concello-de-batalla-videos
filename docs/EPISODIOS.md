@@ -757,3 +757,17 @@ Clasificación tras el episodio:
 - Vitorias: Cospeito (4), Rois (4), Cabanas (3), Negueira de Muñiz (3), Riotorto (3)
 - Vacas: Cospeito (50026), Cabanas (26676), Santa Comba (24593), Sobrado (18339), Agolada (18193)
 - Dueños que quedan: 151.
+
+## Episodio 55
+
+Portada: «Tanta vaca dálle moita forza a Sarria!» (frase 34, protagonista Sarria).
+
+- Batalla 163: **Cualedro** (69 🐄) ataca a **Sarreaus** (712 🐄) → gana **Sarreaus**; semilla `9020345295718295494`.
+- Batalla 164: **Dumbría** (3067 🐄) ataca a **Santa Comba** (24593 🐄) → gana **Santa Comba**; semilla `13735457770499861925`.
+- Batalla 165: **O Páramo** (4740 🐄) ataca a **Sarria** (16022 🐄) → gana **Sarria**; semilla `16918104354464980703`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Cospeito (4), Rois (4), Cabanas (3), Negueira de Muñiz (3), Riotorto (3)
+- Vacas: Cospeito (50026), Santa Comba (27660), Cabanas (26676), Sarria (20762), Sobrado (18339)
+- Dueños que quedan: 148.

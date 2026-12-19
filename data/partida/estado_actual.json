@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 162,
+ "batallas_jugadas": 165,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -765,7 +765,7 @@
      0.0591
     ]
    },
-   "dono": "34121515034",
+   "dono": "34121515077",
    "nome": "Dumbría",
    "provincia": "A Coruña",
    "vacas": 3067,
@@ -3237,7 +3237,7 @@
      0.0855
     ]
    },
-   "dono": "34122727043",
+   "dono": "34122727057",
    "nome": "O Páramo",
    "provincia": "Lugo",
    "vacas": 4740,
@@ -4514,7 +4514,7 @@
      1.0
     ]
    },
-   "dono": "34123232028",
+   "dono": "34123232078",
    "nome": "Cualedro",
    "provincia": "Ourense",
    "vacas": 69,
@@ -7818,29 +7818,6 @@
    "vacas": 168,
    "victorias": 0
   },
-  "34121515034": {
-   "cor": {
-    "colores": [
-     "#0290ce",
-     "#ffd911",
-     "#feffff",
-     "#18658f"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.434,
-     0.2903,
-     0.2166,
-     0.0591
-    ]
-   },
-   "nome": "Dumbría",
-   "territorio": [
-    "34121515034"
-   ],
-   "vacas": 3067,
-   "victorias": 0
-  },
   "34121515037": {
    "cor": {
     "colores": [
@@ -8280,11 +8257,12 @@
    },
    "nome": "Santa Comba",
    "territorio": [
+    "34121515034",
     "34121515045",
     "34121515077"
    ],
-   "vacas": 24593,
-   "victorias": 1
+   "vacas": 27660,
+   "victorias": 2
   },
   "34121515080": {
    "cor": {
@@ -8833,29 +8811,6 @@
    "vacas": 16022,
    "victorias": 2
   },
-  "34122727043": {
-   "cor": {
-    "colores": [
-     "#ce0000",
-     "#006aa7",
-     "#ffffff",
-     "#c5b02d"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.5882,
-     0.2325,
-     0.0939,
-     0.0855
-    ]
-   },
-   "nome": "O Páramo",
-   "territorio": [
-    "34122727043"
-   ],
-   "vacas": 4740,
-   "victorias": 0
-  },
   "34122727047": {
    "cor": {
     "colores": [
@@ -8950,11 +8905,12 @@
    },
    "nome": "Sarria",
    "territorio": [
+    "34122727043",
     "34122727055",
     "34122727057"
    ],
-   "vacas": 16022,
-   "victorias": 1
+   "vacas": 20762,
+   "victorias": 2
   },
   "34122727059": {
    "cor": {
@@ -9371,24 +9327,6 @@
    ],
    "vacas": 835,
    "victorias": 2
-  },
-  "34123232028": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/32028.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Cualedro",
-   "territorio": [
-    "34123232028"
-   ],
-   "vacas": 69,
-   "victorias": 0
   },
   "34123232030": {
    "cor": {
@@ -9813,13 +9751,14 @@
    },
    "nome": "Sarreaus",
    "territorio": [
+    "34123232028",
     "34123232031",
     "34123232036",
     "34123232055",
     "34123232078"
    ],
-   "vacas": 712,
-   "victorias": 2
+   "vacas": 781,
+   "victorias": 3
   },
   "34123232079": {
    "cor": {
@@ -10588,6 +10527,6 @@
    "victorias": 2
   }
  },
- "episodio": 54,
+ "episodio": 55,
  "version": 1
 }
