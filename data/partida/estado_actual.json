@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 159,
+ "batallas_jugadas": 162,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -430,7 +430,7 @@
      0.0461
     ]
    },
-   "dono": "34121515019",
+   "dono": "34121515043",
    "nome": "Carballo",
    "provincia": "A Coruña",
    "vacas": 1734,
@@ -644,7 +644,7 @@
      0.0498
     ]
    },
-   "dono": "34121515019",
+   "dono": "34121515043",
    "nome": "Coristanco",
    "provincia": "A Coruña",
    "vacas": 2099,
@@ -2329,7 +2329,7 @@
      1.0
     ]
    },
-   "dono": "34122727005",
+   "dono": "34122727054",
    "nome": "Barreiros",
    "provincia": "Lugo",
    "vacas": 2454,
@@ -4005,7 +4005,7 @@
      1.0
     ]
    },
-   "dono": "34123232007",
+   "dono": "34123232043",
    "nome": "Baños de Molgas",
    "provincia": "Ourense",
    "vacas": 418,
@@ -7719,28 +7719,6 @@
    "vacas": 262,
    "victorias": 0
   },
-  "34121515019": {
-   "cor": {
-    "colores": [
-     "#ffcc00",
-     "#006b3d",
-     "#102913"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.7568,
-     0.197,
-     0.0461
-    ]
-   },
-   "nome": "Carballo",
-   "territorio": [
-    "34121515019",
-    "34121515029"
-   ],
-   "vacas": 3833,
-   "victorias": 1
-  },
   "34121515020": {
    "cor": {
     "colores": [
@@ -7978,10 +7956,12 @@
    },
    "nome": "Malpica de Bergantiños",
    "territorio": [
+    "34121515019",
+    "34121515029",
     "34121515043"
    ],
-   "vacas": 824,
-   "victorias": 0
+   "vacas": 4657,
+   "victorias": 1
   },
   "34121515047": {
    "cor": {
@@ -8467,24 +8447,6 @@
    "vacas": 2385,
    "victorias": 0
   },
-  "34122727005": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/27005.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Barreiros",
-   "territorio": [
-    "34122727005"
-   ],
-   "vacas": 2454,
-   "victorias": 0
-  },
   "34122727007": {
    "cor": {
     "colores": [
@@ -8944,6 +8906,7 @@
    },
    "nome": "Riotorto",
    "territorio": [
+    "34122727005",
     "34122727019",
     "34122727027",
     "34122727048",
@@ -8951,8 +8914,8 @@
     "34122727061",
     "34122727902"
    ],
-   "vacas": 6566,
-   "victorias": 2
+   "vacas": 9020,
+   "victorias": 3
   },
   "34122727056": {
    "cor": {
@@ -9164,24 +9127,6 @@
     "34123232006"
    ],
    "vacas": 408,
-   "victorias": 0
-  },
-  "34123232007": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/32007.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Baños de Molgas",
-   "territorio": [
-    "34123232007"
-   ],
-   "vacas": 418,
    "victorias": 0
   },
   "34123232008": {
@@ -9515,11 +9460,12 @@
    },
    "nome": "Maceda",
    "territorio": [
+    "34123232007",
     "34123232037",
     "34123232043"
    ],
-   "vacas": 1992,
-   "victorias": 1
+   "vacas": 2410,
+   "victorias": 2
   },
   "34123232044": {
    "cor": {
@@ -10642,6 +10588,6 @@
    "victorias": 2
   }
  },
- "episodio": 53,
+ "episodio": 54,
  "version": 1
 }

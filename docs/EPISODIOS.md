@@ -743,3 +743,17 @@ Clasificación tras el episodio:
 - Vitorias: Cospeito (4), Rois (4), Cabanas (3), Negueira de Muñiz (3), Abegondo (3)
 - Vacas: Cospeito (50026), Cabanas (26676), Santa Comba (24593), Sobrado (18339), Agolada (18193)
 - Dueños que quedan: 154.
+
+## Episodio 54
+
+Portada: «Carballo ten moito que ofrecer: leite, forza e moita vaca!» (frase 39, protagonista Carballo).
+
+- Batalla 160: **Carballo** (3833 🐄) ataca a **Malpica de Bergantiños** (824 🐄) → gana **Malpica de Bergantiños**; semilla `9347706701834126664`.
+- Batalla 161: **Barreiros** (2454 🐄) ataca a **Riotorto** (6566 🐄) → gana **Riotorto**; semilla `9976668762352424069`.
+- Batalla 162: **Baños de Molgas** (418 🐄) ataca a **Maceda** (1992 🐄) → gana **Maceda**; semilla `14565676341475741269`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Cospeito (4), Rois (4), Cabanas (3), Negueira de Muñiz (3), Riotorto (3)
+- Vacas: Cospeito (50026), Cabanas (26676), Santa Comba (24593), Sobrado (18339), Agolada (18193)
+- Dueños que quedan: 151.
