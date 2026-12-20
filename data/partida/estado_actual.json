@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 168,
+ "batallas_jugadas": 171,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -337,7 +337,7 @@
      1.0
     ]
    },
-   "dono": "34121515015",
+   "dono": "34121515069",
    "nome": "Cabanas",
    "provincia": "A Coruña",
    "vacas": 62,
@@ -1139,7 +1139,7 @@
      0.3444
     ]
    },
-   "dono": "34121515015",
+   "dono": "34121515069",
    "nome": "Monfero",
    "provincia": "A Coruña",
    "vacas": 3565,
@@ -1594,7 +1594,7 @@
      0.0601
     ]
    },
-   "dono": "34121515015",
+   "dono": "34121515069",
    "nome": "As Pontes de García Rodríguez",
    "provincia": "A Coruña",
    "vacas": 1855,
@@ -2254,7 +2254,7 @@
      1.0
     ]
    },
-   "dono": "34121515015",
+   "dono": "34121515069",
    "nome": "Alfoz do Castrodouro",
    "provincia": "Lugo",
    "vacas": 1525,
@@ -2603,7 +2603,7 @@
      1.0
     ]
    },
-   "dono": "34122727016",
+   "dono": "34122727041",
    "nome": "Chantada",
    "provincia": "Lugo",
    "vacas": 7422,
@@ -2726,7 +2726,7 @@
      1.0
     ]
    },
-   "dono": "34121515015",
+   "dono": "34121515069",
    "nome": "Xermade",
    "provincia": "Lugo",
    "vacas": 4793,
@@ -3017,7 +3017,7 @@
      1.0
     ]
    },
-   "dono": "34121515015",
+   "dono": "34121515069",
    "nome": "Muras",
    "provincia": "Lugo",
    "vacas": 3233,
@@ -3083,7 +3083,7 @@
      1.0
     ]
    },
-   "dono": "34122727062",
+   "dono": "34122727057",
    "nome": "As Nogais",
    "provincia": "Lugo",
    "vacas": 1747,
@@ -3286,7 +3286,7 @@
      1.0
     ]
    },
-   "dono": "34122727062",
+   "dono": "34122727057",
    "nome": "Pedrafita do Cebreiro",
    "provincia": "Lugo",
    "vacas": 1584,
@@ -3697,7 +3697,7 @@
      1.0
     ]
    },
-   "dono": "34122727062",
+   "dono": "34122727057",
    "nome": "Triacastela",
    "provincia": "Lugo",
    "vacas": 2553,
@@ -3720,7 +3720,7 @@
      1.0
     ]
    },
-   "dono": "34121515015",
+   "dono": "34121515069",
    "nome": "O Valadouro",
    "provincia": "Lugo",
    "vacas": 2070,
@@ -3767,7 +3767,7 @@
      0.1746
     ]
    },
-   "dono": "34121515015",
+   "dono": "34121515069",
    "nome": "Vilalba",
    "provincia": "Lugo",
    "vacas": 9573,
@@ -7675,31 +7675,6 @@
    "vacas": 1767,
    "victorias": 0
   },
-  "34121515015": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/15015.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Cabanas",
-   "territorio": [
-    "34121515015",
-    "34121515050",
-    "34121515070",
-    "34122727002",
-    "34122727021",
-    "34122727033",
-    "34122727063",
-    "34122727065"
-   ],
-   "vacas": 26676,
-   "victorias": 3
-  },
   "34121515017": {
    "cor": {
     "colores": [
@@ -8104,11 +8079,19 @@
    },
    "nome": "Pontedeume",
    "territorio": [
+    "34121515015",
+    "34121515050",
     "34121515069",
-    "34121515091"
+    "34121515070",
+    "34121515091",
+    "34122727002",
+    "34122727021",
+    "34122727033",
+    "34122727063",
+    "34122727065"
    ],
-   "vacas": 289,
-   "victorias": 1
+   "vacas": 26965,
+   "victorias": 2
   },
   "34121515072": {
    "cor": {
@@ -8503,24 +8486,6 @@
    "vacas": 50026,
    "victorias": 4
   },
-  "34122727016": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/27016.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Chantada",
-   "territorio": [
-    "34122727016"
-   ],
-   "vacas": 7422,
-   "victorias": 0
-  },
   "34122727017": {
    "cor": {
     "colores": [
@@ -8748,10 +8713,11 @@
    },
    "nome": "Pantón",
    "territorio": [
+    "34122727016",
     "34122727041"
    ],
-   "vacas": 825,
-   "victorias": 0
+   "vacas": 8247,
+   "victorias": 1
   },
   "34122727042": {
    "cor": {
@@ -8871,12 +8837,15 @@
    },
    "nome": "Sarria",
    "territorio": [
+    "34122727037",
     "34122727043",
+    "34122727045",
     "34122727055",
-    "34122727057"
+    "34122727057",
+    "34122727062"
    ],
-   "vacas": 20762,
-   "victorias": 2
+   "vacas": 26646,
+   "victorias": 3
   },
   "34122727059": {
    "cor": {
@@ -8914,26 +8883,6 @@
    ],
    "vacas": 10590,
    "victorias": 1
-  },
-  "34122727062": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/27062.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Triacastela",
-   "territorio": [
-    "34122727037",
-    "34122727045",
-    "34122727062"
-   ],
-   "vacas": 5884,
-   "victorias": 2
   },
   "34122727064": {
    "cor": {
@@ -10471,6 +10420,6 @@
    "victorias": 2
   }
  },
- "episodio": 56,
+ "episodio": 57,
  "version": 1
 }

@@ -785,3 +785,17 @@ Clasificación tras el episodio:
 - Vitorias: Cospeito (4), Rois (4), Frades (3), Cabanas (3), Negueira de Muñiz (3)
 - Vacas: Cospeito (50026), Frades (34809), Santa Comba (27660), Cabanas (26676), Sarria (20762)
 - Dueños que quedan: 145.
+
+## Episodio 57
+
+Portada: «Moito gando, moita guerra: Sarria multiplica!» (frase 36, protagonista Sarria).
+
+- Batalla 169: **Pontedeume** (289 🐄) ataca a **Cabanas** (26676 🐄) → gana **Pontedeume**; semilla `17837943039485414580`.
+- Batalla 170: **Chantada** (7422 🐄) ataca a **Pantón** (825 🐄) → gana **Pantón**; semilla `824416237473494843`.
+- Batalla 171: **Triacastela** (5884 🐄) ataca a **Sarria** (20762 🐄) → gana **Sarria**; semilla `1948797346002877879`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Cospeito (4), Rois (4), Frades (3), Sarria (3), Negueira de Muñiz (3)
+- Vacas: Cospeito (50026), Frades (34809), Santa Comba (27660), Pontedeume (26965), Sarria (26646)
+- Dueños que quedan: 142.
