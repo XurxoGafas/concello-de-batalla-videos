@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 171,
+ "batallas_jugadas": 174,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -811,7 +811,7 @@
      1.0
     ]
    },
-   "dono": "34121515087",
+   "dono": "34121515025",
    "nome": "Ferrol",
    "provincia": "A Coruña",
    "vacas": 340,
@@ -1231,7 +1231,7 @@
      0.086
     ]
    },
-   "dono": "34121515087",
+   "dono": "34121515025",
    "nome": "Narón",
    "provincia": "A Coruña",
    "vacas": 461,
@@ -2007,7 +2007,7 @@
      1.0
     ]
    },
-   "dono": "34121515087",
+   "dono": "34121515025",
    "nome": "Valdoviño",
    "provincia": "A Coruña",
    "vacas": 637,
@@ -2381,7 +2381,7 @@
      0.1023
     ]
    },
-   "dono": "34122727007",
+   "dono": "34122727028",
    "nome": "Begonte",
    "provincia": "Lugo",
    "vacas": 1580,
@@ -3129,7 +3129,7 @@
      1.0
     ]
    },
-   "dono": "34122727039",
+   "dono": "34122727028",
    "nome": "Outeiro de Rei",
    "provincia": "Lugo",
    "vacas": 2422,
@@ -7751,10 +7751,13 @@
    "territorio": [
     "34121515022",
     "34121515025",
-    "34121515061"
+    "34121515036",
+    "34121515054",
+    "34121515061",
+    "34121515087"
    ],
-   "vacas": 3824,
-   "victorias": 1
+   "vacas": 5262,
+   "victorias": 2
   },
   "34121515027": {
    "cor": {
@@ -8289,26 +8292,6 @@
    "vacas": 7119,
    "victorias": 0
   },
-  "34121515087": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/15087.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Valdoviño",
-   "territorio": [
-    "34121515036",
-    "34121515054",
-    "34121515087"
-   ],
-   "vacas": 1438,
-   "victorias": 2
-  },
   "34121515901": {
    "cor": {
     "colores": [
@@ -8372,29 +8355,6 @@
     "34122727003"
    ],
    "vacas": 2385,
-   "victorias": 0
-  },
-  "34122727007": {
-   "cor": {
-    "colores": [
-     "#ffffff",
-     "#d90f19",
-     "#fde209",
-     "#9b0a10"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.6496,
-     0.1371,
-     0.111,
-     0.1023
-    ]
-   },
-   "nome": "Begonte",
-   "territorio": [
-    "34122727007"
-   ],
-   "vacas": 1580,
    "victorias": 0
   },
   "34122727012": {
@@ -8560,10 +8520,12 @@
    },
    "nome": "Lugo",
    "territorio": [
-    "34122727028"
+    "34122727007",
+    "34122727028",
+    "34122727039"
    ],
-   "vacas": 8669,
-   "victorias": 0
+   "vacas": 12671,
+   "victorias": 1
   },
   "34122727030": {
    "cor": {
@@ -8681,24 +8643,6 @@
    ],
    "vacas": 2084,
    "victorias": 1
-  },
-  "34122727039": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/27039.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Outeiro de Rei",
-   "territorio": [
-    "34122727039"
-   ],
-   "vacas": 2422,
-   "victorias": 0
   },
   "34122727041": {
    "cor": {
@@ -10420,6 +10364,6 @@
    "victorias": 2
   }
  },
- "episodio": 57,
+ "episodio": 58,
  "version": 1
 }

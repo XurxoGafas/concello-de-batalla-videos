@@ -799,3 +799,17 @@ Clasificación tras el episodio:
 - Vitorias: Cospeito (4), Rois (4), Frades (3), Sarria (3), Negueira de Muñiz (3)
 - Vacas: Cospeito (50026), Frades (34809), Santa Comba (27660), Pontedeume (26965), Sarria (26646)
 - Dueños que quedan: 142.
+
+## Episodio 58
+
+Portada: «Lugo vén con reforzo de gando!» (frase 35, protagonista Lugo).
+
+- Batalla 172: **Begonte** (1580 🐄) ataca a **Outeiro de Rei** (2422 🐄) → gana **Begonte**; semilla `15061936127625635229`.
+- Batalla 173: **Begonte** (4002 🐄) ataca a **Lugo** (8669 🐄) → gana **Lugo**; semilla `6590736290423240738`.
+- Batalla 174: **Valdoviño** (1438 🐄) ataca a **Cerdido** (3824 🐄) → gana **Cerdido**; semilla `17554878000991948942`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Cospeito (4), Rois (4), Frades (3), Sarria (3), Negueira de Muñiz (3)
+- Vacas: Cospeito (50026), Frades (34809), Santa Comba (27660), Pontedeume (26965), Sarria (26646)
+- Dueños que quedan: 139.
