@@ -771,3 +771,17 @@ Clasificación tras el episodio:
 - Vitorias: Cospeito (4), Rois (4), Cabanas (3), Negueira de Muñiz (3), Riotorto (3)
 - Vacas: Cospeito (50026), Santa Comba (27660), Cabanas (26676), Sarria (20762), Sobrado (18339)
 - Dueños que quedan: 148.
+
+## Episodio 56
+
+Portada: «Covelo ten tanto gando que non hai quen o aguante!» (frase 40, protagonista Covelo).
+
+- Batalla 166: **Melón** (260 🐄) ataca a **Covelo** (440 🐄) → gana **Covelo**; semilla `10833752771407247126`.
+- Batalla 167: **Carral** (708 🐄) ataca a **Mesía** (7564 🐄) → gana **Carral**; semilla `10050134686883701257`.
+- Batalla 168: **Frades** (16470 🐄) ataca a **Sobrado** (18339 🐄) → gana **Frades**; semilla `12190423054130274113`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Cospeito (4), Rois (4), Frades (3), Cabanas (3), Negueira de Muñiz (3)
+- Vacas: Cospeito (50026), Frades (34809), Santa Comba (27660), Cabanas (26676), Sarria (20762)
+- Dueños que quedan: 145.

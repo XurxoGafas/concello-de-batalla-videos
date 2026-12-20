@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 165,
+ "batallas_jugadas": 168,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -715,7 +715,7 @@
      0.3165
     ]
    },
-   "dono": "34121515080",
+   "dono": "34121515038",
    "nome": "Curtis",
    "provincia": "A Coruña",
    "vacas": 5860,
@@ -1064,7 +1064,7 @@
      1.0
     ]
    },
-   "dono": "34121515047",
+   "dono": "34121515021",
    "nome": "Mesía",
    "provincia": "A Coruña",
    "vacas": 7564,
@@ -1838,7 +1838,7 @@
      1.0
     ]
    },
-   "dono": "34121515080",
+   "dono": "34121515038",
    "nome": "Sobrado",
    "provincia": "A Coruña",
    "vacas": 4188,
@@ -2748,7 +2748,7 @@
      1.0
     ]
    },
-   "dono": "34121515080",
+   "dono": "34121515038",
    "nome": "Guitiriz",
    "provincia": "Lugo",
    "vacas": 8291,
@@ -4964,7 +4964,7 @@
      0.0949
     ]
    },
-   "dono": "34123232046",
+   "dono": "34123636013",
    "nome": "Melón",
    "provincia": "Ourense",
    "vacas": 260,
@@ -7755,10 +7755,11 @@
    },
    "nome": "Carral",
    "territorio": [
-    "34121515021"
+    "34121515021",
+    "34121515047"
    ],
-   "vacas": 708,
-   "victorias": 0
+   "vacas": 8272,
+   "victorias": 1
   },
   "34121515025": {
    "cor": {
@@ -7850,11 +7851,14 @@
    "nome": "Frades",
    "territorio": [
     "34121515010",
+    "34121515032",
     "34121515038",
-    "34121515090"
+    "34121515080",
+    "34121515090",
+    "34122727022"
    ],
-   "vacas": 16470,
-   "victorias": 2
+   "vacas": 34809,
+   "victorias": 3
   },
   "34121515039": {
    "cor": {
@@ -7939,24 +7943,6 @@
    ],
    "vacas": 4657,
    "victorias": 1
-  },
-  "34121515047": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/15047.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Mesía",
-   "territorio": [
-    "34121515047"
-   ],
-   "vacas": 7564,
-   "victorias": 0
   },
   "34121515048": {
    "cor": {
@@ -8262,26 +8248,6 @@
     "34121515077"
    ],
    "vacas": 27660,
-   "victorias": 2
-  },
-  "34121515080": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/15080.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Sobrado",
-   "territorio": [
-    "34121515032",
-    "34121515080",
-    "34122727022"
-   ],
-   "vacas": 18339,
    "victorias": 2
   },
   "34121515081": {
@@ -9446,29 +9412,6 @@
    "vacas": 33,
    "victorias": 0
   },
-  "34123232046": {
-   "cor": {
-    "colores": [
-     "#0071bc",
-     "#ffd700",
-     "#e1211f",
-     "#ffffff"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.6572,
-     0.1518,
-     0.0962,
-     0.0949
-    ]
-   },
-   "nome": "Melón",
-   "territorio": [
-    "34123232046"
-   ],
-   "vacas": 260,
-   "victorias": 0
-  },
   "34123232049": {
    "cor": {
     "colores": [
@@ -10042,10 +9985,11 @@
    },
    "nome": "Covelo",
    "territorio": [
+    "34123232046",
     "34123636013"
    ],
-   "vacas": 440,
-   "victorias": 0
+   "vacas": 700,
+   "victorias": 1
   },
   "34123636020": {
    "cor": {
@@ -10527,6 +10471,6 @@
    "victorias": 2
   }
  },
- "episodio": 55,
+ "episodio": 56,
  "version": 1
 }
