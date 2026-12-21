@@ -827,3 +827,17 @@ Clasificación tras el episodio:
 - Vitorias: Rois (5), Cospeito (4), Frades (3), Sarria (3), Negueira de Muñiz (3)
 - Vacas: Cospeito (50026), Frades (34809), Santa Comba (27660), Pontedeume (26965), Sarria (26646)
 - Dueños que quedan: 136.
+
+## Episodio 60
+
+Portada: «Sanxenxo ten máis vacas! Bonus!» (frase 31, protagonista Sanxenxo).
+
+- Batalla 178: **Redondela** (26 🐄) ataca a **Mos** (41 🐄) → gana **Mos**; semilla `6720478300404158265`.
+- Batalla 179: **Agolada** (18193 🐄) ataca a **Rodeiro** (8771 🐄) → gana **Rodeiro**; semilla `958301092384616085`.
+- Batalla 180: **Poio** (1 🐄) ataca a **Sanxenxo** (17 🐄) → gana **Poio**; semilla `17355649404282900499`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Rois (5), Cospeito (4), Frades (3), Sarria (3), Negueira de Muñiz (3)
+- Vacas: Cospeito (50026), Frades (34809), Santa Comba (27660), Pontedeume (26965), Rodeiro (26964)
+- Dueños que quedan: 133.

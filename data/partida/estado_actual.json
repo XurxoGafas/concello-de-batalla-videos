@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 177,
+ "batallas_jugadas": 180,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -2774,7 +2774,7 @@
      1.0
     ]
    },
-   "dono": "34123636020",
+   "dono": "34123636047",
    "nome": "Guntín",
    "provincia": "Lugo",
    "vacas": 8235,
@@ -3153,7 +3153,7 @@
      1.0
     ]
    },
-   "dono": "34123636020",
+   "dono": "34123636047",
    "nome": "Palas de Rei",
    "provincia": "Lugo",
    "vacas": 7111,
@@ -6513,7 +6513,7 @@
      1.0
     ]
    },
-   "dono": "34123636020",
+   "dono": "34123636047",
    "nome": "Agolada",
    "provincia": "Pontevedra",
    "vacas": 2847,
@@ -7106,7 +7106,7 @@
      0.0553
     ]
    },
-   "dono": "34123636045",
+   "dono": "34123636033",
    "nome": "Redondela",
    "provincia": "Pontevedra",
    "vacas": 26,
@@ -7253,7 +7253,7 @@
      0.0582
     ]
    },
-   "dono": "34123636051",
+   "dono": "34123636041",
    "nome": "Sanxenxo",
    "provincia": "Pontevedra",
    "vacas": 17,
@@ -9850,26 +9850,6 @@
    "vacas": 700,
    "victorias": 1
   },
-  "34123636020": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/36020.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Agolada",
-   "territorio": [
-    "34122727023",
-    "34122727040",
-    "34123636020"
-   ],
-   "vacas": 18193,
-   "victorias": 1
-  },
   "34123636021": {
    "cor": {
     "colores": [
@@ -9985,10 +9965,11 @@
    },
    "nome": "Mos",
    "territorio": [
-    "34123636033"
+    "34123636033",
+    "34123636045"
    ],
-   "vacas": 41,
-   "victorias": 0
+   "vacas": 67,
+   "victorias": 1
   },
   "34123636034": {
    "cor": {
@@ -10080,29 +10061,11 @@
    },
    "nome": "Poio",
    "territorio": [
-    "34123636041"
+    "34123636041",
+    "34123636051"
    ],
-   "vacas": 1,
-   "victorias": 0
-  },
-  "34123636045": {
-   "cor": {
-    "colores": [
-     "#6d090d",
-     "#cbb413"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.9447,
-     0.0553
-    ]
-   },
-   "nome": "Redondela",
-   "territorio": [
-    "34123636045"
-   ],
-   "vacas": 26,
-   "victorias": 0
+   "vacas": 18,
+   "victorias": 1
   },
   "34123636046": {
    "cor": {
@@ -10136,10 +10099,13 @@
    },
    "nome": "Rodeiro",
    "territorio": [
+    "34122727023",
+    "34122727040",
+    "34123636020",
     "34123636047"
    ],
-   "vacas": 8771,
-   "victorias": 0
+   "vacas": 26964,
+   "victorias": 1
   },
   "34123636048": {
    "cor": {
@@ -10184,27 +10150,6 @@
    ],
    "vacas": 166,
    "victorias": 2
-  },
-  "34123636051": {
-   "cor": {
-    "colores": [
-     "#0065a8",
-     "#eac102",
-     "#a7a433"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.6097,
-     0.3322,
-     0.0582
-    ]
-   },
-   "nome": "Sanxenxo",
-   "territorio": [
-    "34123636051"
-   ],
-   "vacas": 17,
-   "victorias": 0
   },
   "34123636054": {
    "cor": {
@@ -10313,6 +10258,6 @@
    "victorias": 2
   }
  },
- "episodio": 59,
+ "episodio": 60,
  "version": 1
 }
