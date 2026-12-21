@@ -813,3 +813,17 @@ Clasificación tras el episodio:
 - Vitorias: Cospeito (4), Rois (4), Frades (3), Sarria (3), Negueira de Muñiz (3)
 - Vacas: Cospeito (50026), Frades (34809), Santa Comba (27660), Pontedeume (26965), Sarria (26646)
 - Dueños que quedan: 139.
+
+## Episodio 59
+
+Portada: «As vacas de Folgoso do Courel pesan moito!» (frase 32, protagonista Folgoso do Courel).
+
+- Batalla 175: **Pantón** (8247 🐄) ataca a **Sober** (725 🐄) → gana **Pantón**; semilla `17825883490765859231`.
+- Batalla 176: **Vila de Cruces** (3088 🐄) ataca a **Rois** (16259 🐄) → gana **Rois**; semilla `9804535722395441258`.
+- Batalla 177: **Manzaneda** (367 🐄) ataca a **Folgoso do Courel** (2170 🐄) → gana **Manzaneda**; semilla `8279844284034276708`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Rois (5), Cospeito (4), Frades (3), Sarria (3), Negueira de Muñiz (3)
+- Vacas: Cospeito (50026), Frades (34809), Santa Comba (27660), Pontedeume (26965), Sarria (26646)
+- Dueños que quedan: 136.

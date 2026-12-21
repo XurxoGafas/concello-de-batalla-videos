@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 174,
+ "batallas_jugadas": 177,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -2627,7 +2627,7 @@
      0.3944
     ]
    },
-   "dono": "34122727017",
+   "dono": "34123232044",
    "nome": "Folgoso do Courel",
    "provincia": "Lugo",
    "vacas": 438,
@@ -3408,7 +3408,7 @@
      0.0963
     ]
    },
-   "dono": "34122727017",
+   "dono": "34123232044",
    "nome": "Quiroga",
    "provincia": "Lugo",
    "vacas": 243,
@@ -3456,7 +3456,7 @@
      0.0801
     ]
    },
-   "dono": "34122727017",
+   "dono": "34123232044",
    "nome": "Ribas de Sil",
    "provincia": "Lugo",
    "vacas": 71,
@@ -3622,7 +3622,7 @@
      1.0
     ]
    },
-   "dono": "34122727059",
+   "dono": "34122727041",
    "nome": "Sober",
    "provincia": "Lugo",
    "vacas": 725,
@@ -5372,7 +5372,7 @@
      1.0
     ]
    },
-   "dono": "34122727017",
+   "dono": "34123232044",
    "nome": "A Pobra de Trives",
    "provincia": "Ourense",
    "vacas": 839,
@@ -5551,7 +5551,7 @@
      0.0531
     ]
    },
-   "dono": "34122727017",
+   "dono": "34123232044",
    "nome": "San Xoán de Río",
    "provincia": "Ourense",
    "vacas": 579,
@@ -7449,7 +7449,7 @@
      1.0
     ]
    },
-   "dono": "34123636059",
+   "dono": "34121515074",
    "nome": "Vila de Cruces",
    "provincia": "Pontevedra",
    "vacas": 3088,
@@ -8157,10 +8157,11 @@
     "34123636010",
     "34123636015",
     "34123636056",
+    "34123636059",
     "34123636060"
    ],
-   "vacas": 16259,
-   "victorias": 4
+   "vacas": 19347,
+   "victorias": 5
   },
   "34121515075": {
    "cor": {
@@ -8446,29 +8447,6 @@
    "vacas": 50026,
    "victorias": 4
   },
-  "34122727017": {
-   "cor": {
-    "colores": [
-     "#fcdd09",
-     "#078930"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.6056,
-     0.3944
-    ]
-   },
-   "nome": "Folgoso do Courel",
-   "territorio": [
-    "34122727017",
-    "34122727050",
-    "34122727052",
-    "34123232063",
-    "34123232070"
-   ],
-   "vacas": 2170,
-   "victorias": 1
-  },
   "34122727020": {
    "cor": {
     "colores": [
@@ -8658,10 +8636,11 @@
    "nome": "Pantón",
    "territorio": [
     "34122727016",
-    "34122727041"
+    "34122727041",
+    "34122727059"
    ],
-   "vacas": 8247,
-   "victorias": 1
+   "vacas": 8972,
+   "victorias": 2
   },
   "34122727042": {
    "cor": {
@@ -8790,24 +8769,6 @@
    ],
    "vacas": 26646,
    "victorias": 3
-  },
-  "34122727059": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/27059.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Sober",
-   "territorio": [
-    "34122727059"
-   ],
-   "vacas": 725,
-   "victorias": 0
   },
   "34122727060": {
    "cor": {
@@ -9277,10 +9238,15 @@
    },
    "nome": "Manzaneda",
    "territorio": [
-    "34123232044"
+    "34122727017",
+    "34122727050",
+    "34122727052",
+    "34123232044",
+    "34123232063",
+    "34123232070"
    ],
-   "vacas": 367,
-   "victorias": 0
+   "vacas": 2537,
+   "victorias": 1
   },
   "34123232045": {
    "cor": {
@@ -10278,23 +10244,6 @@
    "vacas": 65,
    "victorias": 0
   },
-  "34123636059": {
-   "cor": {
-    "colores": [
-     "#039240"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Vila de Cruces",
-   "territorio": [
-    "34123636059"
-   ],
-   "vacas": 3088,
-   "victorias": 0
-  },
   "34123636061": {
    "cor": {
     "colores": [
@@ -10364,6 +10313,6 @@
    "victorias": 2
   }
  },
- "episodio": 58,
+ "episodio": 59,
  "version": 1
 }
