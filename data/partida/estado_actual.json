@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 186,
+ "batallas_jugadas": 189,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -37,7 +37,7 @@
      1.0
     ]
    },
-   "dono": "34121515002",
+   "dono": "34121515020",
    "nome": "Ames",
    "provincia": "A Coruña",
    "vacas": 242,
@@ -243,7 +243,7 @@
      1.0
     ]
    },
-   "dono": "34121515067",
+   "dono": "34121515073",
    "nome": "Boiro",
    "provincia": "A Coruña",
    "vacas": 281,
@@ -1298,7 +1298,7 @@
      1.0
     ]
    },
-   "dono": "34121515067",
+   "dono": "34121515073",
    "nome": "Noia",
    "provincia": "A Coruña",
    "vacas": 22,
@@ -1522,7 +1522,7 @@
      1.0
     ]
    },
-   "dono": "34121515067",
+   "dono": "34121515073",
    "nome": "A Pobra do Caramiñal",
    "provincia": "A Coruña",
    "vacas": 158,
@@ -1620,7 +1620,7 @@
      1.0
     ]
    },
-   "dono": "34121515067",
+   "dono": "34121515073",
    "nome": "O Porto do Son",
    "provincia": "A Coruña",
    "vacas": 170,
@@ -4613,7 +4613,7 @@
      0.1633
     ]
    },
-   "dono": "34123232082",
+   "dono": "34123232078",
    "nome": "Xinzo de Limia",
    "provincia": "Ourense",
    "vacas": 395,
@@ -5836,7 +5836,7 @@
      1.0
     ]
    },
-   "dono": "34123232082",
+   "dono": "34123232078",
    "nome": "Trasmiras",
    "provincia": "Ourense",
    "vacas": 114,
@@ -7584,24 +7584,6 @@
    "vacas": 10798,
    "victorias": 4
   },
-  "34121515002": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/15002.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Ames",
-   "territorio": [
-    "34121515002"
-   ],
-   "vacas": 242,
-   "victorias": 0
-  },
   "34121515006": {
    "cor": {
     "colores": [
@@ -7713,13 +7695,14 @@
    },
    "nome": "Carnota",
    "territorio": [
+    "34121515002",
     "34121515020",
     "34121515053",
     "34121515056",
     "34121515062"
    ],
-   "vacas": 3966,
-   "victorias": 2
+   "vacas": 4208,
+   "victorias": 3
   },
   "34121515021": {
    "cor": {
@@ -8009,27 +7992,6 @@
    "vacas": 237,
    "victorias": 1
   },
-  "34121515067": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/15067.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "A Pobra do Caramiñal",
-   "territorio": [
-    "34121515011",
-    "34121515057",
-    "34121515067",
-    "34121515071"
-   ],
-   "vacas": 631,
-   "victorias": 2
-  },
   "34121515068": {
    "cor": {
     "colores": [
@@ -8111,10 +8073,14 @@
    },
    "nome": "Ribeira",
    "territorio": [
+    "34121515011",
+    "34121515057",
+    "34121515067",
+    "34121515071",
     "34121515073"
    ],
-   "vacas": 114,
-   "victorias": 0
+   "vacas": 745,
+   "victorias": 1
   },
   "34121515074": {
    "cor": {
@@ -9468,12 +9434,14 @@
    "territorio": [
     "34123232028",
     "34123232031",
+    "34123232032",
     "34123232036",
     "34123232055",
-    "34123232078"
+    "34123232078",
+    "34123232082"
    ],
-   "vacas": 781,
-   "victorias": 3
+   "vacas": 1290,
+   "victorias": 4
   },
   "34123232079": {
    "cor": {
@@ -9514,25 +9482,6 @@
    ],
    "vacas": 195,
    "victorias": 0
-  },
-  "34123232082": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/32082.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Trasmiras",
-   "territorio": [
-    "34123232032",
-    "34123232082"
-   ],
-   "vacas": 509,
-   "victorias": 1
   },
   "34123232083": {
    "cor": {
@@ -10149,6 +10098,6 @@
    "victorias": 2
   }
  },
- "episodio": 62,
+ "episodio": 63,
  "version": 1
 }

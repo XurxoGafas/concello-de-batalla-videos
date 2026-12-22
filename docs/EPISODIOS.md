@@ -869,3 +869,17 @@ Clasificación tras el episodio:
 - Vitorias: Rois (5), Cospeito (4), Abegondo (4), Frades (3), Sarria (3)
 - Vacas: Cospeito (50026), Frades (34809), Santa Comba (27660), Pontedeume (26965), Rodeiro (26964)
 - Dueños que quedan: 127.
+
+## Episodio 63
+
+Portada: «A Pobra do Caramiñal presume de ubres… e con razón!» (frase 38, protagonista A Pobra do Caramiñal).
+
+- Batalla 187: **Ribeira** (114 🐄) ataca a **A Pobra do Caramiñal** (631 🐄) → gana **Ribeira**; semilla `1089593619289133811`.
+- Batalla 188: **Trasmiras** (509 🐄) ataca a **Sarreaus** (781 🐄) → gana **Sarreaus**; semilla `9412372144195395000`.
+- Batalla 189: **Carnota** (3966 🐄) ataca a **Ames** (242 🐄) → gana **Carnota**; semilla `4011151956115058955`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Rois (5), Cospeito (4), Abegondo (4), Sarreaus (4), Frades (3)
+- Vacas: Cospeito (50026), Frades (34809), Santa Comba (27660), Pontedeume (26965), Rodeiro (26964)
+- Dueños que quedan: 124.
