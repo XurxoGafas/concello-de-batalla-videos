@@ -841,3 +841,17 @@ Clasificación tras el episodio:
 - Vitorias: Rois (5), Cospeito (4), Frades (3), Sarria (3), Negueira de Muñiz (3)
 - Vacas: Cospeito (50026), Frades (34809), Santa Comba (27660), Pontedeume (26965), Rodeiro (26964)
 - Dueños que quedan: 133.
+
+## Episodio 61
+
+Portada: «A Arnoia saca o músculo bovino!» (frase 33, protagonista A Arnoia).
+
+- Batalla 181: **O Vicedo** (804 🐄) ataca a **Ourol** (2084 🐄) → gana **Ourol**; semilla `17900466321773338324`.
+- Batalla 182: **Coirós** (6174 🐄) ataca a **Abegondo** (4624 🐄) → gana **Abegondo**; semilla `10341833333241464304`.
+- Batalla 183: **A Arnoia** (247 🐄) ataca a **Ribadavia** (1 🐄) → gana **A Arnoia**; semilla `5792440165874204247`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Rois (5), Cospeito (4), Abegondo (4), Frades (3), Sarria (3)
+- Vacas: Cospeito (50026), Frades (34809), Santa Comba (27660), Pontedeume (26965), Rodeiro (26964)
+- Dueños que quedan: 130.

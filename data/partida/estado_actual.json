@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 180,
+ "batallas_jugadas": 183,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -61,7 +61,7 @@
      1.0
     ]
    },
-   "dono": "34121515027",
+   "dono": "34121515001",
    "nome": "Aranga",
    "provincia": "A Coruña",
    "vacas": 3589,
@@ -599,7 +599,7 @@
      1.0
     ]
    },
-   "dono": "34121515027",
+   "dono": "34121515001",
    "nome": "Coirós",
    "provincia": "A Coruña",
    "vacas": 63,
@@ -2203,7 +2203,7 @@
      1.0
     ]
    },
-   "dono": "34121515027",
+   "dono": "34121515001",
    "nome": "Oza Cesuras",
    "provincia": "A Coruña",
    "vacas": 2522,
@@ -3745,7 +3745,7 @@
      1.0
     ]
    },
-   "dono": "34122727064",
+   "dono": "34122727038",
    "nome": "O Vicedo",
    "provincia": "Lugo",
    "vacas": 804,
@@ -5520,7 +5520,7 @@
      1.0
     ]
    },
-   "dono": "34123232069",
+   "dono": "34123232003",
    "nome": "Ribadavia",
    "provincia": "Ourense",
    "vacas": 1,
@@ -7574,12 +7574,15 @@
    "nome": "Abegondo",
    "territorio": [
     "34121515001",
+    "34121515003",
     "34121515008",
     "34121515009",
-    "34121515059"
+    "34121515027",
+    "34121515059",
+    "34121515902"
    ],
-   "vacas": 4624,
-   "victorias": 3
+   "vacas": 10798,
+   "victorias": 4
   },
   "34121515002": {
    "cor": {
@@ -7758,26 +7761,6 @@
    ],
    "vacas": 5262,
    "victorias": 2
-  },
-  "34121515027": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/15027.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Coirós",
-   "territorio": [
-    "34121515003",
-    "34121515027",
-    "34121515902"
-   ],
-   "vacas": 6174,
-   "victorias": 1
   },
   "34121515031": {
    "cor": {
@@ -8617,10 +8600,11 @@
    "nome": "Ourol",
    "territorio": [
     "34121515044",
-    "34122727038"
+    "34122727038",
+    "34122727064"
    ],
-   "vacas": 2084,
-   "victorias": 1
+   "vacas": 2888,
+   "victorias": 2
   },
   "34122727041": {
    "cor": {
@@ -8789,24 +8773,6 @@
    "vacas": 10590,
    "victorias": 1
   },
-  "34122727064": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/27064.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "O Vicedo",
-   "territorio": [
-    "34122727064"
-   ],
-   "vacas": 804,
-   "victorias": 0
-  },
   "34122727901": {
    "cor": {
     "colores": [
@@ -8864,10 +8830,11 @@
    "territorio": [
     "34123232003",
     "34123232020",
-    "34123232068"
+    "34123232068",
+    "34123232069"
    ],
-   "vacas": 247,
-   "victorias": 2
+   "vacas": 248,
+   "victorias": 3
   },
   "34123232005": {
    "cor": {
@@ -9463,24 +9430,6 @@
    ],
    "vacas": 719,
    "victorias": 1
-  },
-  "34123232069": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/32069.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Ribadavia",
-   "territorio": [
-    "34123232069"
-   ],
-   "vacas": 1,
-   "victorias": 0
   },
   "34123232073": {
    "cor": {
@@ -10258,6 +10207,6 @@
    "victorias": 2
   }
  },
- "episodio": 60,
+ "episodio": 61,
  "version": 1
 }
