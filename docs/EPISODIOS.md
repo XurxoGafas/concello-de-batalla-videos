@@ -855,3 +855,17 @@ Clasificación tras el episodio:
 - Vitorias: Rois (5), Cospeito (4), Abegondo (4), Frades (3), Sarria (3)
 - Vacas: Cospeito (50026), Frades (34809), Santa Comba (27660), Pontedeume (26965), Rodeiro (26964)
 - Dueños que quedan: 130.
+
+## Episodio 62
+
+Portada: «Aquí o que importa é o tamaño… do gando! Salceda de Caselas!» (frase 37, protagonista Salceda de Caselas).
+
+- Batalla 184: **Mos** (67 🐄) ataca a **Salceda de Caselas** (166 🐄) → gana **Salceda de Caselas**; semilla `8537404660927975536`.
+- Batalla 185: **Trazo** (7119 🐄) ataca a **Tordoia** (7902 🐄) → gana **Tordoia**; semilla `10106632430339375336`.
+- Batalla 186: **Padrenda** (101 🐄) ataca a **Cortegada** (835 🐄) → gana **Cortegada**; semilla `16945765579711619069`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Rois (5), Cospeito (4), Abegondo (4), Frades (3), Sarria (3)
+- Vacas: Cospeito (50026), Frades (34809), Santa Comba (27660), Pontedeume (26965), Rodeiro (26964)
+- Dueños que quedan: 127.
