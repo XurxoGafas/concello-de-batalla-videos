@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 192,
+ "batallas_jugadas": 195,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -12,7 +12,7 @@
      1.0
     ]
    },
-   "dono": "34121515001",
+   "dono": "34121515064",
    "nome": "Abegondo",
    "provincia": "A Coruña",
    "vacas": 698,
@@ -61,7 +61,7 @@
      1.0
     ]
    },
-   "dono": "34121515001",
+   "dono": "34121515064",
    "nome": "Aranga",
    "provincia": "A Coruña",
    "vacas": 3589,
@@ -173,7 +173,7 @@
      1.0
     ]
    },
-   "dono": "34121515001",
+   "dono": "34121515064",
    "nome": "Bergondo",
    "provincia": "A Coruña",
    "vacas": 64,
@@ -196,7 +196,7 @@
      1.0
     ]
    },
-   "dono": "34121515001",
+   "dono": "34121515064",
    "nome": "Betanzos",
    "provincia": "A Coruña",
    "vacas": 111,
@@ -599,7 +599,7 @@
      1.0
     ]
    },
-   "dono": "34121515001",
+   "dono": "34121515064",
    "nome": "Coirós",
    "provincia": "A Coruña",
    "vacas": 63,
@@ -668,7 +668,7 @@
      1.0
     ]
    },
-   "dono": "34121515075",
+   "dono": "34121515064",
    "nome": "A Coruña",
    "provincia": "A Coruña",
    "vacas": 7,
@@ -1323,7 +1323,7 @@
      0.183
     ]
    },
-   "dono": "34121515075",
+   "dono": "34121515064",
    "nome": "Oleiros",
    "provincia": "A Coruña",
    "vacas": 28,
@@ -1348,7 +1348,7 @@
      0.1685
     ]
    },
-   "dono": "34121515001",
+   "dono": "34121515064",
    "nome": "Ordes",
    "provincia": "A Coruña",
    "vacas": 3751,
@@ -1713,7 +1713,7 @@
      0.0479
     ]
    },
-   "dono": "34121515075",
+   "dono": "34121515064",
    "nome": "Sada",
    "provincia": "A Coruña",
    "vacas": 11,
@@ -2203,7 +2203,7 @@
      1.0
     ]
    },
-   "dono": "34121515001",
+   "dono": "34121515064",
    "nome": "Oza Cesuras",
    "provincia": "A Coruña",
    "vacas": 2522,
@@ -2994,7 +2994,7 @@
      0.2467
     ]
    },
-   "dono": "34122727032",
+   "dono": "34123636047",
    "nome": "Monterroso",
    "provincia": "Lugo",
    "vacas": 4645,
@@ -7560,30 +7560,6 @@
   }
  },
  "donos": {
-  "34121515001": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/15001.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Abegondo",
-   "territorio": [
-    "34121515001",
-    "34121515003",
-    "34121515008",
-    "34121515009",
-    "34121515027",
-    "34121515059",
-    "34121515902"
-   ],
-   "vacas": 10798,
-   "victorias": 4
-  },
   "34121515006": {
    "cor": {
     "colores": [
@@ -7968,10 +7944,20 @@
    },
    "nome": "Paderne",
    "territorio": [
-    "34121515064"
+    "34121515001",
+    "34121515003",
+    "34121515008",
+    "34121515009",
+    "34121515027",
+    "34121515030",
+    "34121515058",
+    "34121515059",
+    "34121515064",
+    "34121515075",
+    "34121515902"
    ],
-   "vacas": 279,
-   "victorias": 0
+   "vacas": 11123,
+   "victorias": 1
   },
   "34121515065": {
    "cor": {
@@ -8111,31 +8097,6 @@
    ],
    "vacas": 19347,
    "victorias": 5
-  },
-  "34121515075": {
-   "cor": {
-    "colores": [
-     "#0f47af",
-     "#9b8b17",
-     "#ead220",
-     "#ffffff"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.83,
-     0.0668,
-     0.0553,
-     0.0479
-    ]
-   },
-   "nome": "Sada",
-   "territorio": [
-    "34121515030",
-    "34121515058",
-    "34121515075"
-   ],
-   "vacas": 46,
-   "victorias": 1
   },
   "34121515076": {
    "cor": {
@@ -8473,25 +8434,6 @@
     "34122727031"
    ],
    "vacas": 2235,
-   "victorias": 0
-  },
-  "34122727032": {
-   "cor": {
-    "colores": [
-     "#ffffff",
-     "#006699"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.7533,
-     0.2467
-    ]
-   },
-   "nome": "Monterroso",
-   "territorio": [
-    "34122727032"
-   ],
-   "vacas": 4645,
    "victorias": 0
   },
   "34122727035": {
@@ -9886,12 +9828,13 @@
    "nome": "Rodeiro",
    "territorio": [
     "34122727023",
+    "34122727032",
     "34122727040",
     "34123636020",
     "34123636047"
    ],
-   "vacas": 26964,
-   "victorias": 1
+   "vacas": 31609,
+   "victorias": 2
   },
   "34123636048": {
    "cor": {
@@ -10046,6 +9989,6 @@
    "victorias": 2
   }
  },
- "episodio": 64,
+ "episodio": 65,
  "version": 1
 }

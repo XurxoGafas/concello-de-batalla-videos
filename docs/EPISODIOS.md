@@ -897,3 +897,17 @@ Clasificación tras el episodio:
 - Vitorias: Rois (5), Cospeito (4), Abegondo (4), Negueira de Muñiz (4), Sarreaus (4)
 - Vacas: Cospeito (50026), Frades (34809), Manzaneda (29183), Santa Comba (27660), Pontedeume (26965)
 - Dueños que quedan: 121.
+
+## Episodio 65
+
+Portada: «Tanta vaca dálle moita forza a Rodeiro!» (frase 34, protagonista Rodeiro).
+
+- Batalla 193: **Monterroso** (4645 🐄) ataca a **Rodeiro** (26964 🐄) → gana **Rodeiro**; semilla `5147636394465579494`.
+- Batalla 194: **Sada** (46 🐄) ataca a **Abegondo** (10798 🐄) → gana **Abegondo**; semilla `13798079789160662474`.
+- Batalla 195: **Paderne** (279 🐄) ataca a **Abegondo** (10844 🐄) → gana **Paderne**; semilla `2283350170406292665`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Rois (5), Cospeito (4), Negueira de Muñiz (4), Sarreaus (4), Frades (3)
+- Vacas: Cospeito (50026), Frades (34809), Rodeiro (31609), Manzaneda (29183), Santa Comba (27660)
+- Dueños que quedan: 118.
