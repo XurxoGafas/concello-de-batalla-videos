@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 189,
+ "batallas_jugadas": 192,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -3042,7 +3042,7 @@
      1.0
     ]
    },
-   "dono": "34122727034",
+   "dono": "34122727035",
    "nome": "Navia de Suarna",
    "provincia": "Lugo",
    "vacas": 1279,
@@ -3083,7 +3083,7 @@
      1.0
     ]
    },
-   "dono": "34122727057",
+   "dono": "34123232044",
    "nome": "As Nogais",
    "provincia": "Lugo",
    "vacas": 1747,
@@ -3237,7 +3237,7 @@
      0.0855
     ]
    },
-   "dono": "34122727057",
+   "dono": "34123232044",
    "nome": "O Páramo",
    "provincia": "Lugo",
    "vacas": 4740,
@@ -3286,7 +3286,7 @@
      1.0
     ]
    },
-   "dono": "34122727057",
+   "dono": "34123232044",
    "nome": "Pedrafita do Cebreiro",
    "provincia": "Lugo",
    "vacas": 1584,
@@ -3530,7 +3530,7 @@
      0.2763
     ]
    },
-   "dono": "34122727057",
+   "dono": "34123232044",
    "nome": "Samos",
    "provincia": "Lugo",
    "vacas": 3745,
@@ -3576,7 +3576,7 @@
      0.225
     ]
    },
-   "dono": "34122727057",
+   "dono": "34123232044",
    "nome": "Sarria",
    "provincia": "Lugo",
    "vacas": 12277,
@@ -3697,7 +3697,7 @@
      1.0
     ]
    },
-   "dono": "34122727057",
+   "dono": "34123232044",
    "nome": "Triacastela",
    "provincia": "Lugo",
    "vacas": 2553,
@@ -5228,7 +5228,7 @@
      1.0
     ]
    },
-   "dono": "34123232057",
+   "dono": "34123232058",
    "nome": "Parada de Sil",
    "provincia": "Ourense",
    "vacas": 512,
@@ -8494,24 +8494,6 @@
    "vacas": 4645,
    "victorias": 0
   },
-  "34122727034": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/27034.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Navia de Suarna",
-   "territorio": [
-    "34122727034"
-   ],
-   "vacas": 1279,
-   "victorias": 0
-  },
   "34122727035": {
    "cor": {
     "colores": [
@@ -8527,11 +8509,12 @@
    "territorio": [
     "34122727004",
     "34122727018",
+    "34122727034",
     "34122727035",
     "34122727053"
    ],
-   "vacas": 9161,
-   "victorias": 3
+   "vacas": 10440,
+   "victorias": 4
   },
   "34122727038": {
    "cor": {
@@ -8677,30 +8660,6 @@
    ],
    "vacas": 61,
    "victorias": 0
-  },
-  "34122727057": {
-   "cor": {
-    "colores": [
-     "#ffffff",
-     "#3399ff"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.775,
-     0.225
-    ]
-   },
-   "nome": "Sarria",
-   "territorio": [
-    "34122727037",
-    "34122727043",
-    "34122727045",
-    "34122727055",
-    "34122727057",
-    "34122727062"
-   ],
-   "vacas": 26646,
-   "victorias": 3
   },
   "34122727060": {
    "cor": {
@@ -9155,14 +9114,20 @@
    "nome": "Manzaneda",
    "territorio": [
     "34122727017",
+    "34122727037",
+    "34122727043",
+    "34122727045",
     "34122727050",
     "34122727052",
+    "34122727055",
+    "34122727057",
+    "34122727062",
     "34123232044",
     "34123232063",
     "34123232070"
    ],
-   "vacas": 2537,
-   "victorias": 1
+   "vacas": 29183,
+   "victorias": 2
   },
   "34123232045": {
    "cor": {
@@ -9284,24 +9249,6 @@
    "vacas": 621,
    "victorias": 3
   },
-  "34123232057": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/32057.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Parada de Sil",
-   "territorio": [
-    "34123232057"
-   ],
-   "vacas": 512,
-   "victorias": 0
-  },
   "34123232058": {
    "cor": {
     "colores": [
@@ -9317,11 +9264,12 @@
    "territorio": [
     "34122727009",
     "34123232052",
+    "34123232057",
     "34123232058",
     "34123232059"
    ],
-   "vacas": 4822,
-   "victorias": 2
+   "vacas": 5334,
+   "victorias": 3
   },
   "34123232060": {
    "cor": {
@@ -10098,6 +10046,6 @@
    "victorias": 2
   }
  },
- "episodio": 63,
+ "episodio": 64,
  "version": 1
 }

@@ -883,3 +883,17 @@ Clasificación tras el episodio:
 - Vitorias: Rois (5), Cospeito (4), Abegondo (4), Sarreaus (4), Frades (3)
 - Vacas: Cospeito (50026), Frades (34809), Santa Comba (27660), Pontedeume (26965), Rodeiro (26964)
 - Dueños que quedan: 124.
+
+## Episodio 64
+
+Portada: «Sarria ten moito que ofrecer: leite, forza e moita vaca!» (frase 39, protagonista Sarria).
+
+- Batalla 190: **Negueira de Muñiz** (9161 🐄) ataca a **Navia de Suarna** (1279 🐄) → gana **Negueira de Muñiz**; semilla `5394425311022535475`.
+- Batalla 191: **O Pereiro de Aguiar** (4822 🐄) ataca a **Parada de Sil** (512 🐄) → gana **O Pereiro de Aguiar**; semilla `10314562310419085794`.
+- Batalla 192: **Manzaneda** (2537 🐄) ataca a **Sarria** (26646 🐄) → gana **Manzaneda**; semilla `10219244612278475182`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Rois (5), Cospeito (4), Abegondo (4), Negueira de Muñiz (4), Sarreaus (4)
+- Vacas: Cospeito (50026), Frades (34809), Manzaneda (29183), Santa Comba (27660), Pontedeume (26965)
+- Dueños que quedan: 121.
