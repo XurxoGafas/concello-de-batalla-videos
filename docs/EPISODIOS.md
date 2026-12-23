@@ -911,3 +911,17 @@ Clasificación tras el episodio:
 - Vitorias: Rois (5), Cospeito (4), Negueira de Muñiz (4), Sarreaus (4), Frades (3)
 - Vacas: Cospeito (50026), Frades (34809), Rodeiro (31609), Manzaneda (29183), Santa Comba (27660)
 - Dueños que quedan: 118.
+
+## Episodio 66
+
+Portada: «Negueira de Muñiz ten tanto gando que non hai quen o aguante!» (frase 40, protagonista Negueira de Muñiz).
+
+- Batalla 196: **Gondomar** (162 🐄) ataca a **Vigo** (65 🐄) → gana **Gondomar**; semilla `14749617698639472606`.
+- Batalla 197: **Baralla** (6315 🐄) ataca a **Negueira de Muñiz** (10440 🐄) → gana **Baralla**; semilla `8152747374634003945`.
+- Batalla 198: **A Caniza** (442 🐄) ataca a **A Arnoia** (248 🐄) → gana **A Caniza**; semilla `13063670783442815953`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Rois (5), Cospeito (4), Sarreaus (4), Frades (3), Riotorto (3)
+- Vacas: Cospeito (50026), Frades (34809), Rodeiro (31609), Manzaneda (29183), Santa Comba (27660)
+- Dueños que quedan: 115.

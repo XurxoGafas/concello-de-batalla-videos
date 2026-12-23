@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 195,
+ "batallas_jugadas": 198,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -2304,7 +2304,7 @@
      1.0
     ]
    },
-   "dono": "34122727035",
+   "dono": "34122727901",
    "nome": "Baleira",
    "provincia": "Lugo",
    "vacas": 3163,
@@ -2649,7 +2649,7 @@
      1.0
     ]
    },
-   "dono": "34122727035",
+   "dono": "34122727901",
    "nome": "A Fonsagrada",
    "provincia": "Lugo",
    "vacas": 5528,
@@ -3042,7 +3042,7 @@
      1.0
     ]
    },
-   "dono": "34122727035",
+   "dono": "34122727901",
    "nome": "Navia de Suarna",
    "provincia": "Lugo",
    "vacas": 1279,
@@ -3064,7 +3064,7 @@
      1.0
     ]
    },
-   "dono": "34122727035",
+   "dono": "34122727901",
    "nome": "Negueira de Muñiz",
    "provincia": "Lugo",
    "vacas": 98,
@@ -3480,7 +3480,7 @@
      1.0
     ]
    },
-   "dono": "34122727035",
+   "dono": "34122727901",
    "nome": "A Ribeira de Piquín",
    "provincia": "Lugo",
    "vacas": 372,
@@ -3912,7 +3912,7 @@
      1.0
     ]
    },
-   "dono": "34123232003",
+   "dono": "34123636009",
    "nome": "A Arnoia",
    "provincia": "Ourense",
    "vacas": 1,
@@ -4310,7 +4310,7 @@
      1.0
     ]
    },
-   "dono": "34123232003",
+   "dono": "34123636009",
    "nome": "Cartelle",
    "provincia": "Ourense",
    "vacas": 159,
@@ -5498,7 +5498,7 @@
      0.2573
     ]
    },
-   "dono": "34123232003",
+   "dono": "34123636009",
    "nome": "Ramirás",
    "provincia": "Ourense",
    "vacas": 87,
@@ -5520,7 +5520,7 @@
      1.0
     ]
    },
-   "dono": "34123232003",
+   "dono": "34123636009",
    "nome": "Ribadavia",
    "provincia": "Ourense",
    "vacas": 1,
@@ -7403,7 +7403,7 @@
      0.5
     ]
    },
-   "dono": "34123636057",
+   "dono": "34123636021",
    "nome": "Vigo",
    "provincia": "Pontevedra",
    "vacas": 65,
@@ -8436,28 +8436,6 @@
    "vacas": 2235,
    "victorias": 0
   },
-  "34122727035": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/27035.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Negueira de Muñiz",
-   "territorio": [
-    "34122727004",
-    "34122727018",
-    "34122727034",
-    "34122727035",
-    "34122727053"
-   ],
-   "vacas": 10440,
-   "victorias": 4
-  },
   "34122727038": {
    "cor": {
     "colores": [
@@ -8640,11 +8618,16 @@
    },
    "nome": "Baralla",
    "territorio": [
+    "34122727004",
     "34122727006",
+    "34122727018",
+    "34122727034",
+    "34122727035",
+    "34122727053",
     "34122727901"
    ],
-   "vacas": 6315,
-   "victorias": 1
+   "vacas": 16755,
+   "victorias": 2
   },
   "34123232001": {
    "cor": {
@@ -8663,27 +8646,6 @@
    ],
    "vacas": 519,
    "victorias": 0
-  },
-  "34123232003": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/32003.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "A Arnoia",
-   "territorio": [
-    "34123232003",
-    "34123232020",
-    "34123232068",
-    "34123232069"
-   ],
-   "vacas": 248,
-   "victorias": 3
   },
   "34123232005": {
    "cor": {
@@ -9576,12 +9538,16 @@
    },
    "nome": "A Caniza",
    "territorio": [
+    "34123232003",
+    "34123232020",
+    "34123232068",
+    "34123232069",
     "34123636001",
     "34123636009",
     "34123636014"
    ],
-   "vacas": 442,
-   "victorias": 2
+   "vacas": 690,
+   "victorias": 3
   },
   "34123636013": {
    "cor": {
@@ -9620,10 +9586,11 @@
    "territorio": [
     "34123636021",
     "34123636039",
-    "34123636055"
+    "34123636055",
+    "34123636057"
    ],
-   "vacas": 162,
-   "victorias": 1
+   "vacas": 227,
+   "victorias": 2
   },
   "34123636022": {
    "cor": {
@@ -9901,25 +9868,6 @@
    "vacas": 486,
    "victorias": 1
   },
-  "34123636057": {
-   "cor": {
-    "colores": [
-     "#da121a",
-     "#fffeff"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.5,
-     0.5
-    ]
-   },
-   "nome": "Vigo",
-   "territorio": [
-    "34123636057"
-   ],
-   "vacas": 65,
-   "victorias": 0
-  },
   "34123636061": {
    "cor": {
     "colores": [
@@ -9989,6 +9937,6 @@
    "victorias": 2
   }
  },
- "episodio": 65,
+ "episodio": 66,
  "version": 1
 }
