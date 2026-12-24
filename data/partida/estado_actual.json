@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 204,
+ "batallas_jugadas": 207,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -2381,7 +2381,7 @@
      0.1023
     ]
    },
-   "dono": "34122727028",
+   "dono": "34121515069",
    "nome": "Begonte",
    "provincia": "Lugo",
    "vacas": 1580,
@@ -2894,7 +2894,7 @@
      1.0
     ]
    },
-   "dono": "34122727028",
+   "dono": "34121515069",
    "nome": "Lugo",
    "provincia": "Lugo",
    "vacas": 8669,
@@ -3129,7 +3129,7 @@
      1.0
     ]
    },
-   "dono": "34122727028",
+   "dono": "34121515069",
    "nome": "Outeiro de Rei",
    "provincia": "Lugo",
    "vacas": 2422,
@@ -5664,7 +5664,7 @@
      1.0
     ]
    },
-   "dono": "34123232079",
+   "dono": "34123232054",
    "nome": "San Cibrao das Viñas",
    "provincia": "Ourense",
    "vacas": 14,
@@ -5760,7 +5760,7 @@
      1.0
     ]
    },
-   "dono": "34123232079",
+   "dono": "34123232054",
    "nome": "Taboadela",
    "provincia": "Ourense",
    "vacas": 198,
@@ -7495,7 +7495,7 @@
      1.0
     ]
    },
-   "dono": "34123636061",
+   "dono": "34123636901",
    "nome": "Vilanova de Arousa",
    "provincia": "Pontevedra",
    "vacas": 17,
@@ -7971,13 +7971,16 @@
     "34121515070",
     "34121515091",
     "34122727002",
+    "34122727007",
     "34122727021",
+    "34122727028",
     "34122727033",
+    "34122727039",
     "34122727063",
     "34122727065"
    ],
-   "vacas": 26965,
-   "victorias": 2
+   "vacas": 39636,
+   "victorias": 3
   },
   "34121515072": {
    "cor": {
@@ -8339,26 +8342,6 @@
    ],
    "vacas": 7501,
    "victorias": 0
-  },
-  "34122727028": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/27028.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Lugo",
-   "territorio": [
-    "34122727007",
-    "34122727028",
-    "34122727039"
-   ],
-   "vacas": 12671,
-   "victorias": 1
   },
   "34122727030": {
    "cor": {
@@ -9091,10 +9074,12 @@
     "34123232026",
     "34123232054",
     "34123232065",
+    "34123232075",
+    "34123232079",
     "34123232087"
    ],
-   "vacas": 621,
-   "victorias": 3
+   "vacas": 833,
+   "victorias": 4
   },
   "34123232058": {
    "cor": {
@@ -9223,25 +9208,6 @@
    ],
    "vacas": 500,
    "victorias": 0
-  },
-  "34123232079": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/32079.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Taboadela",
-   "territorio": [
-    "34123232075",
-    "34123232079"
-   ],
-   "vacas": 212,
-   "victorias": 1
   },
   "34123232080": {
    "cor": {
@@ -9762,24 +9728,6 @@
    "vacas": 486,
    "victorias": 1
   },
-  "34123636061": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/36061.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Vilanova de Arousa",
-   "territorio": [
-    "34123636061"
-   ],
-   "vacas": 17,
-   "victorias": 0
-  },
   "34123636901": {
    "cor": {
     "colores": [
@@ -9794,10 +9742,11 @@
    },
    "nome": "A Illa de Arousa",
    "territorio": [
+    "34123636061",
     "34123636901"
    ],
-   "vacas": 1,
-   "victorias": 0
+   "vacas": 18,
+   "victorias": 1
   },
   "34123636902": {
    "cor": {
@@ -9831,6 +9780,6 @@
    "victorias": 2
   }
  },
- "episodio": 68,
+ "episodio": 69,
  "version": 1
 }

@@ -953,3 +953,17 @@ Clasificación tras el episodio:
 - Vitorias: Rois (5), Cospeito (4), O Pereiro de Aguiar (4), Salceda de Caselas (4), Frades (3)
 - Vacas: Cospeito (50026), Frades (34809), Santa Comba (31868), Rodeiro (31609), Manzaneda (29183)
 - Dueños que quedan: 109.
+
+## Episodio 69
+
+Portada: «As vacas de Ourense pesan moito!» (frase 32, protagonista Ourense).
+
+- Batalla 205: **Taboadela** (212 🐄) ataca a **Ourense** (621 🐄) → gana **Ourense**; semilla `13126156662482563875`.
+- Batalla 206: **Lugo** (12671 🐄) ataca a **Pontedeume** (26965 🐄) → gana **Pontedeume**; semilla `14799284149344403871`.
+- Batalla 207: **Vilanova de Arousa** (17 🐄) ataca a **A Illa de Arousa** (1 🐄) → gana **A Illa de Arousa**; semilla `10207555103532880826`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Rois (5), Cospeito (4), O Pereiro de Aguiar (4), Ourense (4), Salceda de Caselas (4)
+- Vacas: Cospeito (50026), Pontedeume (39636), Frades (34809), Santa Comba (31868), Rodeiro (31609)
+- Dueños que quedan: 106.
