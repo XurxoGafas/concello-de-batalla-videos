@@ -939,3 +939,17 @@ Clasificación tras el episodio:
 - Vitorias: Rois (5), Cospeito (4), O Pereiro de Aguiar (4), Salceda de Caselas (4), Frades (3)
 - Vacas: Cospeito (50026), Frades (34809), Rodeiro (31609), Manzaneda (29183), Santa Comba (27660)
 - Dueños que quedan: 112.
+
+## Episodio 68
+
+Portada: «Santa Comba vén con reforzo de gando!» (frase 35, protagonista Santa Comba).
+
+- Batalla 202: **As Somozas** (1198 🐄) ataca a **Cerdido** (5262 🐄) → gana **As Somozas**; semilla `10710573437199551975`.
+- Batalla 203: **Carnota** (4208 🐄) ataca a **Santa Comba** (27660 🐄) → gana **Santa Comba**; semilla `7999962914401854932`.
+- Batalla 204: **Porqueira** (719 🐄) ataca a **Muíños** (1335 🐄) → gana **Porqueira**; semilla `9920380612340155833`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Rois (5), Cospeito (4), O Pereiro de Aguiar (4), Salceda de Caselas (4), Frades (3)
+- Vacas: Cospeito (50026), Frades (34809), Santa Comba (31868), Rodeiro (31609), Manzaneda (29183)
+- Dueños que quedan: 109.

@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 201,
+ "batallas_jugadas": 204,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -37,7 +37,7 @@
      1.0
     ]
    },
-   "dono": "34121515020",
+   "dono": "34121515077",
    "nome": "Ames",
    "provincia": "A Coruña",
    "vacas": 242,
@@ -457,7 +457,7 @@
      0.0592
     ]
    },
-   "dono": "34121515020",
+   "dono": "34121515077",
    "nome": "Carnota",
    "provincia": "A Coruña",
    "vacas": 8,
@@ -502,7 +502,7 @@
      0.4044
     ]
    },
-   "dono": "34121515025",
+   "dono": "34121515081",
    "nome": "Cedeira",
    "provincia": "A Coruña",
    "vacas": 1213,
@@ -576,7 +576,7 @@
      1.0
     ]
    },
-   "dono": "34121515025",
+   "dono": "34121515081",
    "nome": "Cerdido",
    "provincia": "A Coruña",
    "vacas": 362,
@@ -811,7 +811,7 @@
      1.0
     ]
    },
-   "dono": "34121515025",
+   "dono": "34121515081",
    "nome": "Ferrol",
    "provincia": "A Coruña",
    "vacas": 340,
@@ -1209,7 +1209,7 @@
      1.0
     ]
    },
-   "dono": "34121515020",
+   "dono": "34121515077",
    "nome": "Muros",
    "provincia": "A Coruña",
    "vacas": 49,
@@ -1231,7 +1231,7 @@
      0.086
     ]
    },
-   "dono": "34121515025",
+   "dono": "34121515081",
    "nome": "Narón",
    "provincia": "A Coruña",
    "vacas": 461,
@@ -1274,7 +1274,7 @@
      1.0
     ]
    },
-   "dono": "34121515020",
+   "dono": "34121515077",
    "nome": "Negreira",
    "provincia": "A Coruña",
    "vacas": 3135,
@@ -1399,7 +1399,7 @@
      0.4147
     ]
    },
-   "dono": "34121515025",
+   "dono": "34121515081",
    "nome": "Ortigueira",
    "provincia": "A Coruña",
    "vacas": 2249,
@@ -1423,7 +1423,7 @@
      1.0
     ]
    },
-   "dono": "34121515020",
+   "dono": "34121515077",
    "nome": "Outes",
    "provincia": "A Coruña",
    "vacas": 774,
@@ -2007,7 +2007,7 @@
      1.0
     ]
    },
-   "dono": "34121515025",
+   "dono": "34121515081",
    "nome": "Valdoviño",
    "provincia": "A Coruña",
    "vacas": 637,
@@ -4215,7 +4215,7 @@
      0.0646
     ]
    },
-   "dono": "34123232051",
+   "dono": "34123232062",
    "nome": "Calvos de Randín",
    "provincia": "Ourense",
    "vacas": 651,
@@ -4838,7 +4838,7 @@
      0.3112
     ]
    },
-   "dono": "34123232051",
+   "dono": "34123232062",
    "nome": "Lobeira",
    "provincia": "Ourense",
    "vacas": 327,
@@ -5081,7 +5081,7 @@
      1.0
     ]
    },
-   "dono": "34123232051",
+   "dono": "34123232062",
    "nome": "Muíños",
    "provincia": "Ourense",
    "vacas": 357,
@@ -7655,31 +7655,6 @@
    "vacas": 262,
    "victorias": 0
   },
-  "34121515020": {
-   "cor": {
-    "colores": [
-     "#0f47af",
-     "#ffffff",
-     "#c9c7a8"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.6424,
-     0.2983,
-     0.0592
-    ]
-   },
-   "nome": "Carnota",
-   "territorio": [
-    "34121515002",
-    "34121515020",
-    "34121515053",
-    "34121515056",
-    "34121515062"
-   ],
-   "vacas": 4208,
-   "victorias": 3
-  },
   "34121515021": {
    "cor": {
     "colores": [
@@ -7697,29 +7672,6 @@
    ],
    "vacas": 8272,
    "victorias": 1
-  },
-  "34121515025": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/15025.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Cerdido",
-   "territorio": [
-    "34121515022",
-    "34121515025",
-    "34121515036",
-    "34121515054",
-    "34121515061",
-    "34121515087"
-   ],
-   "vacas": 5262,
-   "victorias": 2
   },
   "34121515031": {
    "cor": {
@@ -8140,12 +8092,17 @@
    },
    "nome": "Santa Comba",
    "territorio": [
+    "34121515002",
+    "34121515020",
     "34121515034",
     "34121515045",
+    "34121515053",
+    "34121515056",
+    "34121515062",
     "34121515077"
    ],
-   "vacas": 27660,
-   "victorias": 2
+   "vacas": 31868,
+   "victorias": 3
   },
   "34121515081": {
    "cor": {
@@ -8160,10 +8117,16 @@
    },
    "nome": "As Somozas",
    "territorio": [
-    "34121515081"
+    "34121515022",
+    "34121515025",
+    "34121515036",
+    "34121515054",
+    "34121515061",
+    "34121515081",
+    "34121515087"
    ],
-   "vacas": 1198,
-   "victorias": 0
+   "vacas": 6460,
+   "victorias": 1
   },
   "34121515084": {
    "cor": {
@@ -9093,26 +9056,6 @@
    "vacas": 19,
    "victorias": 0
   },
-  "34123232051": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/32051.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Muíños",
-   "territorio": [
-    "34123232016",
-    "34123232041",
-    "34123232051"
-   ],
-   "vacas": 1335,
-   "victorias": 2
-  },
   "34123232053": {
    "cor": {
     "colores": [
@@ -9214,11 +9157,14 @@
    },
    "nome": "Porqueira",
    "territorio": [
+    "34123232016",
+    "34123232041",
+    "34123232051",
     "34123232062",
     "34123232067"
    ],
-   "vacas": 719,
-   "victorias": 1
+   "vacas": 2054,
+   "victorias": 2
   },
   "34123232073": {
    "cor": {
@@ -9885,6 +9831,6 @@
    "victorias": 2
   }
  },
- "episodio": 67,
+ "episodio": 68,
  "version": 1
 }
