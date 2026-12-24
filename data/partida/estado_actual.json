@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 198,
+ "batallas_jugadas": 201,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -4514,7 +4514,7 @@
      1.0
     ]
    },
-   "dono": "34123232078",
+   "dono": "34123232058",
    "nome": "Cualedro",
    "provincia": "Ourense",
    "vacas": 69,
@@ -4585,7 +4585,7 @@
      0.3317
     ]
    },
-   "dono": "34123232078",
+   "dono": "34123232058",
    "nome": "Esgos",
    "provincia": "Ourense",
    "vacas": 118,
@@ -4613,7 +4613,7 @@
      0.1633
     ]
    },
-   "dono": "34123232078",
+   "dono": "34123232058",
    "nome": "Xinzo de Limia",
    "provincia": "Ourense",
    "vacas": 395,
@@ -4711,7 +4711,7 @@
      1.0
     ]
    },
-   "dono": "34123232078",
+   "dono": "34123232058",
    "nome": "Xunqueira de Ambía",
    "provincia": "Ourense",
    "vacas": 110,
@@ -5180,7 +5180,7 @@
      1.0
     ]
    },
-   "dono": "34123232078",
+   "dono": "34123232058",
    "nome": "Paderne de Allariz",
    "provincia": "Ourense",
    "vacas": 63,
@@ -5736,7 +5736,7 @@
      1.0
     ]
    },
-   "dono": "34123232078",
+   "dono": "34123232058",
    "nome": "Sarreaus",
    "provincia": "Ourense",
    "vacas": 421,
@@ -5836,7 +5836,7 @@
      1.0
     ]
    },
-   "dono": "34123232078",
+   "dono": "34123232058",
    "nome": "Trasmiras",
    "provincia": "Ourense",
    "vacas": 114,
@@ -6187,7 +6187,7 @@
      1.0
     ]
    },
-   "dono": "34123636005",
+   "dono": "34123636028",
    "nome": "Caldas de Reis",
    "provincia": "Pontevedra",
    "vacas": 199,
@@ -6908,7 +6908,7 @@
      0.5
     ]
    },
-   "dono": "34123636037",
+   "dono": "34123636049",
    "nome": "Pazos de Borbén",
    "provincia": "Pontevedra",
    "vacas": 66,
@@ -9167,13 +9167,20 @@
    "nome": "O Pereiro de Aguiar",
    "territorio": [
     "34122727009",
+    "34123232028",
+    "34123232031",
+    "34123232032",
+    "34123232036",
     "34123232052",
+    "34123232055",
     "34123232057",
     "34123232058",
-    "34123232059"
+    "34123232059",
+    "34123232078",
+    "34123232082"
    ],
-   "vacas": 5334,
-   "victorias": 3
+   "vacas": 6624,
+   "victorias": 4
   },
   "34123232060": {
    "cor": {
@@ -9270,30 +9277,6 @@
    ],
    "vacas": 500,
    "victorias": 0
-  },
-  "34123232078": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/32078.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Sarreaus",
-   "territorio": [
-    "34123232028",
-    "34123232031",
-    "34123232032",
-    "34123232036",
-    "34123232055",
-    "34123232078",
-    "34123232082"
-   ],
-   "vacas": 1290,
-   "victorias": 4
   },
   "34123232079": {
    "cor": {
@@ -9465,24 +9448,6 @@
    "vacas": 7,
    "victorias": 0
   },
-  "34123636005": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/36005.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Caldas de Reis",
-   "territorio": [
-    "34123636005"
-   ],
-   "vacas": 199,
-   "victorias": 0
-  },
   "34123636006": {
    "cor": {
     "colores": [
@@ -9641,11 +9606,12 @@
    },
    "nome": "Meis",
    "territorio": [
+    "34123636005",
     "34123636028",
     "34123636040"
    ],
-   "vacas": 68,
-   "victorias": 1
+   "vacas": 267,
+   "victorias": 2
   },
   "34123636032": {
    "cor": {
@@ -9701,25 +9667,6 @@
     "34123636035"
    ],
    "vacas": 14,
-   "victorias": 0
-  },
-  "34123636037": {
-   "cor": {
-    "colores": [
-     "#fff700",
-     "#007bc5"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.5,
-     0.5
-    ]
-   },
-   "nome": "Pazos de Borbén",
-   "territorio": [
-    "34123636037"
-   ],
-   "vacas": 66,
    "victorias": 0
   },
   "34123636038": {
@@ -9841,13 +9788,14 @@
    "nome": "Salceda de Caselas",
    "territorio": [
     "34123636033",
+    "34123636037",
     "34123636042",
     "34123636045",
     "34123636049",
     "34123636050"
    ],
-   "vacas": 233,
-   "victorias": 3
+   "vacas": 299,
+   "victorias": 4
   },
   "34123636054": {
    "cor": {
@@ -9937,6 +9885,6 @@
    "victorias": 2
   }
  },
- "episodio": 66,
+ "episodio": 67,
  "version": 1
 }

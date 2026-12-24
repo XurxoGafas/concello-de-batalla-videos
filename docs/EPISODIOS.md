@@ -925,3 +925,17 @@ Clasificación tras el episodio:
 - Vitorias: Rois (5), Cospeito (4), Sarreaus (4), Frades (3), Riotorto (3)
 - Vacas: Cospeito (50026), Frades (34809), Rodeiro (31609), Manzaneda (29183), Santa Comba (27660)
 - Dueños que quedan: 115.
+
+## Episodio 67
+
+Portada: «Moito gando, moita guerra: Salceda de Caselas multiplica!» (frase 36, protagonista Salceda de Caselas).
+
+- Batalla 199: **O Pereiro de Aguiar** (5334 🐄) ataca a **Sarreaus** (1290 🐄) → gana **O Pereiro de Aguiar**; semilla `1172301595321670386`.
+- Batalla 200: **Caldas de Reis** (199 🐄) ataca a **Meis** (68 🐄) → gana **Meis**; semilla `3767904318889706243`.
+- Batalla 201: **Pazos de Borbén** (66 🐄) ataca a **Salceda de Caselas** (233 🐄) → gana **Salceda de Caselas**; semilla `12873936417112851568`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Rois (5), Cospeito (4), O Pereiro de Aguiar (4), Salceda de Caselas (4), Frades (3)
+- Vacas: Cospeito (50026), Frades (34809), Rodeiro (31609), Manzaneda (29183), Santa Comba (27660)
+- Dueños que quedan: 112.
