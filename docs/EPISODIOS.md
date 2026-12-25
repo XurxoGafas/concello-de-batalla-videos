@@ -995,3 +995,17 @@ Clasificación tras el episodio:
 - Vitorias: Frades (4), Cospeito (4), O Pereiro de Aguiar (4), Salceda de Caselas (4), Pontedeume (3)
 - Vacas: Frades (50619), Cospeito (50026), Pontedeume (39636), Santa Comba (31868), Cervantes (31678)
 - Dueños que quedan: 100.
+
+## Episodio 72
+
+Portada: «As Somozas sacan o músculo bovino!» (frase 33, protagonista As Somozas).
+
+- Batalla 214: **Barro** (29 🐄) ataca a **Moraña** (451 🐄) → gana **Moraña**; semilla `17350593019622498576`.
+- Batalla 215: **Ribadumia** (7 🐄) ataca a **Meis** (267 🐄) → gana **Ribadumia**; semilla `12202721677369634106`.
+- Batalla 216: **Moeche** (1030 🐄) ataca a **As Somozas** (6460 🐄) → gana **As Somozas**; semilla `8653247304108686480`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Frades (4), Cospeito (4), O Pereiro de Aguiar (4), Salceda de Caselas (4), Pontedeume (3)
+- Vacas: Frades (50619), Cospeito (50026), Pontedeume (39636), Santa Comba (31868), Cervantes (31678)
+- Dueños que quedan: 97.

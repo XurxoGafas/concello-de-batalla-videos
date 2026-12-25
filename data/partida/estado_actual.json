@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 213,
+ "batallas_jugadas": 216,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -1116,7 +1116,7 @@
      0.0962
     ]
    },
-   "dono": "34121515049",
+   "dono": "34121515081",
    "nome": "Moeche",
    "provincia": "A Coruña",
    "vacas": 1030,
@@ -6119,7 +6119,7 @@
      1.0
     ]
    },
-   "dono": "34123636002",
+   "dono": "34123636032",
    "nome": "Barro",
    "provincia": "Pontevedra",
    "vacas": 29,
@@ -6187,7 +6187,7 @@
      1.0
     ]
    },
-   "dono": "34123636028",
+   "dono": "34123636046",
    "nome": "Caldas de Reis",
    "provincia": "Pontevedra",
    "vacas": 199,
@@ -6701,7 +6701,7 @@
      1.0
     ]
    },
-   "dono": "34123636028",
+   "dono": "34123636046",
    "nome": "Meis",
    "provincia": "Pontevedra",
    "vacas": 27,
@@ -6988,7 +6988,7 @@
      1.0
     ]
    },
-   "dono": "34123636028",
+   "dono": "34123636046",
    "nome": "Portas",
    "provincia": "Pontevedra",
    "vacas": 41,
@@ -7837,29 +7837,6 @@
    "vacas": 359,
    "victorias": 0
   },
-  "34121515049": {
-   "cor": {
-    "colores": [
-     "#006132",
-     "#ffcc00",
-     "#d4981c",
-     "#002815"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.5904,
-     0.2027,
-     0.1108,
-     0.0962
-    ]
-   },
-   "nome": "Moeche",
-   "territorio": [
-    "34121515049"
-   ],
-   "vacas": 1030,
-   "victorias": 0
-  },
   "34121515052": {
    "cor": {
     "colores": [
@@ -8109,13 +8086,14 @@
     "34121515022",
     "34121515025",
     "34121515036",
+    "34121515049",
     "34121515054",
     "34121515061",
     "34121515081",
     "34121515087"
    ],
-   "vacas": 6460,
-   "victorias": 1
+   "vacas": 7490,
+   "victorias": 2
   },
   "34121515084": {
    "cor": {
@@ -9219,24 +9197,6 @@
    "vacas": 95,
    "victorias": 1
   },
-  "34123636002": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/36002.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Barro",
-   "territorio": [
-    "34123636002"
-   ],
-   "vacas": 29,
-   "victorias": 0
-  },
   "34123636003": {
    "cor": {
     "colores": [
@@ -9420,26 +9380,6 @@
    "vacas": 14794,
    "victorias": 0
   },
-  "34123636028": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/36028.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Meis",
-   "territorio": [
-    "34123636005",
-    "34123636028",
-    "34123636040"
-   ],
-   "vacas": 267,
-   "victorias": 2
-  },
   "34123636032": {
    "cor": {
     "colores": [
@@ -9453,11 +9393,12 @@
    },
    "nome": "Moraña",
    "territorio": [
+    "34123636002",
     "34123636007",
     "34123636032"
    ],
-   "vacas": 451,
-   "victorias": 1
+   "vacas": 480,
+   "victorias": 2
   },
   "34123636034": {
    "cor": {
@@ -9550,10 +9491,13 @@
    },
    "nome": "Ribadumia",
    "territorio": [
+    "34123636005",
+    "34123636028",
+    "34123636040",
     "34123636046"
    ],
-   "vacas": 7,
-   "victorias": 0
+   "vacas": 274,
+   "victorias": 1
   },
   "34123636047": {
    "cor": {
@@ -9678,6 +9622,6 @@
    "victorias": 2
   }
  },
- "episodio": 71,
+ "episodio": 72,
  "version": 1
 }
