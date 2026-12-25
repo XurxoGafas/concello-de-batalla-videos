@@ -967,3 +967,17 @@ Clasificación tras el episodio:
 - Vitorias: Rois (5), Cospeito (4), O Pereiro de Aguiar (4), Ourense (4), Salceda de Caselas (4)
 - Vacas: Cospeito (50026), Pontedeume (39636), Frades (34809), Santa Comba (31868), Rodeiro (31609)
 - Dueños que quedan: 106.
+
+## Episodio 70
+
+Portada: «Tomiño ten máis vacas! Bonus!» (frase 31, protagonista Tomiño).
+
+- Batalla 208: **Friol** (15810 🐄) ataca a **Frades** (34809 🐄) → gana **Frades**; semilla `8067882058283928297`.
+- Batalla 209: **O Rosal** (169 🐄) ataca a **Tomiño** (486 🐄) → gana **O Rosal**; semilla `2066399010338359900`.
+- Batalla 210: **Rois** (19347 🐄) ataca a **Paderne** (11123 🐄) → gana **Paderne**; semilla `5597257354646461840`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Frades (4), Cospeito (4), O Pereiro de Aguiar (4), Ourense (4), Salceda de Caselas (4)
+- Vacas: Frades (50619), Cospeito (50026), Pontedeume (39636), Santa Comba (31868), Rodeiro (31609)
+- Dueños que quedan: 103.
