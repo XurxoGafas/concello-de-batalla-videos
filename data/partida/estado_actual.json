@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 210,
+ "batallas_jugadas": 213,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -2627,7 +2627,7 @@
      0.3944
     ]
    },
-   "dono": "34123232044",
+   "dono": "34122727012",
    "nome": "Folgoso do Courel",
    "provincia": "Lugo",
    "vacas": 438,
@@ -3083,7 +3083,7 @@
      1.0
     ]
    },
-   "dono": "34123232044",
+   "dono": "34122727012",
    "nome": "As Nogais",
    "provincia": "Lugo",
    "vacas": 1747,
@@ -3237,7 +3237,7 @@
      0.0855
     ]
    },
-   "dono": "34123232044",
+   "dono": "34122727012",
    "nome": "O Páramo",
    "provincia": "Lugo",
    "vacas": 4740,
@@ -3286,7 +3286,7 @@
      1.0
     ]
    },
-   "dono": "34123232044",
+   "dono": "34122727012",
    "nome": "Pedrafita do Cebreiro",
    "provincia": "Lugo",
    "vacas": 1584,
@@ -3408,7 +3408,7 @@
      0.0963
     ]
    },
-   "dono": "34123232044",
+   "dono": "34122727012",
    "nome": "Quiroga",
    "provincia": "Lugo",
    "vacas": 243,
@@ -3456,7 +3456,7 @@
      0.0801
     ]
    },
-   "dono": "34123232044",
+   "dono": "34122727012",
    "nome": "Ribas de Sil",
    "provincia": "Lugo",
    "vacas": 71,
@@ -3530,7 +3530,7 @@
      0.2763
     ]
    },
-   "dono": "34123232044",
+   "dono": "34122727012",
    "nome": "Samos",
    "provincia": "Lugo",
    "vacas": 3745,
@@ -3576,7 +3576,7 @@
      0.225
     ]
    },
-   "dono": "34123232044",
+   "dono": "34122727012",
    "nome": "Sarria",
    "provincia": "Lugo",
    "vacas": 12277,
@@ -3697,7 +3697,7 @@
      1.0
     ]
    },
-   "dono": "34123232044",
+   "dono": "34122727012",
    "nome": "Triacastela",
    "provincia": "Lugo",
    "vacas": 2553,
@@ -3888,7 +3888,7 @@
      1.0
     ]
    },
-   "dono": "34123232054",
+   "dono": "34123232076",
    "nome": "Amoeiro",
    "provincia": "Ourense",
    "vacas": 146,
@@ -4463,7 +4463,7 @@
      1.0
     ]
    },
-   "dono": "34123232054",
+   "dono": "34123232076",
    "nome": "Coles",
    "provincia": "Ourense",
    "vacas": 183,
@@ -4906,7 +4906,7 @@
      1.0
     ]
    },
-   "dono": "34123232044",
+   "dono": "34122727012",
    "nome": "Manzaneda",
    "provincia": "Ourense",
    "vacas": 367,
@@ -5134,7 +5134,7 @@
      1.0
     ]
    },
-   "dono": "34123232053",
+   "dono": "34123232050",
    "nome": "Oímbra",
    "provincia": "Ourense",
    "vacas": 32,
@@ -5155,7 +5155,7 @@
      1.0
     ]
    },
-   "dono": "34123232054",
+   "dono": "34123232076",
    "nome": "Ourense",
    "provincia": "Ourense",
    "vacas": 26,
@@ -5372,7 +5372,7 @@
      1.0
     ]
    },
-   "dono": "34123232044",
+   "dono": "34122727012",
    "nome": "A Pobra de Trives",
    "provincia": "Ourense",
    "vacas": 839,
@@ -5423,7 +5423,7 @@
      0.0491
     ]
    },
-   "dono": "34123232054",
+   "dono": "34123232076",
    "nome": "Punxín",
    "provincia": "Ourense",
    "vacas": 16,
@@ -5551,7 +5551,7 @@
      0.0531
     ]
    },
-   "dono": "34123232044",
+   "dono": "34122727012",
    "nome": "San Xoán de Río",
    "provincia": "Ourense",
    "vacas": 579,
@@ -5664,7 +5664,7 @@
      1.0
     ]
    },
-   "dono": "34123232054",
+   "dono": "34123232076",
    "nome": "San Cibrao das Viñas",
    "provincia": "Ourense",
    "vacas": 14,
@@ -5760,7 +5760,7 @@
      1.0
     ]
    },
-   "dono": "34123232054",
+   "dono": "34123232076",
    "nome": "Taboadela",
    "provincia": "Ourense",
    "vacas": 198,
@@ -5956,7 +5956,7 @@
      1.0
     ]
    },
-   "dono": "34123232054",
+   "dono": "34123232076",
    "nome": "Vilamarín",
    "provincia": "Ourense",
    "vacas": 250,
@@ -8215,10 +8215,22 @@
    },
    "nome": "Cervantes",
    "territorio": [
-    "34122727012"
+    "34122727012",
+    "34122727017",
+    "34122727037",
+    "34122727043",
+    "34122727045",
+    "34122727050",
+    "34122727052",
+    "34122727055",
+    "34122727057",
+    "34122727062",
+    "34123232044",
+    "34123232063",
+    "34123232070"
    ],
-   "vacas": 2495,
-   "victorias": 0
+   "vacas": 31678,
+   "victorias": 1
   },
   "34122727013": {
    "cor": {
@@ -8916,35 +8928,6 @@
    "vacas": 2410,
    "victorias": 2
   },
-  "34123232044": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/32044.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Manzaneda",
-   "territorio": [
-    "34122727017",
-    "34122727037",
-    "34122727043",
-    "34122727045",
-    "34122727050",
-    "34122727052",
-    "34122727055",
-    "34122727057",
-    "34122727062",
-    "34123232044",
-    "34123232063",
-    "34123232070"
-   ],
-   "vacas": 29183,
-   "victorias": 2
-  },
   "34123232045": {
    "cor": {
     "colores": [
@@ -9000,52 +8983,11 @@
    },
    "nome": "Monterrei",
    "territorio": [
-    "34123232050"
-   ],
-   "vacas": 19,
-   "victorias": 0
-  },
-  "34123232053": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/32053.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Oímbra",
-   "territorio": [
+    "34123232050",
     "34123232053"
    ],
-   "vacas": 32,
-   "victorias": 0
-  },
-  "34123232054": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/32054.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Ourense",
-   "territorio": [
-    "34123232002",
-    "34123232026",
-    "34123232054",
-    "34123232065",
-    "34123232075",
-    "34123232079",
-    "34123232087"
-   ],
-   "vacas": 833,
-   "victorias": 4
+   "vacas": 51,
+   "victorias": 1
   },
   "34123232058": {
    "cor": {
@@ -9170,10 +9112,17 @@
    },
    "nome": "San Cristovo de Cea",
    "territorio": [
-    "34123232076"
+    "34123232002",
+    "34123232026",
+    "34123232054",
+    "34123232065",
+    "34123232075",
+    "34123232076",
+    "34123232079",
+    "34123232087"
    ],
-   "vacas": 500,
-   "victorias": 0
+   "vacas": 1333,
+   "victorias": 1
   },
   "34123232080": {
    "cor": {
@@ -9729,6 +9678,6 @@
    "victorias": 2
   }
  },
- "episodio": 70,
+ "episodio": 71,
  "version": 1
 }

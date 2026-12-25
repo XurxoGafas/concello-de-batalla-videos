@@ -981,3 +981,17 @@ Clasificación tras el episodio:
 - Vitorias: Frades (4), Cospeito (4), O Pereiro de Aguiar (4), Ourense (4), Salceda de Caselas (4)
 - Vacas: Frades (50619), Cospeito (50026), Pontedeume (39636), Santa Comba (31868), Rodeiro (31609)
 - Dueños que quedan: 103.
+
+## Episodio 71
+
+Portada: «Empate! Ourense co corazón nun puño!» (frase 41, protagonista Ourense).
+
+- Batalla 211: **Cervantes** (2495 🐄) ataca a **Manzaneda** (29183 🐄) → gana **Cervantes**; semilla `15749311770858937007`.
+- Batalla 212: **Ourense** (833 🐄) ataca a **San Cristovo de Cea** (500 🐄) → gana **San Cristovo de Cea**; semilla `13707622548605488969`.
+- Batalla 213: **Oímbra** (32 🐄) ataca a **Monterrei** (19 🐄) → gana **Monterrei**; semilla `10622986149517975962`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Frades (4), Cospeito (4), O Pereiro de Aguiar (4), Salceda de Caselas (4), Pontedeume (3)
+- Vacas: Frades (50619), Cospeito (50026), Pontedeume (39636), Santa Comba (31868), Cervantes (31678)
+- Dueños que quedan: 100.
