@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 219,
+ "batallas_jugadas": 222,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -2183,7 +2183,7 @@
      0.085
     ]
    },
-   "dono": "34121515901",
+   "dono": "34121515081",
    "nome": "Cariño",
    "provincia": "A Coruña",
    "vacas": 232,
@@ -4257,7 +4257,7 @@
      1.0
     ]
    },
-   "dono": "34123232018",
+   "dono": "34123636013",
    "nome": "Carballeda de Avia",
    "provincia": "Ourense",
    "vacas": 34,
@@ -6842,7 +6842,7 @@
      1.0
     ]
    },
-   "dono": "34123636034",
+   "dono": "34123636049",
    "nome": "As Neves",
    "provincia": "Pontevedra",
    "vacas": 31,
@@ -8073,10 +8073,11 @@
     "34121515054",
     "34121515061",
     "34121515081",
-    "34121515087"
+    "34121515087",
+    "34121515901"
    ],
-   "vacas": 7490,
-   "victorias": 2
+   "vacas": 7722,
+   "victorias": 3
   },
   "34121515084": {
    "cor": {
@@ -8097,27 +8098,6 @@
    ],
    "vacas": 15021,
    "victorias": 2
-  },
-  "34121515901": {
-   "cor": {
-    "colores": [
-     "#00a6ed",
-     "#ffffff",
-     "#ffd42a"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.51,
-     0.405,
-     0.085
-    ]
-   },
-   "nome": "Cariño",
-   "territorio": [
-    "34121515901"
-   ],
-   "vacas": 232,
-   "victorias": 0
   },
   "34122727001": {
    "cor": {
@@ -8705,24 +8685,6 @@
    "vacas": 319,
    "victorias": 0
   },
-  "34123232018": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/32018.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Carballeda de Avia",
-   "territorio": [
-    "34123232018"
-   ],
-   "vacas": 34,
-   "victorias": 0
-  },
   "34123232021": {
    "cor": {
     "colores": [
@@ -9258,11 +9220,12 @@
    },
    "nome": "Covelo",
    "territorio": [
+    "34123232018",
     "34123232046",
     "34123636013"
    ],
-   "vacas": 700,
-   "victorias": 1
+   "vacas": 734,
+   "victorias": 2
   },
   "34123636021": {
    "cor": {
@@ -9343,24 +9306,6 @@
    ],
    "vacas": 480,
    "victorias": 2
-  },
-  "34123636034": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/36034.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "As Neves",
-   "territorio": [
-    "34123636034"
-   ],
-   "vacas": 31,
-   "victorias": 0
   },
   "34123636035": {
    "cor": {
@@ -9505,14 +9450,15 @@
    "nome": "Salceda de Caselas",
    "territorio": [
     "34123636033",
+    "34123636034",
     "34123636037",
     "34123636042",
     "34123636045",
     "34123636049",
     "34123636050"
    ],
-   "vacas": 299,
-   "victorias": 4
+   "vacas": 330,
+   "victorias": 5
   },
   "34123636901": {
    "cor": {
@@ -9566,6 +9512,6 @@
    "victorias": 2
   }
  },
- "episodio": 73,
+ "episodio": 74,
  "version": 1
 }

@@ -1023,3 +1023,17 @@ Clasificación tras el episodio:
 - Vitorias: Frades (4), Cospeito (4), Santa Comba (4), O Pereiro de Aguiar (4), Salceda de Caselas (4)
 - Vacas: Frades (50619), Cospeito (50026), Pontedeume (39636), Santa Comba (37539), Cervantes (31678)
 - Dueños que quedan: 94.
+
+## Episodio 74
+
+Portada: «As Somozas presumen de ubres… e con razón!» (frase 38, protagonista As Somozas).
+
+- Batalla 220: **As Neves** (31 🐄) ataca a **Salceda de Caselas** (299 🐄) → gana **Salceda de Caselas**; semilla `5610806743002254907`.
+- Batalla 221: **Covelo** (700 🐄) ataca a **Carballeda de Avia** (34 🐄) → gana **Covelo**; semilla `18204644089281529158`.
+- Batalla 222: **Cariño** (232 🐄) ataca a **As Somozas** (7490 🐄) → gana **As Somozas**; semilla `427001422315401746`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Salceda de Caselas (5), Frades (4), Cospeito (4), Santa Comba (4), O Pereiro de Aguiar (4)
+- Vacas: Frades (50619), Cospeito (50026), Pontedeume (39636), Santa Comba (37539), Cervantes (31678)
+- Dueños que quedan: 91.
