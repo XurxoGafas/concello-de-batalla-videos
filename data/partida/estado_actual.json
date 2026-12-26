@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 216,
+ "batallas_jugadas": 219,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -151,7 +151,7 @@
      1.0
     ]
    },
-   "dono": "34121515007",
+   "dono": "34121515077",
    "nome": "A Baña",
    "provincia": "A Coruña",
    "vacas": 2760,
@@ -2033,7 +2033,7 @@
      0.0837
     ]
    },
-   "dono": "34121515007",
+   "dono": "34121515077",
    "nome": "Val do Dubra",
    "provincia": "A Coruña",
    "vacas": 2911,
@@ -4005,7 +4005,7 @@
      1.0
     ]
    },
-   "dono": "34123232043",
+   "dono": "34123232089",
    "nome": "Baños de Molgas",
    "provincia": "Ourense",
    "vacas": 418,
@@ -4491,7 +4491,7 @@
      0.0612
     ]
    },
-   "dono": "34123232027",
+   "dono": "34123232006",
    "nome": "Cortegada",
    "provincia": "Ourense",
    "vacas": 4,
@@ -4640,7 +4640,7 @@
      1.0
     ]
    },
-   "dono": "34123232027",
+   "dono": "34123232006",
    "nome": "Gomesende",
    "provincia": "Ourense",
    "vacas": 35,
@@ -4739,7 +4739,7 @@
      0.157
     ]
    },
-   "dono": "34123232043",
+   "dono": "34123232089",
    "nome": "Xunqueira de Espadanedo",
    "provincia": "Ourense",
    "vacas": 327,
@@ -4882,7 +4882,7 @@
      1.0
     ]
    },
-   "dono": "34123232043",
+   "dono": "34123232089",
    "nome": "Maceda",
    "provincia": "Ourense",
    "vacas": 1665,
@@ -5207,7 +5207,7 @@
      0.3567
     ]
    },
-   "dono": "34123232027",
+   "dono": "34123232006",
    "nome": "Padrenda",
    "provincia": "Ourense",
    "vacas": 101,
@@ -5395,7 +5395,7 @@
      1.0
     ]
    },
-   "dono": "34123232027",
+   "dono": "34123232006",
    "nome": "Pontedeva",
    "provincia": "Ourense",
    "vacas": 5,
@@ -5447,7 +5447,7 @@
      1.0
     ]
    },
-   "dono": "34123232027",
+   "dono": "34123232006",
    "nome": "Quintela de Leirado",
    "provincia": "Ourense",
    "vacas": 155,
@@ -5881,7 +5881,7 @@
      0.3228
     ]
    },
-   "dono": "34123232027",
+   "dono": "34123232006",
    "nome": "Verea",
    "provincia": "Ourense",
    "vacas": 636,
@@ -7579,25 +7579,6 @@
    "vacas": 11200,
    "victorias": 1
   },
-  "34121515007": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/15007.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "A Baña",
-   "territorio": [
-    "34121515007",
-    "34121515088"
-   ],
-   "vacas": 5671,
-   "victorias": 1
-  },
   "34121515012": {
    "cor": {
     "colores": [
@@ -8059,16 +8040,18 @@
    "nome": "Santa Comba",
    "territorio": [
     "34121515002",
+    "34121515007",
     "34121515020",
     "34121515034",
     "34121515045",
     "34121515053",
     "34121515056",
     "34121515062",
-    "34121515077"
+    "34121515077",
+    "34121515088"
    ],
-   "vacas": 31868,
-   "victorias": 3
+   "vacas": 37539,
+   "victorias": 4
   },
   "34121515081": {
    "cor": {
@@ -8580,10 +8563,16 @@
    },
    "nome": "Bande",
    "territorio": [
-    "34123232006"
+    "34123232006",
+    "34123232027",
+    "34123232033",
+    "34123232056",
+    "34123232064",
+    "34123232066",
+    "34123232084"
    ],
-   "vacas": 408,
-   "victorias": 0
+   "vacas": 1344,
+   "victorias": 1
   },
   "34123232008": {
    "cor": {
@@ -8801,34 +8790,6 @@
    "vacas": 477,
    "victorias": 1
   },
-  "34123232027": {
-   "cor": {
-    "colores": [
-     "#ff0000",
-     "#e6e5e5",
-     "#71b72e",
-     "#694019"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.7643,
-     0.0972,
-     0.0773,
-     0.0612
-    ]
-   },
-   "nome": "Cortegada",
-   "territorio": [
-    "34123232027",
-    "34123232033",
-    "34123232056",
-    "34123232064",
-    "34123232066",
-    "34123232084"
-   ],
-   "vacas": 936,
-   "victorias": 3
-  },
   "34123232030": {
    "cor": {
     "colores": [
@@ -8884,26 +8845,6 @@
     "34123232040"
    ],
    "vacas": 268,
-   "victorias": 2
-  },
-  "34123232043": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/32043.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Maceda",
-   "territorio": [
-    "34123232007",
-    "34123232037",
-    "34123232043"
-   ],
-   "vacas": 2410,
    "victorias": 2
   },
   "34123232045": {
@@ -9173,10 +9114,13 @@
    },
    "nome": "Vilar de Barrio",
    "territorio": [
+    "34123232007",
+    "34123232037",
+    "34123232043",
     "34123232089"
    ],
-   "vacas": 797,
-   "victorias": 0
+   "vacas": 3207,
+   "victorias": 1
   },
   "34123232090": {
    "cor": {
@@ -9622,6 +9566,6 @@
    "victorias": 2
   }
  },
- "episodio": 72,
+ "episodio": 73,
  "version": 1
 }

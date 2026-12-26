@@ -1009,3 +1009,17 @@ Clasificación tras el episodio:
 - Vitorias: Frades (4), Cospeito (4), O Pereiro de Aguiar (4), Salceda de Caselas (4), Pontedeume (3)
 - Vacas: Frades (50619), Cospeito (50026), Pontedeume (39636), Santa Comba (31868), Cervantes (31678)
 - Dueños que quedan: 97.
+
+## Episodio 73
+
+Portada: «Aquí o que importa é o tamaño… do gando! Santa Comba!» (frase 37, protagonista Santa Comba).
+
+- Batalla 217: **Santa Comba** (31868 🐄) ataca a **A Baña** (5671 🐄) → gana **Santa Comba**; semilla `9535994626321789291`.
+- Batalla 218: **Cortegada** (936 🐄) ataca a **Bande** (408 🐄) → gana **Bande**; semilla `4144734335823836822`.
+- Batalla 219: **Maceda** (2410 🐄) ataca a **Vilar de Barrio** (797 🐄) → gana **Vilar de Barrio**; semilla `6568763870972943117`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Frades (4), Cospeito (4), Santa Comba (4), O Pereiro de Aguiar (4), Salceda de Caselas (4)
+- Vacas: Frades (50619), Cospeito (50026), Pontedeume (39636), Santa Comba (37539), Cervantes (31678)
+- Dueños que quedan: 94.
