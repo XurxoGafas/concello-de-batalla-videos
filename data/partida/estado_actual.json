@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 222,
+ "batallas_jugadas": 225,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -830,7 +830,7 @@
      1.0
     ]
    },
-   "dono": "34121515037",
+   "dono": "34121515052",
    "nome": "Fisterra",
    "provincia": "A Coruña",
    "vacas": 46,
@@ -3435,7 +3435,7 @@
      0.5
     ]
    },
-   "dono": "34122727051",
+   "dono": "34122727054",
    "nome": "Ribadeo",
    "provincia": "Lugo",
    "vacas": 3334,
@@ -6260,7 +6260,7 @@
      0.0507
     ]
    },
-   "dono": "34123636008",
+   "dono": "34123636004",
    "nome": "Cangas de Morrazo",
    "provincia": "Pontevedra",
    "vacas": 3,
@@ -7672,24 +7672,6 @@
    "vacas": 168,
    "victorias": 0
   },
-  "34121515037": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/15037.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Fisterra",
-   "territorio": [
-    "34121515037"
-   ],
-   "vacas": 46,
-   "victorias": 0
-  },
   "34121515038": {
    "cor": {
     "colores": [
@@ -7834,10 +7816,11 @@
     "34121515016",
     "34121515023",
     "34121515028",
+    "34121515037",
     "34121515052"
    ],
-   "vacas": 3986,
-   "victorias": 2
+   "vacas": 4032,
+   "victorias": 3
   },
   "34121515064": {
    "cor": {
@@ -8384,25 +8367,6 @@
    "vacas": 939,
    "victorias": 0
   },
-  "34122727051": {
-   "cor": {
-    "colores": [
-     "#ffffff",
-     "#3399ff"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.5,
-     0.5
-    ]
-   },
-   "nome": "Ribadeo",
-   "territorio": [
-    "34122727051"
-   ],
-   "vacas": 3334,
-   "victorias": 0
-  },
   "34122727054": {
    "cor": {
     "colores": [
@@ -8420,12 +8384,13 @@
     "34122727019",
     "34122727027",
     "34122727048",
+    "34122727051",
     "34122727054",
     "34122727061",
     "34122727902"
    ],
-   "vacas": 9020,
-   "victorias": 3
+   "vacas": 12354,
+   "victorias": 4
   },
   "34122727056": {
    "cor": {
@@ -9136,10 +9101,11 @@
    },
    "nome": "Bueu",
    "territorio": [
-    "34123636004"
+    "34123636004",
+    "34123636008"
    ],
-   "vacas": 7,
-   "victorias": 0
+   "vacas": 10,
+   "victorias": 1
   },
   "34123636006": {
    "cor": {
@@ -9162,25 +9128,6 @@
    ],
    "vacas": 20,
    "victorias": 1
-  },
-  "34123636008": {
-   "cor": {
-    "colores": [
-     "#0071bc",
-     "#eac102"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.9493,
-     0.0507
-    ]
-   },
-   "nome": "Cangas de Morrazo",
-   "territorio": [
-    "34123636008"
-   ],
-   "vacas": 3,
-   "victorias": 0
   },
   "34123636009": {
    "cor": {
@@ -9512,6 +9459,6 @@
    "victorias": 2
   }
  },
- "episodio": 74,
+ "episodio": 75,
  "version": 1
 }

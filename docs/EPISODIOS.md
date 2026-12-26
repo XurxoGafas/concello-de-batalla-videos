@@ -1037,3 +1037,17 @@ Clasificación tras el episodio:
 - Vitorias: Salceda de Caselas (5), Frades (4), Cospeito (4), Santa Comba (4), O Pereiro de Aguiar (4)
 - Vacas: Frades (50619), Cospeito (50026), Pontedeume (39636), Santa Comba (37539), Cervantes (31678)
 - Dueños que quedan: 91.
+
+## Episodio 75
+
+Portada: «Bueu ten moito que ofrecer: leite, forza e moita vaca!» (frase 39, protagonista Bueu).
+
+- Batalla 223: **Ribadeo** (3334 🐄) ataca a **Riotorto** (9020 🐄) → gana **Riotorto**; semilla `7328583333280264383`.
+- Batalla 224: **Fisterra** (46 🐄) ataca a **Muxía** (3986 🐄) → gana **Muxía**; semilla `15919809217955959058`.
+- Batalla 225: **Cangas de Morrazo** (3 🐄) ataca a **Bueu** (7 🐄) → gana **Bueu**; semilla `11205060564308323085`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Salceda de Caselas (5), Frades (4), Cospeito (4), Santa Comba (4), Riotorto (4)
+- Vacas: Frades (50619), Cospeito (50026), Pontedeume (39636), Santa Comba (37539), Cervantes (31678)
+- Dueños que quedan: 88.
