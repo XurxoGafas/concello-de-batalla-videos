@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 225,
+ "batallas_jugadas": 228,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -359,7 +359,7 @@
      1.0
     ]
    },
-   "dono": "34121515052",
+   "dono": "34121515077",
    "nome": "Camariñas",
    "provincia": "A Coruña",
    "vacas": 17,
@@ -529,7 +529,7 @@
      0.085
     ]
    },
-   "dono": "34121515052",
+   "dono": "34121515077",
    "nome": "Cee",
    "provincia": "A Coruña",
    "vacas": 265,
@@ -622,7 +622,7 @@
      1.0
     ]
    },
-   "dono": "34121515052",
+   "dono": "34121515077",
    "nome": "Corcubión",
    "provincia": "A Coruña",
    "vacas": 9,
@@ -830,7 +830,7 @@
      1.0
     ]
    },
-   "dono": "34121515052",
+   "dono": "34121515077",
    "nome": "Fisterra",
    "provincia": "A Coruña",
    "vacas": 46,
@@ -1187,7 +1187,7 @@
      1.0
     ]
    },
-   "dono": "34121515052",
+   "dono": "34121515077",
    "nome": "Muxía",
    "provincia": "A Coruña",
    "vacas": 3695,
@@ -4078,7 +4078,7 @@
      1.0
     ]
    },
-   "dono": "34123232010",
+   "dono": "34123232040",
    "nome": "Beade",
    "provincia": "Ourense",
    "vacas": 2,
@@ -6540,7 +6540,7 @@
      0.2334
     ]
    },
-   "dono": "34123636021",
+   "dono": "34123636048",
    "nome": "Gondomar",
    "provincia": "Pontevedra",
    "vacas": 117,
@@ -6964,7 +6964,7 @@
      0.068
     ]
    },
-   "dono": "34123636021",
+   "dono": "34123636048",
    "nome": "O Porriño",
    "provincia": "Pontevedra",
    "vacas": 16,
@@ -7350,7 +7350,7 @@
      0.0662
     ]
    },
-   "dono": "34123636021",
+   "dono": "34123636048",
    "nome": "Tui",
    "provincia": "Pontevedra",
    "vacas": 29,
@@ -7403,7 +7403,7 @@
      0.5
     ]
    },
-   "dono": "34123636021",
+   "dono": "34123636048",
    "nome": "Vigo",
    "provincia": "Pontevedra",
    "vacas": 65,
@@ -7800,28 +7800,6 @@
    "vacas": 359,
    "victorias": 0
   },
-  "34121515052": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/15052.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Muxía",
-   "territorio": [
-    "34121515016",
-    "34121515023",
-    "34121515028",
-    "34121515037",
-    "34121515052"
-   ],
-   "vacas": 4032,
-   "victorias": 3
-  },
   "34121515064": {
    "cor": {
     "colores": [
@@ -8024,17 +8002,22 @@
    "territorio": [
     "34121515002",
     "34121515007",
+    "34121515016",
     "34121515020",
+    "34121515023",
+    "34121515028",
     "34121515034",
+    "34121515037",
     "34121515045",
+    "34121515052",
     "34121515053",
     "34121515056",
     "34121515062",
     "34121515077",
     "34121515088"
    ],
-   "vacas": 37539,
-   "victorias": 4
+   "vacas": 41571,
+   "victorias": 5
   },
   "34121515081": {
    "cor": {
@@ -8539,24 +8522,6 @@
    "vacas": 3,
    "victorias": 2
   },
-  "34123232010": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/32010.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Beade",
-   "territorio": [
-    "34123232010"
-   ],
-   "vacas": 2,
-   "victorias": 0
-  },
   "34123232011": {
    "cor": {
     "colores": [
@@ -8768,11 +8733,12 @@
    "nome": "Leiro",
    "territorio": [
     "34123232004",
+    "34123232010",
     "34123232025",
     "34123232040"
    ],
-   "vacas": 268,
-   "victorias": 2
+   "vacas": 270,
+   "victorias": 3
   },
   "34123232045": {
    "cor": {
@@ -9174,30 +9140,6 @@
    "vacas": 734,
    "victorias": 2
   },
-  "34123636021": {
-   "cor": {
-    "colores": [
-     "#0071bc",
-     "#fbbb00",
-     "#da121a"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.4835,
-     0.2831,
-     0.2334
-    ]
-   },
-   "nome": "Gondomar",
-   "territorio": [
-    "34123636021",
-    "34123636039",
-    "34123636055",
-    "34123636057"
-   ],
-   "vacas": 227,
-   "victorias": 2
-  },
   "34123636022": {
    "cor": {
     "colores": [
@@ -9375,13 +9317,17 @@
    },
    "nome": "O Rosal",
    "territorio": [
+    "34123636021",
     "34123636023",
     "34123636036",
+    "34123636039",
     "34123636048",
-    "34123636054"
+    "34123636054",
+    "34123636055",
+    "34123636057"
    ],
-   "vacas": 655,
-   "victorias": 2
+   "vacas": 882,
+   "victorias": 3
   },
   "34123636049": {
    "cor": {
@@ -9459,6 +9405,6 @@
    "victorias": 2
   }
  },
- "episodio": 75,
+ "episodio": 76,
  "version": 1
 }

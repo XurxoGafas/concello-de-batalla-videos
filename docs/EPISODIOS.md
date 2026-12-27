@@ -1051,3 +1051,17 @@ Clasificación tras el episodio:
 - Vitorias: Salceda de Caselas (5), Frades (4), Cospeito (4), Santa Comba (4), Riotorto (4)
 - Vacas: Frades (50619), Cospeito (50026), Pontedeume (39636), Santa Comba (37539), Cervantes (31678)
 - Dueños que quedan: 88.
+
+## Episodio 76
+
+Portada: «Tanta vaca dálle moita forza a Leiro!» (frase 34, protagonista Leiro).
+
+- Batalla 226: **Beade** (2 🐄) ataca a **Leiro** (268 🐄) → gana **Leiro**; semilla `8199363204440394234`.
+- Batalla 227: **Santa Comba** (37539 🐄) ataca a **Muxía** (4032 🐄) → gana **Santa Comba**; semilla `9016460054880568292`.
+- Batalla 228: **O Rosal** (655 🐄) ataca a **Gondomar** (227 🐄) → gana **O Rosal**; semilla `9795616339380930199`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Santa Comba (5), Salceda de Caselas (5), Frades (4), Cospeito (4), Riotorto (4)
+- Vacas: Frades (50619), Cospeito (50026), Santa Comba (41571), Pontedeume (39636), Cervantes (31678)
+- Dueños que quedan: 85.
