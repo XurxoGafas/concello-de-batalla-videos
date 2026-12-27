@@ -1065,3 +1065,17 @@ Clasificación tras el episodio:
 - Vitorias: Santa Comba (5), Salceda de Caselas (5), Frades (4), Cospeito (4), Riotorto (4)
 - Vacas: Frades (50619), Cospeito (50026), Santa Comba (41571), Pontedeume (39636), Cervantes (31678)
 - Dueños que quedan: 85.
+
+## Episodio 77
+
+Portada: «Santa Comba ten tanto gando que non hai quen o aguante!» (frase 40, protagonista Santa Comba).
+
+- Batalla 229: **Vilar de Barrio** (3207 🐄) ataca a **O Pereiro de Aguiar** (6624 🐄) → gana **O Pereiro de Aguiar**; semilla `12535487430512268388`.
+- Batalla 230: **Tordoia** (15021 🐄) ataca a **Santa Comba** (41571 🐄) → gana **Santa Comba**; semilla `13630711690499386475`.
+- Batalla 231: **O Bolo** (319 🐄) ataca a **Petín** (67 🐄) → gana **O Bolo**; semilla `11250926720023431578`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Santa Comba (6), O Pereiro de Aguiar (5), Salceda de Caselas (5), Frades (4), Cospeito (4)
+- Vacas: Santa Comba (56592), Frades (50619), Cospeito (50026), Pontedeume (39636), Cervantes (31678)
+- Dueños que quedan: 82.
