@@ -1079,3 +1079,17 @@ Clasificación tras el episodio:
 - Vitorias: Santa Comba (6), O Pereiro de Aguiar (5), Salceda de Caselas (5), Frades (4), Cospeito (4)
 - Vacas: Santa Comba (56592), Frades (50619), Cospeito (50026), Pontedeume (39636), Cervantes (31678)
 - Dueños que quedan: 82.
+
+## Episodio 78
+
+Portada: «Moito gando, moita guerra: Rodeiro multiplica!» (frase 36, protagonista Rodeiro).
+
+- Batalla 232: **O Corgo** (4514 🐄) ataca a **Rodeiro** (31609 🐄) → gana **Rodeiro**; semilla `12786837783556371781`.
+- Batalla 233: **Celanova** (477 🐄) ataca a **Bande** (1344 🐄) → gana **Bande**; semilla `15595544969001425571`.
+- Batalla 234: **Verín** (444 🐄) ataca a **Castrelo do Val** (3695 🐄) → gana **Verín**; semilla `8628120977760740460`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Santa Comba (6), O Pereiro de Aguiar (5), Salceda de Caselas (5), Frades (4), Cospeito (4)
+- Vacas: Santa Comba (56592), Frades (50619), Cospeito (50026), Pontedeume (39636), Rodeiro (36123)
+- Dueños que quedan: 79.
