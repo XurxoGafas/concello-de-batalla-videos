@@ -1107,3 +1107,17 @@ Clasificación tras el episodio:
 - Vitorias: Santa Comba (6), O Pereiro de Aguiar (5), Salceda de Caselas (5), Frades (4), Cospeito (4)
 - Vacas: Santa Comba (56592), Frades (50619), Cospeito (50026), Pontedeume (39636), Rodeiro (36123)
 - Dueños que quedan: 76.
+
+## Episodio 80
+
+Portada: «Paradela vén con reforzo de gando!» (frase 35, protagonista Paradela).
+
+- Batalla 238: **Paradela** (16022 🐄) ataca a **Taboada** (10590 🐄) → gana **Taboada**; semilla `17637087126475828305`.
+- Batalla 239: **Santa Comba** (56592 🐄) ataca a **A Laracha** (2370 🐄) → gana **Santa Comba**; semilla `3936768371138479063`.
+- Batalla 240: **Cambre** (262 🐄) ataca a **Paderne** (30470 🐄) → gana **Paderne**; semilla `9807940649399013835`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Santa Comba (7), O Pereiro de Aguiar (5), Salceda de Caselas (5), Frades (4), Cospeito (4)
+- Vacas: Santa Comba (58962), Frades (50619), Cospeito (50026), Pontedeume (39636), Rodeiro (36123)
+- Dueños que quedan: 73.
