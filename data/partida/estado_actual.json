@@ -1,5 +1,5 @@
 {
- "batallas_jugadas": 234,
+ "batallas_jugadas": 237,
  "concellos": {
   "34121515001": {
    "cor": {
@@ -2329,7 +2329,7 @@
      1.0
     ]
    },
-   "dono": "34122727054",
+   "dono": "34122727013",
    "nome": "Barreiros",
    "provincia": "Lugo",
    "vacas": 2454,
@@ -2675,7 +2675,7 @@
      0.2685
     ]
    },
-   "dono": "34122727054",
+   "dono": "34122727013",
    "nome": "Foz",
    "provincia": "Lugo",
    "vacas": 963,
@@ -2871,7 +2871,7 @@
      0.043
     ]
    },
-   "dono": "34122727054",
+   "dono": "34122727013",
    "nome": "Lourenzá",
    "provincia": "Lugo",
    "vacas": 716,
@@ -3356,7 +3356,7 @@
      1.0
     ]
    },
-   "dono": "34122727054",
+   "dono": "34122727013",
    "nome": "A Pontenova",
    "provincia": "Lugo",
    "vacas": 816,
@@ -3435,7 +3435,7 @@
      0.5
     ]
    },
-   "dono": "34122727054",
+   "dono": "34122727013",
    "nome": "Ribadeo",
    "provincia": "Lugo",
    "vacas": 3334,
@@ -3503,7 +3503,7 @@
      1.0
     ]
    },
-   "dono": "34122727054",
+   "dono": "34122727013",
    "nome": "Riotorto",
    "provincia": "Lugo",
    "vacas": 1678,
@@ -3674,7 +3674,7 @@
      0.1201
     ]
    },
-   "dono": "34122727054",
+   "dono": "34122727013",
    "nome": "Trabada",
    "provincia": "Lugo",
    "vacas": 2347,
@@ -3843,7 +3843,7 @@
      0.2951
     ]
    },
-   "dono": "34122727054",
+   "dono": "34122727013",
    "nome": "Burela",
    "provincia": "Lugo",
    "vacas": 46,
@@ -6119,7 +6119,7 @@
      1.0
     ]
    },
-   "dono": "34123636032",
+   "dono": "34123636038",
    "nome": "Barro",
    "provincia": "Pontevedra",
    "vacas": 29,
@@ -6215,7 +6215,7 @@
      0.0486
     ]
    },
-   "dono": "34123636006",
+   "dono": "34123636041",
    "nome": "Cambados",
    "provincia": "Pontevedra",
    "vacas": 6,
@@ -6236,7 +6236,7 @@
      1.0
     ]
    },
-   "dono": "34123636032",
+   "dono": "34123636038",
    "nome": "O Campo Lameiro",
    "provincia": "Pontevedra",
    "vacas": 161,
@@ -6678,7 +6678,7 @@
      0.162
     ]
    },
-   "dono": "34123636006",
+   "dono": "34123636041",
    "nome": "Meaño",
    "provincia": "Pontevedra",
    "vacas": 14,
@@ -6791,7 +6791,7 @@
      1.0
     ]
    },
-   "dono": "34123636032",
+   "dono": "34123636038",
    "nome": "Moraña",
    "provincia": "Pontevedra",
    "vacas": 290,
@@ -8140,12 +8140,20 @@
    },
    "nome": "Cervo",
    "territorio": [
+    "34122727005",
     "34122727013",
+    "34122727019",
     "34122727025",
-    "34122727066"
+    "34122727027",
+    "34122727048",
+    "34122727051",
+    "34122727054",
+    "34122727061",
+    "34122727066",
+    "34122727902"
    ],
-   "vacas": 2404,
-   "victorias": 2
+   "vacas": 14758,
+   "victorias": 3
   },
   "34122727015": {
    "cor": {
@@ -8314,31 +8322,6 @@
    ],
    "vacas": 939,
    "victorias": 0
-  },
-  "34122727054": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/27054.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Riotorto",
-   "territorio": [
-    "34122727005",
-    "34122727019",
-    "34122727027",
-    "34122727048",
-    "34122727051",
-    "34122727054",
-    "34122727061",
-    "34122727902"
-   ],
-   "vacas": 12354,
-   "victorias": 4
   },
   "34122727056": {
    "cor": {
@@ -8964,28 +8947,6 @@
    "vacas": 10,
    "victorias": 1
   },
-  "34123636006": {
-   "cor": {
-    "colores": [
-     "#1a56da",
-     "#d8d9db",
-     "#fdd704"
-    ],
-    "fonte": "bandeira",
-    "pesos": [
-     0.9022,
-     0.0492,
-     0.0486
-    ]
-   },
-   "nome": "Cambados",
-   "territorio": [
-    "34123636006",
-    "34123636027"
-   ],
-   "vacas": 20,
-   "victorias": 1
-  },
   "34123636009": {
    "cor": {
     "colores": [
@@ -9067,26 +9028,6 @@
    "vacas": 14794,
    "victorias": 0
   },
-  "34123636032": {
-   "cor": {
-    "colores": [
-     "#ffffff"
-    ],
-    "escudo": "assets/escudos/36032.png",
-    "fonte": "escudo",
-    "pesos": [
-     1.0
-    ]
-   },
-   "nome": "Moraña",
-   "territorio": [
-    "34123636002",
-    "34123636007",
-    "34123636032"
-   ],
-   "vacas": 480,
-   "victorias": 2
-  },
   "34123636035": {
    "cor": {
     "colores": [
@@ -9120,13 +9061,16 @@
    },
    "nome": "Pontevedra",
    "territorio": [
+    "34123636002",
+    "34123636007",
     "34123636026",
     "34123636029",
+    "34123636032",
     "34123636038",
     "34123636058"
    ],
-   "vacas": 150,
-   "victorias": 2
+   "vacas": 630,
+   "victorias": 3
   },
   "34123636041": {
    "cor": {
@@ -9140,11 +9084,13 @@
    },
    "nome": "Poio",
    "territorio": [
+    "34123636006",
+    "34123636027",
     "34123636041",
     "34123636051"
    ],
-   "vacas": 18,
-   "victorias": 1
+   "vacas": 38,
+   "victorias": 2
   },
   "34123636046": {
    "cor": {
@@ -9297,6 +9243,6 @@
    "victorias": 2
   }
  },
- "episodio": 78,
+ "episodio": 79,
  "version": 1
 }

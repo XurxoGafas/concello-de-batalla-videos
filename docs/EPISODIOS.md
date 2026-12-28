@@ -1093,3 +1093,17 @@ Clasificación tras el episodio:
 - Vitorias: Santa Comba (6), O Pereiro de Aguiar (5), Salceda de Caselas (5), Frades (4), Cospeito (4)
 - Vacas: Santa Comba (56592), Frades (50619), Cospeito (50026), Pontedeume (39636), Rodeiro (36123)
 - Dueños que quedan: 79.
+
+## Episodio 79
+
+Portada: «Canto máis aguante Riotorto, mellor!» (frase 48, protagonista Riotorto).
+
+- Batalla 235: **Pontevedra** (150 🐄) ataca a **Moraña** (480 🐄) → gana **Pontevedra**; semilla `1704259482708179888`.
+- Batalla 236: **Cervo** (2404 🐄) ataca a **Riotorto** (12354 🐄) → gana **Cervo**; semilla `15615473353685168045`.
+- Batalla 237: **Cambados** (20 🐄) ataca a **Poio** (18 🐄) → gana **Poio**; semilla `15578791453215348686`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Santa Comba (6), O Pereiro de Aguiar (5), Salceda de Caselas (5), Frades (4), Cospeito (4)
+- Vacas: Santa Comba (56592), Frades (50619), Cospeito (50026), Pontedeume (39636), Rodeiro (36123)
+- Dueños que quedan: 76.
