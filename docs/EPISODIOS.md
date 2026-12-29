@@ -1121,3 +1121,17 @@ Clasificación tras el episodio:
 - Vitorias: Santa Comba (7), O Pereiro de Aguiar (5), Salceda de Caselas (5), Frades (4), Cospeito (4)
 - Vacas: Santa Comba (58962), Frades (50619), Cospeito (50026), Pontedeume (39636), Rodeiro (36123)
 - Dueños que quedan: 73.
+
+## Episodio 81
+
+Portada: «Rodeiro ten máis vacas! Bonus!» (frase 31, protagonista Rodeiro).
+
+- Batalla 241: **Antas de Ulla** (2385 🐄) ataca a **Rodeiro** (36123 🐄) → gana **Rodeiro**; semilla `14235073769827648460`.
+- Batalla 242: **Pontedeume** (39636 🐄) ataca a **Paderne** (30732 🐄) → gana **Paderne**; semilla `14208996563636530536`.
+- Batalla 243: **Ourol** (2888 🐄) ataca a **Cervo** (14758 🐄) → gana **Cervo**; semilla `15715507424701435025`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Santa Comba (7), O Pereiro de Aguiar (5), Salceda de Caselas (5), Paderne (4), Frades (4)
+- Vacas: Paderne (70368), Santa Comba (58962), Frades (50619), Cospeito (50026), Rodeiro (38508)
+- Dueños que quedan: 70.
