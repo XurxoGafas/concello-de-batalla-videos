@@ -1135,3 +1135,17 @@ Clasificación tras el episodio:
 - Vitorias: Santa Comba (7), O Pereiro de Aguiar (5), Salceda de Caselas (5), Paderne (4), Frades (4)
 - Vacas: Paderne (70368), Santa Comba (58962), Frades (50619), Cospeito (50026), Rodeiro (38508)
 - Dueños que quedan: 70.
+
+## Episodio 82
+
+Portada: «As vacas de San Cristovo de Cea pesan moito!» (frase 32, protagonista San Cristovo de Cea).
+
+- Batalla 244: **A Illa de Arousa** (18 🐄) ataca a **Ribadumia** (274 🐄) → gana **A Illa de Arousa**; semilla `10945381035515213817`.
+- Batalla 245: **Malpica de Bergantiños** (4657 🐄) ataca a **Santa Comba** (58962 🐄) → gana **Malpica de Bergantiños**; semilla `7667275805029520964`.
+- Batalla 246: **Barbadás** (3 🐄) ataca a **San Cristovo de Cea** (1333 🐄) → gana **Barbadás**; semilla `11435560655497157097`.
+
+Clasificación tras el episodio:
+
+- Vitorias: O Pereiro de Aguiar (5), Salceda de Caselas (5), Paderne (4), Frades (4), Cospeito (4)
+- Vacas: Paderne (70368), Malpica de Bergantiños (63619), Frades (50619), Cospeito (50026), Rodeiro (38508)
+- Dueños que quedan: 67.
