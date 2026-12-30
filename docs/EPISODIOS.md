@@ -1149,3 +1149,17 @@ Clasificación tras el episodio:
 - Vitorias: O Pereiro de Aguiar (5), Salceda de Caselas (5), Paderne (4), Frades (4), Cospeito (4)
 - Vacas: Paderne (70368), Malpica de Bergantiños (63619), Frades (50619), Cospeito (50026), Rodeiro (38508)
 - Dueños que quedan: 67.
+
+## Episodio 83
+
+Portada: «Cervantes saca o músculo bovino!» (frase 33, protagonista Cervantes).
+
+- Batalla 247: **A Pobra do Brollón** (939 🐄) ataca a **Cervantes** (31678 🐄) → gana **A Pobra do Brollón**; semilla `2124409411436217695`.
+- Batalla 248: **Rábade** (61 🐄) ataca a **Paderne** (70368 🐄) → gana **Rábade**; semilla `4513817489554379630`.
+- Batalla 249: **Láncara** (7501 🐄) ataca a **A Pobra do Brollón** (32617 🐄) → gana **A Pobra do Brollón**; semilla `10296445606822290313`.
+
+Clasificación tras el episodio:
+
+- Vitorias: O Pereiro de Aguiar (5), Salceda de Caselas (5), Frades (4), Cospeito (4), Rodeiro (4)
+- Vacas: Rábade (70429), Malpica de Bergantiños (63619), Frades (50619), Cospeito (50026), A Pobra do Brollón (40118)
+- Dueños que quedan: 64.
