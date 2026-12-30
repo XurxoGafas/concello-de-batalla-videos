@@ -1163,3 +1163,17 @@ Clasificación tras el episodio:
 - Vitorias: O Pereiro de Aguiar (5), Salceda de Caselas (5), Frades (4), Cospeito (4), Rodeiro (4)
 - Vacas: Rábade (70429), Malpica de Bergantiños (63619), Frades (50619), Cospeito (50026), A Pobra do Brollón (40118)
 - Dueños que quedan: 64.
+
+## Episodio 84
+
+Portada: «Aquí o que importa é o tamaño… do gando! Rábade!» (frase 37, protagonista Rábade).
+
+- Batalla 250: **Montederramo** (3436 🐄) ataca a **O Castro de Caldelas** (2639 🐄) → gana **Montederramo**; semilla `15354045422133948684`.
+- Batalla 251: **Cerdedo Cotobade** (11393 🐄) ataca a **Rábade** (70429 🐄) → gana **Rábade**; semilla `15656295346381101716`.
+- Batalla 252: **As Somozas** (7722 🐄) ataca a **Rábade** (81822 🐄) → gana **Rábade**; semilla `3868522021512270349`.
+
+Clasificación tras el episodio:
+
+- Vitorias: O Pereiro de Aguiar (5), Salceda de Caselas (5), Frades (4), Cospeito (4), Rodeiro (4)
+- Vacas: Rábade (89544), Malpica de Bergantiños (63619), Frades (50619), Cospeito (50026), A Pobra do Brollón (40118)
+- Dueños que quedan: 61.
