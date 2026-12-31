@@ -1177,3 +1177,17 @@ Clasificación tras el episodio:
 - Vitorias: O Pereiro de Aguiar (5), Salceda de Caselas (5), Frades (4), Cospeito (4), Rodeiro (4)
 - Vacas: Rábade (89544), Malpica de Bergantiños (63619), Frades (50619), Cospeito (50026), A Pobra do Brollón (40118)
 - Dueños que quedan: 61.
+
+## Episodio 85
+
+Portada: «Verín presume de ubres… e con razón!» (frase 38, protagonista Verín).
+
+- Batalla 253: **Bande** (1821 🐄) ataca a **A Caniza** (690 🐄) → gana **A Caniza**; semilla `4849885314857625112`.
+- Batalla 254: **A Illa de Arousa** (292 🐄) ataca a **Rábade** (89544 🐄) → gana **A Illa de Arousa**; semilla `5292846540802581091`.
+- Batalla 255: **Verín** (4139 🐄) ataca a **O Bolo** (386 🐄) → gana **Verín**; semilla `16423164415778562766`.
+
+Clasificación tras el episodio:
+
+- Vitorias: O Pereiro de Aguiar (5), Salceda de Caselas (5), Frades (4), Cospeito (4), Rodeiro (4)
+- Vacas: A Illa de Arousa (89836), Malpica de Bergantiños (63619), Frades (50619), Cospeito (50026), A Pobra do Brollón (40118)
+- Dueños que quedan: 58.
