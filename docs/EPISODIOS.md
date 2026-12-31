@@ -1191,3 +1191,17 @@ Clasificación tras el episodio:
 - Vitorias: O Pereiro de Aguiar (5), Salceda de Caselas (5), Frades (4), Cospeito (4), Rodeiro (4)
 - Vacas: A Illa de Arousa (89836), Malpica de Bergantiños (63619), Frades (50619), Cospeito (50026), A Pobra do Brollón (40118)
 - Dueños que quedan: 58.
+
+## Episodio 86
+
+Portada: «Malpica de Bergantiños ten moito que ofrecer: leite, forza e moita vaca!» (frase 39, protagonista Malpica de Bergantiños).
+
+- Batalla 256: **Rodeiro** (38508 🐄) ataca a **Barbadás** (1336 🐄) → gana **Rodeiro**; semilla `14421058243850447519`.
+- Batalla 257: **Ponteceso** (2023 🐄) ataca a **Malpica de Bergantiños** (63619 🐄) → gana **Ponteceso**; semilla `16111565672177389377`.
+- Batalla 258: **Boqueixón** (5852 🐄) ataca a **Pontevedra** (630 🐄) → gana **Pontevedra**; semilla `12106876920389480103`.
+
+Clasificación tras el episodio:
+
+- Vitorias: Rodeiro (5), O Pereiro de Aguiar (5), Salceda de Caselas (5), Frades (4), Cospeito (4)
+- Vacas: A Illa de Arousa (89836), Ponteceso (65642), Frades (50619), Cospeito (50026), A Pobra do Brollón (40118)
+- Dueños que quedan: 55.
