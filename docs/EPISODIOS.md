@@ -1219,3 +1219,17 @@ Clasificación tras el episodio:
 - Vitorias: O Pereiro de Aguiar (5), Salceda de Caselas (5), Frades (4), Cospeito (4), Cervo (4)
 - Vacas: A Illa de Arousa (89836), Ponteceso (65642), Frades (50619), Cospeito (50026), Pantón (48816)
 - Dueños que quedan: 52.
+
+## Episodio 88
+
+Portada: «O Pereiro de Aguiar ten tanto gando que non hai quen o aguante!» (frase 40, protagonista O Pereiro de Aguiar).
+
+- Batalla 262: **O Pereiro de Aguiar** (9831 🐄) ataca a **Porqueira** (2054 🐄) → gana **O Pereiro de Aguiar**; semilla `3677354238786886446`.
+- Batalla 263: **Leiro** (270 🐄) ataca a **Covelo** (734 🐄) → gana **Leiro**; semilla `14522705162599642289`.
+- Batalla 264: **Cospeito** (50026 🐄) ataca a **A Illa de Arousa** (89836 🐄) → gana **Cospeito**; semilla `4425652317395287685`.
+
+Clasificación tras el episodio:
+
+- Vitorias: O Pereiro de Aguiar (6), Cospeito (5), Salceda de Caselas (5), Frades (4), Cervo (4)
+- Vacas: Cospeito (139862), Ponteceso (65642), Frades (50619), Pantón (48816), A Pobra do Brollón (40118)
+- Dueños que quedan: 49.
