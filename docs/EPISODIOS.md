@@ -1205,3 +1205,17 @@ Clasificación tras el episodio:
 - Vitorias: Rodeiro (5), O Pereiro de Aguiar (5), Salceda de Caselas (5), Frades (4), Cospeito (4)
 - Vacas: A Illa de Arousa (89836), Ponteceso (65642), Frades (50619), Cospeito (50026), A Pobra do Brollón (40118)
 - Dueños que quedan: 55.
+
+## Episodio 87
+
+Portada: «Tanta vaca dálle moita forza a Rodeiro!» (frase 34, protagonista Rodeiro).
+
+- Batalla 259: **Pantón** (8972 🐄) ataca a **Rodeiro** (39844 🐄) → gana **Pantón**; semilla `16900675807000653472`.
+- Batalla 260: **Miño** (359 🐄) ataca a **Irixoa** (1470 🐄) → gana **Miño**; semilla `4685954793368746762`.
+- Batalla 261: **Rianxo** (1239 🐄) ataca a **Ribeira** (745 🐄) → gana **Rianxo**; semilla `5706189151134434153`.
+
+Clasificación tras el episodio:
+
+- Vitorias: O Pereiro de Aguiar (5), Salceda de Caselas (5), Frades (4), Cospeito (4), Cervo (4)
+- Vacas: A Illa de Arousa (89836), Ponteceso (65642), Frades (50619), Cospeito (50026), Pantón (48816)
+- Dueños que quedan: 52.
