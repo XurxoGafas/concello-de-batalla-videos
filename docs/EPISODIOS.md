@@ -1247,3 +1247,17 @@ Clasificación tras el episodio:
 - Vitorias: O Pereiro de Aguiar (6), Pontevedra (5), Salceda de Caselas (5), Cervo (4), A Caniza (4)
 - Vacas: Pontevedra (197131), Ponteceso (65642), Pantón (48816), A Pobra do Brollón (40118), Taboada (26612)
 - Dueños que quedan: 46.
+
+## Episodio 90
+
+Portada: «Ponteceso vén con reforzo de gando!» (frase 35, protagonista Ponteceso).
+
+- Batalla 268: **Monforte de Lemos** (2235 🐄) ataca a **Taboada** (26612 🐄) → gana **Taboada**; semilla `14015305233936251933`.
+- Batalla 269: **Cervo** (17646 🐄) ataca a **Pontevedra** (197131 🐄) → gana **Cervo**; semilla `17099467705749872599`.
+- Batalla 270: **Cabana de Bergantiños** (1767 🐄) ataca a **Ponteceso** (65642 🐄) → gana **Ponteceso**; semilla `5827061132412080303`.
+
+Clasificación tras el episodio:
+
+- Vitorias: O Pereiro de Aguiar (6), Cervo (5), Salceda de Caselas (5), A Caniza (4), Leiro (4)
+- Vacas: Cervo (214777), Ponteceso (67409), Pantón (48816), A Pobra do Brollón (40118), Taboada (28847)
+- Dueños que quedan: 43.
