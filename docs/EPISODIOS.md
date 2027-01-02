@@ -1233,3 +1233,17 @@ Clasificación tras el episodio:
 - Vitorias: O Pereiro de Aguiar (6), Cospeito (5), Salceda de Caselas (5), Frades (4), Cervo (4)
 - Vacas: Cospeito (139862), Ponteceso (65642), Frades (50619), Pantón (48816), A Pobra do Brollón (40118)
 - Dueños que quedan: 49.
+
+## Episodio 89
+
+Portada: «Moito gando, moita guerra: Cospeito multiplica!» (frase 36, protagonista Cospeito).
+
+- Batalla 265: **Frades** (50619 🐄) ataca a **Cospeito** (139862 🐄) → gana **Cospeito**; semilla `12669037010475131696`.
+- Batalla 266: **Culleredo** (168 🐄) ataca a **Cospeito** (190481 🐄) → gana **Cospeito**; semilla `16534038696944933201`.
+- Batalla 267: **Pontevedra** (6482 🐄) ataca a **Cospeito** (190649 🐄) → gana **Pontevedra**; semilla `14457578590999771124`.
+
+Clasificación tras el episodio:
+
+- Vitorias: O Pereiro de Aguiar (6), Pontevedra (5), Salceda de Caselas (5), Cervo (4), A Caniza (4)
+- Vacas: Pontevedra (197131), Ponteceso (65642), Pantón (48816), A Pobra do Brollón (40118), Taboada (26612)
+- Dueños que quedan: 46.
